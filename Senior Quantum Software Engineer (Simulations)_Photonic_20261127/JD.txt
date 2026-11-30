@@ -1,0 +1,68 @@
+Senior Quantum Software Engineer (Simulations)
+Photonic
+•
+Remote
+•
+$141,000 - $194,000 a year
+Apply on company site
+
+
+
+Job details
+$141,000 - $194,000 a year
+Parental leave, Health insurance, Dental insurance, Flexible spending account, Stock options, Relocation assistance, Life insurance, Employee assistance program
+
+Show 1 more
+Full-time
+Remote
+Full job description
+Photonic is building commercial-scale quantum computers and quantum networks on optically linked silicon spin qubits. As a Senior Quantum Software Engineer on our Simulations team, you’ll be the person who turns the physics of silicon colour centres into working models. Your simulations will span everything from core quantum mechanical calculations, to interconnected hardware devices, to full-scale quantum systems, and they’ll shape the decisions our hardware and engineering teams make every day.
+You will work alongside some of the sharpest engineers and scientists in the field, tackling problems that haven’t been solved yet, with real independence and trust. If you love learning new science, writing great code, and digging into ambiguous challenges, you’ll fit right in.
+Please include a cover letter with your resume (in one file) describing how you would be a great fit at Photonic and what attributes you could bring to our growing team.
+Department
+Software Engineering
+Employment Type
+Full Time
+Location
+Remote (USA)
+Workplace type
+Fully remote
+Compensation
+$141,000 - $194,000 / year
+WHAT WE NEED YOU TO DO
+Dive into open-ended problems across Quantum Development, from spin systems and decoherence to noise modeling, pulse-level control, and hardware calibration
+Turn physics literature, first-principles thinking, and experimental data into working models and scientific software
+Prototype quantum systems in simulators and emulators, and use the results to push fidelity, coherence, and scalability further
+Take on complex, unconventional problems with real independence and trust
+Design, develop, test, deploy, and maintain simulation software in distributed computing environments
+Help evolve our broader simulation codebase through testing, releases, and continuous improvement, delivering reliable, high-quality software in an agile team
+Explain complex physics clearly to engineers, scientists, and partners outside your specialty
+Work with software and hardware teams to bring your models into the wider simulation stack
+Contribute to patents and peer-reviewed publications that advance the field
+Mentor colleagues and grow quantum systems expertise across the team
+WHAT YOU BRING TO OUR TEAM
+Graduate degree in Physics and 5+ years commercial work exp
+A strong foundation in quantum mechanics and physics, with experience applying it to modeling, simulation, or computational work
+Working knowledge of a modern programming language such as Python, Rust, or C++
+A track record of independently untangling complex, ambiguous technical problems
+The ability to make difficult ideas clear to people outside your field
+An Exceptional Candidate Will Bring
+Experience in quantum error correction (QEC), pulse control, or hardware calibration
+A history of acting as a technical resource for teams beyond your own
+Skill in turning physics literature or experimental data into complex scientific software and simulation frameworks
+Experience collaborating with external academic partners or across institutions
+Familiarity with quantum simulation frameworks
+A solid grasp of numerical methods, algorithms, data structures, and performance in scientific computing
+Patents or peer-reviewed publications in quantum physics or related fields
+Strong engineering habits: testing, CI/CD, and version control discipline
+Working knowledge of object-oriented design, algorithm design, and complexity analysis
+WHY YOU SHOULD WORK WITH US
+Work closely with some of the brightest innovators in quantum technologies to drive breakthroughs that redefine computing
+Enjoy a fast-paced and fun environment where you can try new things while solving innovative challenges every day
+Inclusive company culture that values collaboration
+Regular social events and fun activities keep our global team connected
+Competitive compensation package including base salary, stock options, and relocation assistance for global talent
+Comprehensive benefits including extended health, dental, life, long term disability, an employee assistance program, parental leave top-ups, and a flexible spending account
+The description above is what we think an ideal candidate would look like for this role. At Photonic, we understand that everyone has a different work and life journey. If you feel your experience is close to what we've described, but you might not meet all the requirements, please still apply! All roles listed are for current vacancies. While artificial intelligence (AI) tools may be used to assist in reviewing applicant profiles, they do not determine candidate outcomes. Our hiring decisions are made by people, not algorithms. We are committed to fostering, cultivating, and preserving a culture of equity, diversity, and inclusion. We embrace and encourage our employees’ differences, knowing that these very differences inspire innovation and build better teams. If there are any accommodations our team can make throughout our hiring process, please let us know.
+About Photonic
+Photonic Inc. is a leading quantum technology company developing commercial-scale quantum computers and quantum networks to address some of the world’s most pressing challenges in materials science, drug discovery, climate change, and security. The company’s approach unlocks performance at scale through unmatched distributed quantum computing capabilities. Photonic’s high-connectivity Entanglement First™ architecture leverages a unique qubit modality—optically linked silicon spin qubits—to enable powerful computation, efficient error correction, and seamless integration with existing data center and telecom environments. Headquartered in Vancouver, British Columbia, with operations in the United States and United Kingdom, Photonic’s team is advancing quantum technologies alongside leading investors, partners, and customers worldwide.

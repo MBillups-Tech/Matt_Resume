@@ -1,0 +1,364 @@
+DevOps Engineer T4
+AiGeniusGov
+•
+United States • Remote
+•
+$80 - $95 an hour
+Apply with Indeed
+
+
+
+Job details
+$80 - $95 an hour
+401(k), Health insurance, 401(k) matching, Vision insurance, Dental insurance, Life insurance
+Full-time, Contract
+On call
+Remote in United States
+Full job description
+Fully remote, US-based. W2 contract-to-hire. Two openings.
+
+ELIGIBILITY REQUIREMENTS - PLEASE READ BEFORE APPLYING
+
+Must be a U.S. Citizen and hold ONLY U.S. Citizenship. Dual citizens are not eligible for this client program.
+Must be able to work on U.S. soil for the duration of the engagement.
+This role includes participation in an on-call rotation for production services.
+W-2 only. No C2C, no 1099, no third-party agencies.
+ABOUT AIGENIUSGOV
+
+We place senior platform and reliability engineers with organizations running regulated, mission-critical cloud services. This role sits on a Platform Operations team that operates and governs cloud infrastructure and platform services inside a FedRAMP-authorized, federally secure environment. You will work with the engineering team directly, not through layers of vendors.
+
+ABOUT THE ROLE
+
+This is an operations-first organization. Platform reliability, security, and compliance come before everything else.
+
+We are looking for a highly detail-oriented Senior DevOps Platform Engineer with expert-level Kubernetes experience to support the operations of a mission-critical cloud service built on Kubernetes. This engineer will bridge service operations, platform engineering, and service ownership, with a focus on secure, scalable, highly available cloud services in a regulated environment.
+
+You will own the availability, performance, security, and compliance posture of an assigned service and the Kubernetes platform beneath it. You will be the escalation point for the hard incidents, you will plan and execute the upgrade and patch lifecycle inside federal change control, and you will mentor junior platform engineers.
+
+SAP Business Technology Platform (BTP) experience is beneficial but not required. BTP responsibilities are applied on a best-effort basis as business and platform needs require, so strong Kubernetes engineers without SAP background are encouraged to apply.
+
+RESPONSIBILITIES
+
+Service operations for a mission-critical cloud service
+
+Provide operational support for a mission-critical cloud service operating within applicable FedRAMP-authorized environments.
+Serve as senior technical resource for the availability, performance, security, and compliance of the assigned service and its supporting Kubernetes-based platform components.
+Design, operate, troubleshoot, secure, and scale Kubernetes clusters and the platform capabilities that support the service.
+Maintain working knowledge of the service architecture, supporting environments, Kubernetes clusters, namespaces, workloads, ingress, networking, storage, identity integrations, and operational dependencies.
+Follow and help improve operational standards, configuration baselines, change-control procedures, and governance policies aligned with federal security requirements.
+Act as an escalation resource for complex service and platform incidents, performing root-cause analysis, coordinating remediation, and supporting corrective-action implementation.
+Support SAP BTP services and configurations when applicable, on a best-effort basis, in coordination with relevant service owners and SAP support teams.
+Service availability and operational continuity
+
+Support service-availability objectives and operational commitments, proactively identifying risks and implementing mitigations before business impact occurs.
+Establish and maintain monitoring, alerting, logging, and observability frameworks for the service, its Kubernetes workloads, integrations, and operational dependencies using approved tooling within the federal environment.
+Develop, maintain, and regularly test business continuity and disaster recovery runbooks for the service and its critical supporting components.
+Lead or support incident response for service outages or degradations, coordinating triage, communication, remediation, and post-incident review across internal teams and SAP support.
+Support capacity, performance, resilience, and operational-readiness activities for the assigned service and its underlying platform components.
+Upgrades, patching, and lifecycle management
+
+Support the upgrade and patch lifecycle for the assigned service, its Kubernetes platform components, and supporting infrastructure.
+Plan, coordinate, test, and execute upgrades in alignment with vendor release schedules, security requirements, and federal change-control processes.
+Coordinate validation of patches, updates, and service changes within the FedRAMP-authorized environment to ensure unauthorized components are not introduced.
+Manage pre-production validation, regression testing, rollback planning, and production deployment for service and platform upgrades.
+Proactively monitor security advisories, vulnerability notifications, Kubernetes release notes, and applicable SAP notices, assessing and prioritizing remediation based on risk and compliance obligations.
+Service extensions and cloud-native operations
+
+Operate and maintain assigned service extensions, integrations, and cloud-native components, keeping them available, secure, and aligned with approved configuration baselines.
+Manage the lifecycle of assigned service components, including configuration updates, access-control reviews, monitoring, compliance validation, and decommissioning.
+Coordinate with application, infrastructure, security, and service-owning teams so that changes follow change-management processes and receive appropriate security review.
+Monitor service extensions and integrations, identify anomalies, and coordinate resolution to minimize disruption to business processes.
+Support BTP services, subaccounts, entitlements, and related configurations when assigned and as service priorities permit. Prior BTP expertise is not mandatory.
+Collaboration and stakeholder leadership
+
+Act as internal subject matter expert for cloud-native service operations and Kubernetes-based platforms, writing runbooks, maintaining operational documentation, and enabling other teams on service capabilities, constraints, and best practices.
+Collaborate with Enterprise Architecture, Security, ISSO, Compliance, Infrastructure, and Business teams to ensure service operations align with organizational and regulatory requirements.
+Represent the assigned service in change advisory boards, incident-review processes, architecture discussions, and operational-governance forums.
+Provide regular operational status reporting to leadership, including service health, open risks, upcoming upgrades, capacity considerations, and compliance posture.
+Mentor and guide junior platform engineers in Kubernetes operations, cloud-native practices, federal compliance requirements, and operational excellence.
+Operate with a security-first mindset, performing all responsibilities with security, availability, resiliency, and compliance in mind.
+REQUIRED QUALIFICATIONS
+
+Bachelor's degree in Computer Science, Information Technology, Engineering, or equivalent practical experience.
+5+ years of hands-on experience operating and supporting production Kubernetes environments.
+Expert-level, hands-on Kubernetes experience operating production clusters in enterprise or regulated environments.
+Deep Kubernetes administration and troubleshooting: cluster architecture, node management, workload scheduling, namespaces, RBAC, network policies, ingress, persistent storage, secrets management, and resource optimization.
+Demonstrated expert-level experience with Kubernetes administration, troubleshooting, security, scaling, upgrades, and workload operations.
+Kubernetes security expertise: RBAC, workload identity, secrets management, network segmentation, admission controls, policy enforcement, vulnerability remediation, and container security.
+Experience managing highly available, scalable, enterprise-grade cloud or platform services.
+Experience supporting highly scalable, multi-tenant, microservices-based cloud services.
+Strong experience with container technologies: Docker or OCI-compatible containers, image lifecycle management, image security, and private container registries.
+Experience implementing and operating observability capabilities: metrics, logs, traces, alerting, dashboards, and incident diagnostics.
+Familiarity with approved federal observability and monitoring tooling.
+Experience with Concourse CI/CD, including pipeline development, maintenance, troubleshooting, and automation of build, test, and deployment workflows.
+Experience with CI/CD, GitOps, infrastructure as code, and automation tooling such as Git, Helm, Kustomize, Terraform, Ansible, Argo CD, or Concourse.
+Demonstrated experience operating within a FedRAMP-authorized or equivalent federally secured cloud environment.
+Experience managing platform security posture, including identity management, access controls, vulnerability remediation, and compliance documentation.
+Experience with ITSM processes including incident management, change management (CAB and RFC), and problem management in an enterprise environment, such as ServiceNow.
+Proven track record of service ownership, including SLA accountability, incident response, root-cause analysis, and problem management.
+Experience with cloud networking concepts: API routing, ingress, load balancing, service endpoints, DNS, encryption in transit, and secure cloud connectivity.
+Working knowledge of identity federation, OAuth 2.0, SAML, zero-trust access principles, and identity and access management in a federally secure environment.
+Understanding of cloud-native service operations, including API governance, event-driven architectures, service dependency management, and resilient design patterns.
+Strong investigation and troubleshooting skills for diagnosing complex cloud-service, Kubernetes, platform, and integration failures.
+Strong written and verbal communication, with a track record of producing clear operational documentation, runbooks, technical designs, and status reports.
+U.S. citizenship and the ability to work on U.S. soil.
+PREFERRED QUALIFICATIONS
+
+Experience supporting SAP Business Technology Platform, including Cloud Foundry, subaccounts, entitlements, identity configuration, or SAP-managed cloud services. Preferred only, not required.
+Experience with Amazon EKS, Gardener Kubernetes, or comparable enterprise Kubernetes platforms.
+Kubernetes certifications such as Certified Kubernetes Administrator (CKA), Certified Kubernetes Security Specialist (CKS), or equivalent.
+Experience with GitOps, Helm, Terraform, Ansible, Argo CD, or comparable infrastructure automation and deployment tooling.
+Experience with Cloud Foundry-based architectures.
+Prior formal experience in a service owner, platform lead, Site Reliability Engineering, or comparable senior technical role.
+Experience working in regulated or national-security environments with strict compliance obligations.
+Systematic problem-solving approach with a strong sense of ownership, accountability, and continuous improvement.
+WHY APPLY
+
+Two openings on the same team, with a defined path to permanent conversion after one year.
+Fully remote, no travel.
+Real service ownership on a mission-critical FedRAMP-authorized platform, not a ticket queue.
+Deep Kubernetes work with modern tooling: GitOps, Helm, Terraform, Argo CD, Concourse.
+Health, dental, vision, life insurance, and 401(k) with company match.
+SAP BTP experience is not required, so strong Kubernetes engineers from outside the SAP world are welcome.
+AiGeniusGov is an equal opportunity employer. All qualified applicants will receive consideration without regard to race, color, religion, sex, national origin, disability, or veteran status.
+
+Pay: $80.00 - $95.00 per hour
+
+Expected hours: 40.0 per week
+
+Benefits:
+
+401(k)
+401(k) matching
+Dental insurance
+Health insurance
+Life insurance
+Vision insurance
+Application Question(s):
+
+How many years operating production Kubernetes?
+Have you worked in a FedRAMP-authorized or equivalent federally secured environment?
+Have you built or maintained Concourse CI/CD pipelines?
+This position supports a U.S. federal program that requires sole U.S. citizenship. Are you a U.S. Citizen who holds no other citizenship?
+Are you willing to participate in an on-call rotation for production services?
+Work Location: Remote----------------------------------------------
+Here is basic information you should use.
+Name: Matthew Billups
+Email: mbillups982@gmail.com
+Phone: +17377101427
+Address: Phoenix, AZ
+University: Fort Lewis College - Bachelor of Computer Science and Information Systems
+
+----------------------------------------------
+Here is the Job Description.
+
+DevOps Engineer T4
+AiGeniusGov
+•
+United States • Remote
+•
+$80 - $95 an hour
+Apply with Indeed
+
+
+
+Job details
+$80 - $95 an hour
+401(k), Health insurance, 401(k) matching, Vision insurance, Dental insurance, Life insurance
+Full-time, Contract
+On call
+Remote in United States
+Full job description
+Fully remote, US-based. W2 contract-to-hire. Two openings.
+
+ELIGIBILITY REQUIREMENTS - PLEASE READ BEFORE APPLYING
+
+Must be a U.S. Citizen and hold ONLY U.S. Citizenship. Dual citizens are not eligible for this client program.
+Must be able to work on U.S. soil for the duration of the engagement.
+This role includes participation in an on-call rotation for production services.
+W-2 only. No C2C, no 1099, no third-party agencies.
+ABOUT AIGENIUSGOV
+
+We place senior platform and reliability engineers with organizations running regulated, mission-critical cloud services. This role sits on a Platform Operations team that operates and governs cloud infrastructure and platform services inside a FedRAMP-authorized, federally secure environment. You will work with the engineering team directly, not through layers of vendors.
+
+ABOUT THE ROLE
+
+This is an operations-first organization. Platform reliability, security, and compliance come before everything else.
+
+We are looking for a highly detail-oriented Senior DevOps Platform Engineer with expert-level Kubernetes experience to support the operations of a mission-critical cloud service built on Kubernetes. This engineer will bridge service operations, platform engineering, and service ownership, with a focus on secure, scalable, highly available cloud services in a regulated environment.
+
+You will own the availability, performance, security, and compliance posture of an assigned service and the Kubernetes platform beneath it. You will be the escalation point for the hard incidents, you will plan and execute the upgrade and patch lifecycle inside federal change control, and you will mentor junior platform engineers.
+
+SAP Business Technology Platform (BTP) experience is beneficial but not required. BTP responsibilities are applied on a best-effort basis as business and platform needs require, so strong Kubernetes engineers without SAP background are encouraged to apply.
+
+RESPONSIBILITIES
+
+Service operations for a mission-critical cloud service
+
+Provide operational support for a mission-critical cloud service operating within applicable FedRAMP-authorized environments.
+Serve as senior technical resource for the availability, performance, security, and compliance of the assigned service and its supporting Kubernetes-based platform components.
+Design, operate, troubleshoot, secure, and scale Kubernetes clusters and the platform capabilities that support the service.
+Maintain working knowledge of the service architecture, supporting environments, Kubernetes clusters, namespaces, workloads, ingress, networking, storage, identity integrations, and operational dependencies.
+Follow and help improve operational standards, configuration baselines, change-control procedures, and governance policies aligned with federal security requirements.
+Act as an escalation resource for complex service and platform incidents, performing root-cause analysis, coordinating remediation, and supporting corrective-action implementation.
+Support SAP BTP services and configurations when applicable, on a best-effort basis, in coordination with relevant service owners and SAP support teams.
+Service availability and operational continuity
+
+Support service-availability objectives and operational commitments, proactively identifying risks and implementing mitigations before business impact occurs.
+Establish and maintain monitoring, alerting, logging, and observability frameworks for the service, its Kubernetes workloads, integrations, and operational dependencies using approved tooling within the federal environment.
+Develop, maintain, and regularly test business continuity and disaster recovery runbooks for the service and its critical supporting components.
+Lead or support incident response for service outages or degradations, coordinating triage, communication, remediation, and post-incident review across internal teams and SAP support.
+Support capacity, performance, resilience, and operational-readiness activities for the assigned service and its underlying platform components.
+Upgrades, patching, and lifecycle management
+
+Support the upgrade and patch lifecycle for the assigned service, its Kubernetes platform components, and supporting infrastructure.
+Plan, coordinate, test, and execute upgrades in alignment with vendor release schedules, security requirements, and federal change-control processes.
+Coordinate validation of patches, updates, and service changes within the FedRAMP-authorized environment to ensure unauthorized components are not introduced.
+Manage pre-production validation, regression testing, rollback planning, and production deployment for service and platform upgrades.
+Proactively monitor security advisories, vulnerability notifications, Kubernetes release notes, and applicable SAP notices, assessing and prioritizing remediation based on risk and compliance obligations.
+Service extensions and cloud-native operations
+
+Operate and maintain assigned service extensions, integrations, and cloud-native components, keeping them available, secure, and aligned with approved configuration baselines.
+Manage the lifecycle of assigned service components, including configuration updates, access-control reviews, monitoring, compliance validation, and decommissioning.
+Coordinate with application, infrastructure, security, and service-owning teams so that changes follow change-management processes and receive appropriate security review.
+Monitor service extensions and integrations, identify anomalies, and coordinate resolution to minimize disruption to business processes.
+Support BTP services, subaccounts, entitlements, and related configurations when assigned and as service priorities permit. Prior BTP expertise is not mandatory.
+Collaboration and stakeholder leadership
+
+Act as internal subject matter expert for cloud-native service operations and Kubernetes-based platforms, writing runbooks, maintaining operational documentation, and enabling other teams on service capabilities, constraints, and best practices.
+Collaborate with Enterprise Architecture, Security, ISSO, Compliance, Infrastructure, and Business teams to ensure service operations align with organizational and regulatory requirements.
+Represent the assigned service in change advisory boards, incident-review processes, architecture discussions, and operational-governance forums.
+Provide regular operational status reporting to leadership, including service health, open risks, upcoming upgrades, capacity considerations, and compliance posture.
+Mentor and guide junior platform engineers in Kubernetes operations, cloud-native practices, federal compliance requirements, and operational excellence.
+Operate with a security-first mindset, performing all responsibilities with security, availability, resiliency, and compliance in mind.
+REQUIRED QUALIFICATIONS
+
+Bachelor's degree in Computer Science, Information Technology, Engineering, or equivalent practical experience.
+5+ years of hands-on experience operating and supporting production Kubernetes environments.
+Expert-level, hands-on Kubernetes experience operating production clusters in enterprise or regulated environments.
+Deep Kubernetes administration and troubleshooting: cluster architecture, node management, workload scheduling, namespaces, RBAC, network policies, ingress, persistent storage, secrets management, and resource optimization.
+Demonstrated expert-level experience with Kubernetes administration, troubleshooting, security, scaling, upgrades, and workload operations.
+Kubernetes security expertise: RBAC, workload identity, secrets management, network segmentation, admission controls, policy enforcement, vulnerability remediation, and container security.
+Experience managing highly available, scalable, enterprise-grade cloud or platform services.
+Experience supporting highly scalable, multi-tenant, microservices-based cloud services.
+Strong experience with container technologies: Docker or OCI-compatible containers, image lifecycle management, image security, and private container registries.
+Experience implementing and operating observability capabilities: metrics, logs, traces, alerting, dashboards, and incident diagnostics.
+Familiarity with approved federal observability and monitoring tooling.
+Experience with Concourse CI/CD, including pipeline development, maintenance, troubleshooting, and automation of build, test, and deployment workflows.
+Experience with CI/CD, GitOps, infrastructure as code, and automation tooling such as Git, Helm, Kustomize, Terraform, Ansible, Argo CD, or Concourse.
+Demonstrated experience operating within a FedRAMP-authorized or equivalent federally secured cloud environment.
+Experience managing platform security posture, including identity management, access controls, vulnerability remediation, and compliance documentation.
+Experience with ITSM processes including incident management, change management (CAB and RFC), and problem management in an enterprise environment, such as ServiceNow.
+Proven track record of service ownership, including SLA accountability, incident response, root-cause analysis, and problem management.
+Experience with cloud networking concepts: API routing, ingress, load balancing, service endpoints, DNS, encryption in transit, and secure cloud connectivity.
+Working knowledge of identity federation, OAuth 2.0, SAML, zero-trust access principles, and identity and access management in a federally secure environment.
+Understanding of cloud-native service operations, including API governance, event-driven architectures, service dependency management, and resilient design patterns.
+Strong investigation and troubleshooting skills for diagnosing complex cloud-service, Kubernetes, platform, and integration failures.
+Strong written and verbal communication, with a track record of producing clear operational documentation, runbooks, technical designs, and status reports.
+U.S. citizenship and the ability to work on U.S. soil.
+PREFERRED QUALIFICATIONS
+
+Experience supporting SAP Business Technology Platform, including Cloud Foundry, subaccounts, entitlements, identity configuration, or SAP-managed cloud services. Preferred only, not required.
+Experience with Amazon EKS, Gardener Kubernetes, or comparable enterprise Kubernetes platforms.
+Kubernetes certifications such as Certified Kubernetes Administrator (CKA), Certified Kubernetes Security Specialist (CKS), or equivalent.
+Experience with GitOps, Helm, Terraform, Ansible, Argo CD, or comparable infrastructure automation and deployment tooling.
+Experience with Cloud Foundry-based architectures.
+Prior formal experience in a service owner, platform lead, Site Reliability Engineering, or comparable senior technical role.
+Experience working in regulated or national-security environments with strict compliance obligations.
+Systematic problem-solving approach with a strong sense of ownership, accountability, and continuous improvement.
+WHY APPLY
+
+Two openings on the same team, with a defined path to permanent conversion after one year.
+Fully remote, no travel.
+Real service ownership on a mission-critical FedRAMP-authorized platform, not a ticket queue.
+Deep Kubernetes work with modern tooling: GitOps, Helm, Terraform, Argo CD, Concourse.
+Health, dental, vision, life insurance, and 401(k) with company match.
+SAP BTP experience is not required, so strong Kubernetes engineers from outside the SAP world are welcome.
+AiGeniusGov is an equal opportunity employer. All qualified applicants will receive consideration without regard to race, color, religion, sex, national origin, disability, or veteran status.
+
+Pay: $80.00 - $95.00 per hour
+
+Expected hours: 40.0 per week
+
+Benefits:
+
+401(k)
+401(k) matching
+Dental insurance
+Health insurance
+Life insurance
+Vision insurance
+Application Question(s):
+
+How many years operating production Kubernetes?
+Have you worked in a FedRAMP-authorized or equivalent federally secured environment?
+Have you built or maintained Concourse CI/CD pipelines?
+This position supports a U.S. federal program that requires sole U.S. citizenship. Are you a U.S. Citizen who holds no other citizenship?
+Are you willing to participate in an on-call rotation for production services?
+Work Location: Remote
+
+----------------------------------------------
+Here is my professional experience.
+
+I worked at LaborFirst from 2025-06-01 to 2026-10-01.
+I worked at LCG, INC from 2022-06-01 to 2025-05-01.
+I worked at INHERENT TECHNOLOGIES from 2019-09-01 to 2022-05-01.
+I worked at SILVERADO TECHNOLOGIES from 2015-05-01 to 2019-06-01.
+I worked at MYTEK NETWORK SOLUTIONS from 2012-04-01 to 2015-03-01.
+
+Convert the generated resume above into this Format. Don't change any contents of the above generated resume.
+Technical contents in each experience sentence should be adapted to company duration.
+
+    HTML Strings using <p>, <strong>.
+    <Summary> -
+        No contact information. only summary sentences.
+    <Skills> - 
+        In the Skills section, please include a broader range of relevant skills. Use only technical skills and industry-standard keywords, prefer commonly recognized abbreviations (e.g., CI/CD, ETL, API, SQL, AWS, Azure), and avoid descriptive phrases, soft skills, or explanatory text. Each sentence should has a style - {Broder Name}: {Skills...}.
+    <gen_company> - 
+        Elaborate on my experience, incorporating as many of the extracted keywords as possible.
+    <Job Titles> -
+        Show only one role for the job title for each company. I dont want two closely related roles combined into one job title.
+    <Challenge/Strategy> - 
+        create one <li> challenges/strategy tag for each of all my companies, use <strong> tags
+        
+Output Format.
+    <div id="resume_9226">
+        <div id="gen_summary">
+            one <p> tag
+        </div>
+        <ul id="gen_skill">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="laborfirst">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="lcg, inc">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="inherent technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="silverado technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="mytek network solutions">
+            <li>, <strong> only
+        </ul>
+        <ul id="gen_job_titles_9226">
+            <li class="gen_job_titles" data-id="laborfirst">laborfirst Job Title</li>
+            <li class="gen_job_titles" data-id="lcg, inc">lcg, inc Job Title</li>
+            <li class="gen_job_titles" data-id="inherent technologies">inherent technologies Job Title</li>
+            <li class="gen_job_titles" data-id="silverado technologies">silverado technologies Job Title</li>
+            <li class="gen_job_titles" data-id="mytek network solutions">mytek network solutions Job Title</li>
+        </ul>
+        <ul id="gen_challenge_strategy_9226">
+            <li class="gen_challenge_strategy" data-id="laborfirst"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="lcg, inc"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="inherent technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="silverado technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="mytek network solutions"><strong>Challenge/Strategy: </strong>...</li>
+        </ul>
+    <div>
+
+Dont use ** string. If you did, use <strong> instead. Make it easy to copy.
+

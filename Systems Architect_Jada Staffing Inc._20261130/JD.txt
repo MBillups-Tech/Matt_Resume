@@ -1,0 +1,50 @@
+Systems Architect
+Jada Staffing Inc.
+•
+Remote
+•
+$88.75 - $91.25 an hour
+Apply with Indeed
+
+
+
+Job details
+$88.75 - $91.25 an hour
+Temporary, Full-time
+Remote
+Full job description
+Remote Systems Architect Overview
+
+The qualified candidate must possess the following skills, experience, and certifications:
+
+Microsoft Azure architecture, administration, and cloud services.
+Azure App Services and deployment of applications to the Azure cloud.
+CI/CD pipelines, DevOps automation, Azure DevOps, and GitHub Actions.
+Migration and conversion of legacy .NET Framework applications to modern .NET/.NET Core.
+C# and .NET application development, troubleshooting, and modernization.
+Azure Key Vault and secure application configuration and credential management.
+Azure Storage and related cloud services.
+GitHub and GitHub Copilot for software development, code analysis, migration, and troubleshooting.
+Azure AI services and API integration.
+Application monitoring, diagnostics, logging, security, scalability, reliability, and performance.
+Application modernization and cloud architecture.
+At least five (5) years of professional experience in software development, application modernization, cloud engineering, or closely related technical work.
+Microsoft Certified Professional (MCP) certification is required. o In addition to the MCP certification, the candidate must possess at least one (1) of the following certifications:
+
+Microsoft Certified: Fabric Analytics Engineer Associate (DP-600);
+Microsoft Certified: Power Platform Fundamentals (PL-900);
+Microsoft Certified: Azure AI Fundamentals (AI-900);
+Microsoft Certified: DevOps Engineer Expert (AZ-400); or
+Microsoft Certified: Power BI Data Analyst Associate (PL 300)
+All proposed candidates must meet the minimum qualifications and certification requirements:
+
+Knowledge and experience with Microsoft Azure architecture, Azure App Services, cloud migration, and application modernization
+Knowledge and experience with CI/CD, DevOps automation, Azure DevOps, and GitHub Actions
+Knowledge and experience converting legacy .NET Framework applications to modern .NET/.NET Core and troubleshooting C# applications  Knowledge and experience with Azure Key Vault, monitoring/logging, Azure Storage, and Azure AI services
+Required Microsoft certifications and overall qualifications based on a review of the resume and references
+Experience working with government agencies
+Pay: $88.75 - $91.25 per hour
+
+Expected hours: 40.0 per week
+
+Work Location: Remote

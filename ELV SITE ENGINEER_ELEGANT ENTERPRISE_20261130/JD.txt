@@ -1,0 +1,216 @@
+ELV SITE ENGINEER
+ELEGANT ENTERPRISE
+•
+Remote
+•
+$9,046.67 - $36,092.36 a month
+Apply with Indeed
+
+
+
+Job details
+$9,046.67 - $36,092.36 a month
+Health insurance
+Full-time
+Remote
+Full job description
+Key Responsibilities:
+
+Supervise installation, testing & commissioning of ELV systems such as:
+
+CCTV
+
+Access Control
+
+Fire Alarm System
+
+Public Address System
+
+Structured Cabling
+
+Coordinate with engineers, subcontractors, and site managers to ensure timely project delivery.
+
+Review project specifications, drawings, and BOQ to ensure compliance.
+
+Troubleshoot and resolve technical issues on-site.
+
+Prepare daily progress reports and maintain documentation.
+
+Ensure safety standards and company policies are followed on-site.
+
+Conduct inspections and quality checks.
+
+Assist in material planning and resource allocation.
+
+Required Skills:
+
+Strong knowledge of ELV systems and their integration.
+
+Ability to read and interpret technical drawings and schematics.
+
+Excellent leadership and site management skills.
+
+Problem-solving and troubleshooting abilities.
+
+Good communication and coordination skills.
+
+Qualifications:
+
+Diploma / ITI / Bachelor's in Electrical / Electronics / Telecommunication Engineering.
+
+Minimum 2-3 years of relevant experience in ELV systems supervision.
+
+Job Type: Full-time
+
+Pay: $9,046.67 - $36,092.36 per month
+
+Benefits:
+
+Health insurance
+Work Location: Remote----------------------------------------------
+Here is basic information you should use.
+Name: Matthew Billups
+Email: mbillups982@gmail.com
+Phone: +17377101427
+Address: Phoenix, AZ
+University: Fort Lewis College - Bachelor of Computer Science and Information Systems
+
+----------------------------------------------
+Here is the Job Description.
+
+ELV SITE ENGINEER
+ELEGANT ENTERPRISE
+•
+Remote
+•
+$9,046.67 - $36,092.36 a month
+Apply with Indeed
+
+
+
+Job details
+$9,046.67 - $36,092.36 a month
+Health insurance
+Full-time
+Remote
+Full job description
+Key Responsibilities:
+
+Supervise installation, testing & commissioning of ELV systems such as:
+
+CCTV
+
+Access Control
+
+Fire Alarm System
+
+Public Address System
+
+Structured Cabling
+
+Coordinate with engineers, subcontractors, and site managers to ensure timely project delivery.
+
+Review project specifications, drawings, and BOQ to ensure compliance.
+
+Troubleshoot and resolve technical issues on-site.
+
+Prepare daily progress reports and maintain documentation.
+
+Ensure safety standards and company policies are followed on-site.
+
+Conduct inspections and quality checks.
+
+Assist in material planning and resource allocation.
+
+Required Skills:
+
+Strong knowledge of ELV systems and their integration.
+
+Ability to read and interpret technical drawings and schematics.
+
+Excellent leadership and site management skills.
+
+Problem-solving and troubleshooting abilities.
+
+Good communication and coordination skills.
+
+Qualifications:
+
+Diploma / ITI / Bachelor's in Electrical / Electronics / Telecommunication Engineering.
+
+Minimum 2-3 years of relevant experience in ELV systems supervision.
+
+Job Type: Full-time
+
+Pay: $9,046.67 - $36,092.36 per month
+
+Benefits:
+
+Health insurance
+Work Location: Remote
+
+----------------------------------------------
+Here is my professional experience.
+
+I worked at LaborFirst from 2025-06-01 to 2026-10-01.
+I worked at LCG, INC from 2022-06-01 to 2025-05-01.
+I worked at INHERENT TECHNOLOGIES from 2019-09-01 to 2022-05-01.
+I worked at SILVERADO TECHNOLOGIES from 2015-05-01 to 2019-06-01.
+I worked at MYTEK NETWORK SOLUTIONS from 2012-04-01 to 2015-03-01.
+
+Convert the generated resume above into this Format. Don't change any contents of the above generated resume.
+Technical contents in each experience sentence should be adapted to company duration.
+
+    HTML Strings using <p>, <strong>.
+    <Summary> -
+        No contact information. only summary sentences.
+    <Skills> - 
+        In the Skills section, please include a broader range of relevant skills. Use only technical skills and industry-standard keywords, prefer commonly recognized abbreviations (e.g., CI/CD, ETL, API, SQL, AWS, Azure), and avoid descriptive phrases, soft skills, or explanatory text. Each sentence should has a style - {Broder Name}: {Skills...}.
+    <gen_company> - 
+        Elaborate on my experience, incorporating as many of the extracted keywords as possible.
+    <Job Titles> -
+        Show only one role for the job title for each company. I dont want two closely related roles combined into one job title.
+    <Challenge/Strategy> - 
+        create one <li> challenges/strategy tag for each of all my companies, use <strong> tags
+        
+Output Format.
+    <div id="resume_9226">
+        <div id="gen_summary">
+            one <p> tag
+        </div>
+        <ul id="gen_skill">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="laborfirst">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="lcg, inc">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="inherent technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="silverado technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="mytek network solutions">
+            <li>, <strong> only
+        </ul>
+        <ul id="gen_job_titles_9226">
+            <li class="gen_job_titles" data-id="laborfirst">laborfirst Job Title</li>
+            <li class="gen_job_titles" data-id="lcg, inc">lcg, inc Job Title</li>
+            <li class="gen_job_titles" data-id="inherent technologies">inherent technologies Job Title</li>
+            <li class="gen_job_titles" data-id="silverado technologies">silverado technologies Job Title</li>
+            <li class="gen_job_titles" data-id="mytek network solutions">mytek network solutions Job Title</li>
+        </ul>
+        <ul id="gen_challenge_strategy_9226">
+            <li class="gen_challenge_strategy" data-id="laborfirst"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="lcg, inc"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="inherent technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="silverado technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="mytek network solutions"><strong>Challenge/Strategy: </strong>...</li>
+        </ul>
+    <div>
+
+Dont use ** string. If you did, use <strong> instead. Make it easy to copy.
+

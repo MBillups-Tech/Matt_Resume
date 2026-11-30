@@ -1,0 +1,214 @@
+Embedded Software Designer (Networking)
+Kepler Communications
+•
+Remote
+•
+$1,500 a week
+Apply with Indeed
+
+
+
+Job details
+$1,500 a week
+Parental leave, Vision insurance, Dental insurance
+Full-time
+Remote
+Full job description
+At Kepler Communications, we're not just imagining the future of on-demand space connectivity - we're leading it!
+Our mission is to provide real-time on-orbit connectivity for critical missions, enabling a new era of data-driven intelligence and innovation. With 33 satellites launched to date, Kepler operates the first commercial optical data relay constellation, enabling real-time, continuous space communications while supporting advanced on-orbit compute and hosted payload capabilities.
+
+Industry-leading technology is only part of the story. What sets Kepler apart is our team: bold thinkers, skilled builders, and passionate problem-solvers who thrive on pushing the boundaries of what’s possible in space. We believe great ideas come from diverse perspectives, and we’re committed to creating an environment where you can grow, lead, and make a global impact.
+If you’re ready to reach higher, move faster, and do work that shapes the future space economy - this is your launchpad. Come build the future with Kepler!
+
+What We Offer:
+Competitive compensation with a robust equity plan to share in our success.
+Comprehensive coverage for health, dental, and vision insurance—including dependents.
+Unlimited vacation, supportive parental leave policy, and company-wide holiday shutdown.
+Semi-annual company-wide parties and frequent in-office team events.
+Relocation packages available for approved roles.
+$1,500 annual professional development fund to support your growth.
+Fully stocked Toronto office kitchen with snacks, drinks, games and top-notch kitchen appliances.
+Town Halls, Celebration Calls, and Company-wide events to stay connected and engaged.
+We’re a certified Great Place to Work®, seven years in a row!
+
+We're on the hunt for a top-tier Embedded Software Designer, who enjoys getting close to the hardware and wants to build the networking software that runs on it. You’ll work with network architects, FPGA developers, and fellow embedded software developers to build and debug networking features on embedded Linux, from customizing Yocto layers and working with memory-mapped peripherals to profiling memory usage on target hardware.
+
+You’ll bring hands-on embedded Linux experience and an active interest in networking. Maybe you’ve implemented or debugged a routing protocol, contributed to a networking stack, or built a home lab to experiment with routing and trace where packets get dropped. Experience with routing software or programmable packet processing is a plus, and we welcome experience across networking stacks.
+
+Key Responsibilities:
+Design, develop, and maintain embedded Linux software that supports networking and application layers across spacecraft and ground systems
+Develop, integrate, and debug networking protocols and features, including routing, packet forwarding, and secure communications
+Build and maintain the low-level software that connects the networking stack to the hardware, including device drivers, kernel modules, and interfaces to FPGA logic and memory-mapped peripherals. Customize Yocto layers to integrate and deliver these components
+Work with network architects, FPGA developers, and fellow embedded software developers to define requirements, review designs, and troubleshoot issues across software and hardware
+Profile CPU and memory usage on target hardware, measure networking performance, and address bottlenecks and reliability risks across the stack
+Develop automated tests and validation tools for both networking behaviour and hardware integration. Document designs and interfaces so others can maintain and extend them
+Contribute to software architecture, design reviews, and code reviews. Mentor other engineers and help improve development and debugging practices
+Use tools such as Containerlab to create repeatable network topologies for testing routing, packet forwarding, and failure recovery. Validate hardware-dependent behaviour on target systems
+
+Required Skills & Qualifications:
+4+ years of experience developing embedded software for complex, high-reliability systems
+Bachelor’s degree in Computer Science, Computer Engineering, Electrical Engineering, or equivalent practical experience
+Proficiency in C or C++ for embedded systems, with a solid understanding of concurrency, interrupt handling, and working with memory-mapped peripherals
+Hands-on embedded Linux development experience, including work with components such as device drivers, kernel modules, or device trees. Familiarity with using Yocto/OpenEmbedded recipes and layers to customize Linux images
+Strong debugging and performance analysis skills, including the ability to diagnose hardware/software integration issues and profile CPU and memory usage on target hardware
+A practical understanding of IP networking fundamentals, including addressing, routing, and packet forwarding, and an interest in developing and debugging networking software. Experience from a home lab, personal project, or open-source contribution counts alongside professional experience
+Experience with automated testing, validation tooling, or hardware/software integration testing, and familiarity with CI pipelines, Git, and code review
+Strong communication and collaboration skills, with the ability to work across networking, FPGA, and embedded software teams
+Willingness to use AI-assisted engineering tools with sound judgment and verify their output
+Bonus Points:
+Master’s degree in Computer Science, Computer Engineering, or a related field
+Experience developing software for aerospace applications
+Experience implementing or extending networking protocols, developing routing or forwarding software, or programming packet-processing pipelines
+Familiarity with Containerlab or similar tools for building repeatable network test topologies, especially for automated validation in CI
+Hands-on debugging of packet flow across Linux and FPGA or other hardware datapaths
+Experience validating network behaviour during link failures, route changes, or traffic bursts
+Experience implementing embedded security features such as secure boot, hardware security modules (HSMs), certificate and key management, authentication, or encrypted communications
+Employment Equity & Accommodation Statement
+Kepler Communications is an equal opportunity employer committed to building a diverse and inclusive workplace. We welcome applications from all qualified individuals, including women, Indigenous peoples, persons with disabilities, members of visible minorities, and people of all sexual orientations and gender identities.
+If you require accommodation during any stage of the recruitment process, please contact our People & Culture team at accommodation@kepler.space, and we will work with you to meet your needs.
+At Kepler Communications, all hiring decisions are made by people. Human recruiters are involved in every step of our recruitment process. We use AI-based tools (such as Lever AI and HireEZ) to assist with the initial review of applications by ranking candidates based on job-relevant criteria. These tools support - but do not replace - human judgment.----------------------------------------------
+Here is basic information you should use.
+Name: Matthew Billups
+Email: mbillups982@gmail.com
+Phone: +17377101427
+Address: Phoenix, AZ
+University: Fort Lewis College - Bachelor of Computer Science and Information Systems
+
+----------------------------------------------
+Here is the Job Description.
+
+Embedded Software Designer (Networking)
+Kepler Communications
+•
+Remote
+•
+$1,500 a week
+Apply with Indeed
+
+
+
+Job details
+$1,500 a week
+Parental leave, Vision insurance, Dental insurance
+Full-time
+Remote
+Full job description
+At Kepler Communications, we're not just imagining the future of on-demand space connectivity - we're leading it!
+Our mission is to provide real-time on-orbit connectivity for critical missions, enabling a new era of data-driven intelligence and innovation. With 33 satellites launched to date, Kepler operates the first commercial optical data relay constellation, enabling real-time, continuous space communications while supporting advanced on-orbit compute and hosted payload capabilities.
+
+Industry-leading technology is only part of the story. What sets Kepler apart is our team: bold thinkers, skilled builders, and passionate problem-solvers who thrive on pushing the boundaries of what’s possible in space. We believe great ideas come from diverse perspectives, and we’re committed to creating an environment where you can grow, lead, and make a global impact.
+If you’re ready to reach higher, move faster, and do work that shapes the future space economy - this is your launchpad. Come build the future with Kepler!
+
+What We Offer:
+Competitive compensation with a robust equity plan to share in our success.
+Comprehensive coverage for health, dental, and vision insurance—including dependents.
+Unlimited vacation, supportive parental leave policy, and company-wide holiday shutdown.
+Semi-annual company-wide parties and frequent in-office team events.
+Relocation packages available for approved roles.
+$1,500 annual professional development fund to support your growth.
+Fully stocked Toronto office kitchen with snacks, drinks, games and top-notch kitchen appliances.
+Town Halls, Celebration Calls, and Company-wide events to stay connected and engaged.
+We’re a certified Great Place to Work®, seven years in a row!
+
+We're on the hunt for a top-tier Embedded Software Designer, who enjoys getting close to the hardware and wants to build the networking software that runs on it. You’ll work with network architects, FPGA developers, and fellow embedded software developers to build and debug networking features on embedded Linux, from customizing Yocto layers and working with memory-mapped peripherals to profiling memory usage on target hardware.
+
+You’ll bring hands-on embedded Linux experience and an active interest in networking. Maybe you’ve implemented or debugged a routing protocol, contributed to a networking stack, or built a home lab to experiment with routing and trace where packets get dropped. Experience with routing software or programmable packet processing is a plus, and we welcome experience across networking stacks.
+
+Key Responsibilities:
+Design, develop, and maintain embedded Linux software that supports networking and application layers across spacecraft and ground systems
+Develop, integrate, and debug networking protocols and features, including routing, packet forwarding, and secure communications
+Build and maintain the low-level software that connects the networking stack to the hardware, including device drivers, kernel modules, and interfaces to FPGA logic and memory-mapped peripherals. Customize Yocto layers to integrate and deliver these components
+Work with network architects, FPGA developers, and fellow embedded software developers to define requirements, review designs, and troubleshoot issues across software and hardware
+Profile CPU and memory usage on target hardware, measure networking performance, and address bottlenecks and reliability risks across the stack
+Develop automated tests and validation tools for both networking behaviour and hardware integration. Document designs and interfaces so others can maintain and extend them
+Contribute to software architecture, design reviews, and code reviews. Mentor other engineers and help improve development and debugging practices
+Use tools such as Containerlab to create repeatable network topologies for testing routing, packet forwarding, and failure recovery. Validate hardware-dependent behaviour on target systems
+
+Required Skills & Qualifications:
+4+ years of experience developing embedded software for complex, high-reliability systems
+Bachelor’s degree in Computer Science, Computer Engineering, Electrical Engineering, or equivalent practical experience
+Proficiency in C or C++ for embedded systems, with a solid understanding of concurrency, interrupt handling, and working with memory-mapped peripherals
+Hands-on embedded Linux development experience, including work with components such as device drivers, kernel modules, or device trees. Familiarity with using Yocto/OpenEmbedded recipes and layers to customize Linux images
+Strong debugging and performance analysis skills, including the ability to diagnose hardware/software integration issues and profile CPU and memory usage on target hardware
+A practical understanding of IP networking fundamentals, including addressing, routing, and packet forwarding, and an interest in developing and debugging networking software. Experience from a home lab, personal project, or open-source contribution counts alongside professional experience
+Experience with automated testing, validation tooling, or hardware/software integration testing, and familiarity with CI pipelines, Git, and code review
+Strong communication and collaboration skills, with the ability to work across networking, FPGA, and embedded software teams
+Willingness to use AI-assisted engineering tools with sound judgment and verify their output
+Bonus Points:
+Master’s degree in Computer Science, Computer Engineering, or a related field
+Experience developing software for aerospace applications
+Experience implementing or extending networking protocols, developing routing or forwarding software, or programming packet-processing pipelines
+Familiarity with Containerlab or similar tools for building repeatable network test topologies, especially for automated validation in CI
+Hands-on debugging of packet flow across Linux and FPGA or other hardware datapaths
+Experience validating network behaviour during link failures, route changes, or traffic bursts
+Experience implementing embedded security features such as secure boot, hardware security modules (HSMs), certificate and key management, authentication, or encrypted communications
+Employment Equity & Accommodation Statement
+Kepler Communications is an equal opportunity employer committed to building a diverse and inclusive workplace. We welcome applications from all qualified individuals, including women, Indigenous peoples, persons with disabilities, members of visible minorities, and people of all sexual orientations and gender identities.
+If you require accommodation during any stage of the recruitment process, please contact our People & Culture team at accommodation@kepler.space, and we will work with you to meet your needs.
+At Kepler Communications, all hiring decisions are made by people. Human recruiters are involved in every step of our recruitment process. We use AI-based tools (such as Lever AI and HireEZ) to assist with the initial review of applications by ranking candidates based on job-relevant criteria. These tools support - but do not replace - human judgment.
+
+----------------------------------------------
+Here is my professional experience.
+
+I worked at LaborFirst from 2025-06-01 to 2026-10-01.
+I worked at LCG, INC from 2022-06-01 to 2025-05-01.
+I worked at INHERENT TECHNOLOGIES from 2019-09-01 to 2022-05-01.
+I worked at SILVERADO TECHNOLOGIES from 2015-05-01 to 2019-06-01.
+I worked at MYTEK NETWORK SOLUTIONS from 2012-04-01 to 2015-03-01.
+
+Convert the generated resume above into this Format. Don't change any contents of the above generated resume.
+Technical contents in each experience sentence should be adapted to company duration.
+
+    HTML Strings using <p>, <strong>.
+    <Summary> -
+        No contact information. only summary sentences.
+    <Skills> - 
+        In the Skills section, please include a broader range of relevant skills. Use only technical skills and industry-standard keywords, prefer commonly recognized abbreviations (e.g., CI/CD, ETL, API, SQL, AWS, Azure), and avoid descriptive phrases, soft skills, or explanatory text. Each sentence should has a style - {Broder Name}: {Skills...}.
+    <gen_company> - 
+        Elaborate on my experience, incorporating as many of the extracted keywords as possible.
+    <Job Titles> -
+        Show only one role for the job title for each company. I dont want two closely related roles combined into one job title.
+    <Challenge/Strategy> - 
+        create one <li> challenges/strategy tag for each of all my companies, use <strong> tags
+        
+Output Format.
+    <div id="resume_9226">
+        <div id="gen_summary">
+            one <p> tag
+        </div>
+        <ul id="gen_skill">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="laborfirst">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="lcg, inc">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="inherent technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="silverado technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="mytek network solutions">
+            <li>, <strong> only
+        </ul>
+        <ul id="gen_job_titles_9226">
+            <li class="gen_job_titles" data-id="laborfirst">laborfirst Job Title</li>
+            <li class="gen_job_titles" data-id="lcg, inc">lcg, inc Job Title</li>
+            <li class="gen_job_titles" data-id="inherent technologies">inherent technologies Job Title</li>
+            <li class="gen_job_titles" data-id="silverado technologies">silverado technologies Job Title</li>
+            <li class="gen_job_titles" data-id="mytek network solutions">mytek network solutions Job Title</li>
+        </ul>
+        <ul id="gen_challenge_strategy_9226">
+            <li class="gen_challenge_strategy" data-id="laborfirst"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="lcg, inc"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="inherent technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="silverado technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="mytek network solutions"><strong>Challenge/Strategy: </strong>...</li>
+        </ul>
+    <div>
+
+Dont use ** string. If you did, use <strong> instead. Make it easy to copy.
+

@@ -1,0 +1,212 @@
+Industrial Application Developer (Rust/C#/Python)
+Tesco Automation
+•
+Remote
+Apply with Indeed
+
+
+
+Job details
+Pay information not provided
+401(k), 401(k) matching, Paid time off, Flexible schedule
+Full-time
+Remote
+Full job description
+About Tesco Automation
+
+Tesco Automation is a leading system integrator and consultant specializing in substation and distribution automation, with deep expertise in IEC 61850 digital substation technologies. We deliver turnkey solutions, multi-vendor integration, protection & control systems, and hands-on training across the globe. Our focus on open, interoperable, and future-ready grid modernization helps utilities, data centers, and industrial clients achieve reliable, high-performance power systems.
+
+Position Summary
+
+We are seeking an Industrial Application Developer to design, develop, and maintain cross-platform industrial software that supports the electric utility industry. In this role, you will build reliable, secure, and high-performing software that runs across Windows, Linux, and macOS, working from initial concept through deployment. Because our software is used in critical power infrastructure, we are looking for someone with experience developing industrial applications, where reliability is essential. Our core languages are Rust, C#, and Python. Rust experience is a strong asset, and we will support a strong programmer in learning it. You will collaborate closely with engineers, stakeholders, and end users to turn requirements into intuitive features, while helping shape our internal coding standards and development practices. Experience with industry communication protocols such as IEC 61850 and MQTT is a plus, but we will support the right candidate in learning them. This is an excellent opportunity for a developer who enjoys solving complex problems and wants their work to have a real impact on critical power infrastructure.
+
+Responsibilities
+
+Design, develop, and maintain industrial software applications and tools.
+Implement new features and user interface components that are intuitive, reliable, and performant.
+Build, test, and validate software across multiple operating systems, including Windows, Linux, and macOS.
+Write clean, well-documented, and maintainable code, and participate in code reviews with the development team.
+Troubleshoot, debug, and resolve software defects and performance bottlenecks.
+Collaborate with stakeholders and end users to gather requirements and translate them into functional features.
+Establish and maintain internal coding standards and development best practices.
+Learn and apply communication protocol specifications used in the electric utility industry, such as IEC 61850, Modbus, and MQTT/MQTTS.
+Qualifications and Requirements
+
+Education:
+
+Bachelor’s or higher level degree in computer science or engineering is required.
+Experience:
+
+5+ years of progressive experience in software development, including designing and building applications from concept to deployment.
+Experience developing industrial applications, such as utility, automation, or control systems, where reliability and safety are critical.
+Technical Expertise:
+
+Proficiency in at least one of Rust, C#, or Python, with two or more preferred. Candidates interested in learning Rust are encouraged to apply.
+Experience with application frameworks and UI development.
+Experience building and deploying cross-platform applications.
+Experience with SQL and relational databases, including writing efficient queries, designing schemas, and integrating databases into applications.
+Familiarity with software design patterns and architecture principles, such as MVVM (Model-View-ViewModel) or MVC (Model-View-Controller).
+Experience with Git and collaborative development workflows.
+Comfortable working in modern IDEs, such as JetBrains Rider, Visual Studio, or VS Code.
+Experience with AI-assisted development tools or integrating AI capabilities into applications.
+Experience with C, C++, or Java is a plus.
+Working knowledge of IEC 61850 and MQTT is a plus.
+Strong problem-solving skills and attention to detail.
+Benefits:
+
+401(k)
+401(k) matching
+Flexible schedule
+Paid time off
+Application Question(s):
+
+Are you legally eligible to work in Canada or the United States without sponsorship?
+Do you have experience developing software for industrial, utility, automation, or control systems?
+Which of the following languages are you proficient in? (Select all that apply)
+Rust / C# / Python / None of these
+
+Work Location: Remote----------------------------------------------
+Here is basic information you should use.
+Name: Matthew Billups
+Email: mbillups982@gmail.com
+Phone: +17377101427
+Address: Phoenix, AZ
+University: Fort Lewis College - Bachelor of Computer Science and Information Systems
+
+----------------------------------------------
+Here is the Job Description.
+
+Industrial Application Developer (Rust/C#/Python)
+Tesco Automation
+•
+Remote
+Apply with Indeed
+
+
+
+Job details
+Pay information not provided
+401(k), 401(k) matching, Paid time off, Flexible schedule
+Full-time
+Remote
+Full job description
+About Tesco Automation
+
+Tesco Automation is a leading system integrator and consultant specializing in substation and distribution automation, with deep expertise in IEC 61850 digital substation technologies. We deliver turnkey solutions, multi-vendor integration, protection & control systems, and hands-on training across the globe. Our focus on open, interoperable, and future-ready grid modernization helps utilities, data centers, and industrial clients achieve reliable, high-performance power systems.
+
+Position Summary
+
+We are seeking an Industrial Application Developer to design, develop, and maintain cross-platform industrial software that supports the electric utility industry. In this role, you will build reliable, secure, and high-performing software that runs across Windows, Linux, and macOS, working from initial concept through deployment. Because our software is used in critical power infrastructure, we are looking for someone with experience developing industrial applications, where reliability is essential. Our core languages are Rust, C#, and Python. Rust experience is a strong asset, and we will support a strong programmer in learning it. You will collaborate closely with engineers, stakeholders, and end users to turn requirements into intuitive features, while helping shape our internal coding standards and development practices. Experience with industry communication protocols such as IEC 61850 and MQTT is a plus, but we will support the right candidate in learning them. This is an excellent opportunity for a developer who enjoys solving complex problems and wants their work to have a real impact on critical power infrastructure.
+
+Responsibilities
+
+Design, develop, and maintain industrial software applications and tools.
+Implement new features and user interface components that are intuitive, reliable, and performant.
+Build, test, and validate software across multiple operating systems, including Windows, Linux, and macOS.
+Write clean, well-documented, and maintainable code, and participate in code reviews with the development team.
+Troubleshoot, debug, and resolve software defects and performance bottlenecks.
+Collaborate with stakeholders and end users to gather requirements and translate them into functional features.
+Establish and maintain internal coding standards and development best practices.
+Learn and apply communication protocol specifications used in the electric utility industry, such as IEC 61850, Modbus, and MQTT/MQTTS.
+Qualifications and Requirements
+
+Education:
+
+Bachelor’s or higher level degree in computer science or engineering is required.
+Experience:
+
+5+ years of progressive experience in software development, including designing and building applications from concept to deployment.
+Experience developing industrial applications, such as utility, automation, or control systems, where reliability and safety are critical.
+Technical Expertise:
+
+Proficiency in at least one of Rust, C#, or Python, with two or more preferred. Candidates interested in learning Rust are encouraged to apply.
+Experience with application frameworks and UI development.
+Experience building and deploying cross-platform applications.
+Experience with SQL and relational databases, including writing efficient queries, designing schemas, and integrating databases into applications.
+Familiarity with software design patterns and architecture principles, such as MVVM (Model-View-ViewModel) or MVC (Model-View-Controller).
+Experience with Git and collaborative development workflows.
+Comfortable working in modern IDEs, such as JetBrains Rider, Visual Studio, or VS Code.
+Experience with AI-assisted development tools or integrating AI capabilities into applications.
+Experience with C, C++, or Java is a plus.
+Working knowledge of IEC 61850 and MQTT is a plus.
+Strong problem-solving skills and attention to detail.
+Benefits:
+
+401(k)
+401(k) matching
+Flexible schedule
+Paid time off
+Application Question(s):
+
+Are you legally eligible to work in Canada or the United States without sponsorship?
+Do you have experience developing software for industrial, utility, automation, or control systems?
+Which of the following languages are you proficient in? (Select all that apply)
+Rust / C# / Python / None of these
+
+Work Location: Remote
+
+----------------------------------------------
+Here is my professional experience.
+
+I worked at LaborFirst from 2025-06-01 to 2026-10-01.
+I worked at LCG, INC from 2022-06-01 to 2025-05-01.
+I worked at INHERENT TECHNOLOGIES from 2019-09-01 to 2022-05-01.
+I worked at SILVERADO TECHNOLOGIES from 2015-05-01 to 2019-06-01.
+I worked at MYTEK NETWORK SOLUTIONS from 2012-04-01 to 2015-03-01.
+
+Convert the generated resume above into this Format. Don't change any contents of the above generated resume.
+Technical contents in each experience sentence should be adapted to company duration.
+
+    HTML Strings using <p>, <strong>.
+    <Summary> -
+        No contact information. only summary sentences.
+    <Skills> - 
+        In the Skills section, please include a broader range of relevant skills. Use only technical skills and industry-standard keywords, prefer commonly recognized abbreviations (e.g., CI/CD, ETL, API, SQL, AWS, Azure), and avoid descriptive phrases, soft skills, or explanatory text. Each sentence should has a style - {Broder Name}: {Skills...}.
+    <gen_company> - 
+        Elaborate on my experience, incorporating as many of the extracted keywords as possible.
+    <Job Titles> -
+        Show only one role for the job title for each company. I dont want two closely related roles combined into one job title.
+    <Challenge/Strategy> - 
+        create one <li> challenges/strategy tag for each of all my companies, use <strong> tags
+        
+Output Format.
+    <div id="resume_9226">
+        <div id="gen_summary">
+            one <p> tag
+        </div>
+        <ul id="gen_skill">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="laborfirst">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="lcg, inc">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="inherent technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="silverado technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="mytek network solutions">
+            <li>, <strong> only
+        </ul>
+        <ul id="gen_job_titles_9226">
+            <li class="gen_job_titles" data-id="laborfirst">laborfirst Job Title</li>
+            <li class="gen_job_titles" data-id="lcg, inc">lcg, inc Job Title</li>
+            <li class="gen_job_titles" data-id="inherent technologies">inherent technologies Job Title</li>
+            <li class="gen_job_titles" data-id="silverado technologies">silverado technologies Job Title</li>
+            <li class="gen_job_titles" data-id="mytek network solutions">mytek network solutions Job Title</li>
+        </ul>
+        <ul id="gen_challenge_strategy_9226">
+            <li class="gen_challenge_strategy" data-id="laborfirst"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="lcg, inc"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="inherent technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="silverado technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="mytek network solutions"><strong>Challenge/Strategy: </strong>...</li>
+        </ul>
+    <div>
+
+Dont use ** string. If you did, use <strong> instead. Make it easy to copy.
+

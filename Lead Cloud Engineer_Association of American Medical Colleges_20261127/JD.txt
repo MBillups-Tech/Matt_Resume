@@ -1,0 +1,254 @@
+Lead Cloud Engineer
+Association of American Medical Colleges
+•
+Washington, DC • Remote
+•
+$127,100 - $165,000 a year
+Apply on company site
+
+
+
+Job details
+$127,100 - $165,000 a year
+403(b), Employee assistance program
+Full-time
+Remote in Washington, DC
+Full job description
+Who We Are:
+The Association of American Medical Colleges is a not-for-profit association dedicated to transforming health care by supporting the entire spectrum of medical education, medical research, and patient care conducted by our member institutions. We are dedicated to the communities we serve and steadfast in our goal to improve the health of all.
+
+At the AAMC, we are committed to supporting our employees with a comprehensive benefits package designed to promote well-being, professional growth, and work-life balance. Highlights include:
+
+Remote Work – Fully remote work available for most positions
+
+Retirement Savings – Generous 403(b) employer contributions and financial wellness resources, including professional financial advising.
+
+Health & Wellness Perks – Fitness and bicycle subsidies, on-site and virtual wellness programs (live yoga, meditation, mental health webinars, flu shot clinics, and more)
+
+Support & Family Care – Employer paid Employee Assistance Program (EAP) and back-up care options for children, adults, elders, and even pets
+
+Additional information can be found on our website.
+
+How you will make an impact?
+
+Coordinates the activities related to the AWS cloud infrastructure and database, involving the definition, development, and maintenance of procedures, as well as overseeing the study and implementation of new processes and techniques for the area.
+Collaborate with engineers, technologists, and application owners across the company to maintain and support resources running in AWS Cloud
+Projects usage and required capacities based on analysis of existing and emerging products and services.
+Work as a technical lead to drive maintenance of EC2 servers, databases, cloud applications to keep them up to date.
+Works with vendors to evaluate new products and resolve equipment design problems.
+Works independently to create, update, implement and model best practices.
+Discover and lead cloud cost optimization opportunities in AWS.
+Applies in-depth professional level knowledge to independently solve a full range of complex problems and offers sensible solutions.
+Lead and automate AWS cloud infrastructure deployments and integrations using IAC methodologies.
+Develop and use solutions like CI/CD, CloudFormation, GitLab, BitBucket and Scripting to automate patching, maintenance and security of services running in Cloud and On-Prem.
+Deployment and management of RDS Aurora PostgreSQL/Oracle databases infrastructure, ensuring optimal performance, patch compliance, and security, while closely collaborating with the security team to deploy new services and remediate vulnerabilities.
+Identify and implement AWS best practices related to IT Cloud Security gaps, Monitoring, Performance, Resilience and Fault Tolerance.
+Develop resolution of Trusted Advisor recommendations, identify gaps in AWS monitoring and security and implement solutions using Cloudwatch, AWS services, Splunk and CI/CD pipelines.
+Implement best practices to improve availability of the business applications using Docker containers, ECS, EKS, Postgres DB and Serverless architecture.
+Develop Blue/Green deployment for databases. Develop non-zero outage automated application deployments.
+Establish and maintain monitoring systems to track cloud performance and availability.
+Lead incident response efforts, ensuring timely resolution and minimal impact on business operations.
+Work as a technical lead to drive maintenance of compute servers, databases, cloud applications to keep them up to date.
+Identify opportunities to reduce AWS and Azure IT infrastructure cloud spend that includes databases, servers, cloud applications and work with managed service partners to implement those initiatives.
+
+Telework: This is a remote-eligible position at AAMC. Candidates may reside anywhere within the contiguous United States, excluding California, Massachusetts, New York, and Oregon.
+
+
+What you will bring to the role
+
+Required Qualifications:
+
+
+Bachelor’s degree or foreign equivalent degree in Computer Science, Electronics Engineering or related technical field followed by 8 years of progressively responsible professional infrastructure engineering experience.
+
+Experience must include:
+
+
+5 years of experience with Advanced Amazon Web Services (AWS)
+5 years of experience with Hybrid Cloud or enterprise virtualized Platforms such as VMware.
+4 years of experience with DevOps Automation, Scripting, CI/CD tools, GIT and BitBucket.
+4 years of experience with Lamdba, ECS, EKS, ALB, WAF, EFS, FSx, S3, Backup, and Aurora Postgres.
+3 years of experience with AWS Security, Automation and Monitoring (CloudWatch).
+3 years of experience with laC tools such as CloudFormation, AWS CDK, Docker Containers and ECR.
+3 years of experience with the configuration and support of multiple, complex RDS Databases in AWS environment.
+2 years of experience with Splunk and New Relic.
+
+SALARY: $127,100 to $165,000/per year.
+
+
+LOCATION: 655 K Street, NW, Suite 100, Washington, D.C. 20001
+
+
+Remote Work Eligibility
+
+This is a remote-eligible position at AAMC. Candidates may reside anywhere within the contiguous United States, excluding California, Massachusetts, New York, and Oregon.
+The AAMC is an Equal Opportunity Employer. The AAMC is committed to an Equal Employment Opportunity policy in recruitment, hiring, career advancement, and all other personnel practices. The AAMC will not discriminate on the basis of race, color, sex, national origin, religion, age, marital status, personal appearance, sexual orientation, gender identity or expression, family responsibilities, matriculation, political affiliation, genetic information, disability, past or current military service, or any other legally protected characteristic. The AAMC is committed to the full inclusion of all qualified individuals. As part of this commitment, the AAMC will ensure that people with disabilities are provided reasonable accommodations. If reasonable accommodation is needed to participate in the job application or interview process, perform essential job functions, and/or receive other benefits and privileges of employment, please contact the talent acquisition team.
+
+Please attach a resume as part of the application process. It is important that files DO NOT include periods ( . ) within the file name.
+
+BROWSER REQUIREMENTS: Applications must be submitted using Chrome, Mozilla Firefox, Safari, or Microsoft Edge.----------------------------------------------
+Here is basic information you should use.
+Name: Matthew Billups
+Email: mbillups982@gmail.com
+Phone: +17377101427
+Address: Phoenix, AZ
+University: Fort Lewis College - Bachelor of Computer Science and Information Systems
+
+----------------------------------------------
+Here is the Job Description.
+
+Lead Cloud Engineer
+Association of American Medical Colleges
+•
+Washington, DC • Remote
+•
+$127,100 - $165,000 a year
+Apply on company site
+
+
+
+Job details
+$127,100 - $165,000 a year
+403(b), Employee assistance program
+Full-time
+Remote in Washington, DC
+Full job description
+Who We Are:
+The Association of American Medical Colleges is a not-for-profit association dedicated to transforming health care by supporting the entire spectrum of medical education, medical research, and patient care conducted by our member institutions. We are dedicated to the communities we serve and steadfast in our goal to improve the health of all.
+
+At the AAMC, we are committed to supporting our employees with a comprehensive benefits package designed to promote well-being, professional growth, and work-life balance. Highlights include:
+
+Remote Work – Fully remote work available for most positions
+
+Retirement Savings – Generous 403(b) employer contributions and financial wellness resources, including professional financial advising.
+
+Health & Wellness Perks – Fitness and bicycle subsidies, on-site and virtual wellness programs (live yoga, meditation, mental health webinars, flu shot clinics, and more)
+
+Support & Family Care – Employer paid Employee Assistance Program (EAP) and back-up care options for children, adults, elders, and even pets
+
+Additional information can be found on our website.
+
+How you will make an impact?
+
+Coordinates the activities related to the AWS cloud infrastructure and database, involving the definition, development, and maintenance of procedures, as well as overseeing the study and implementation of new processes and techniques for the area.
+Collaborate with engineers, technologists, and application owners across the company to maintain and support resources running in AWS Cloud
+Projects usage and required capacities based on analysis of existing and emerging products and services.
+Work as a technical lead to drive maintenance of EC2 servers, databases, cloud applications to keep them up to date.
+Works with vendors to evaluate new products and resolve equipment design problems.
+Works independently to create, update, implement and model best practices.
+Discover and lead cloud cost optimization opportunities in AWS.
+Applies in-depth professional level knowledge to independently solve a full range of complex problems and offers sensible solutions.
+Lead and automate AWS cloud infrastructure deployments and integrations using IAC methodologies.
+Develop and use solutions like CI/CD, CloudFormation, GitLab, BitBucket and Scripting to automate patching, maintenance and security of services running in Cloud and On-Prem.
+Deployment and management of RDS Aurora PostgreSQL/Oracle databases infrastructure, ensuring optimal performance, patch compliance, and security, while closely collaborating with the security team to deploy new services and remediate vulnerabilities.
+Identify and implement AWS best practices related to IT Cloud Security gaps, Monitoring, Performance, Resilience and Fault Tolerance.
+Develop resolution of Trusted Advisor recommendations, identify gaps in AWS monitoring and security and implement solutions using Cloudwatch, AWS services, Splunk and CI/CD pipelines.
+Implement best practices to improve availability of the business applications using Docker containers, ECS, EKS, Postgres DB and Serverless architecture.
+Develop Blue/Green deployment for databases. Develop non-zero outage automated application deployments.
+Establish and maintain monitoring systems to track cloud performance and availability.
+Lead incident response efforts, ensuring timely resolution and minimal impact on business operations.
+Work as a technical lead to drive maintenance of compute servers, databases, cloud applications to keep them up to date.
+Identify opportunities to reduce AWS and Azure IT infrastructure cloud spend that includes databases, servers, cloud applications and work with managed service partners to implement those initiatives.
+
+Telework: This is a remote-eligible position at AAMC. Candidates may reside anywhere within the contiguous United States, excluding California, Massachusetts, New York, and Oregon.
+
+
+What you will bring to the role
+
+Required Qualifications:
+
+
+Bachelor’s degree or foreign equivalent degree in Computer Science, Electronics Engineering or related technical field followed by 8 years of progressively responsible professional infrastructure engineering experience.
+
+Experience must include:
+
+
+5 years of experience with Advanced Amazon Web Services (AWS)
+5 years of experience with Hybrid Cloud or enterprise virtualized Platforms such as VMware.
+4 years of experience with DevOps Automation, Scripting, CI/CD tools, GIT and BitBucket.
+4 years of experience with Lamdba, ECS, EKS, ALB, WAF, EFS, FSx, S3, Backup, and Aurora Postgres.
+3 years of experience with AWS Security, Automation and Monitoring (CloudWatch).
+3 years of experience with laC tools such as CloudFormation, AWS CDK, Docker Containers and ECR.
+3 years of experience with the configuration and support of multiple, complex RDS Databases in AWS environment.
+2 years of experience with Splunk and New Relic.
+
+SALARY: $127,100 to $165,000/per year.
+
+
+LOCATION: 655 K Street, NW, Suite 100, Washington, D.C. 20001
+
+
+Remote Work Eligibility
+
+This is a remote-eligible position at AAMC. Candidates may reside anywhere within the contiguous United States, excluding California, Massachusetts, New York, and Oregon.
+The AAMC is an Equal Opportunity Employer. The AAMC is committed to an Equal Employment Opportunity policy in recruitment, hiring, career advancement, and all other personnel practices. The AAMC will not discriminate on the basis of race, color, sex, national origin, religion, age, marital status, personal appearance, sexual orientation, gender identity or expression, family responsibilities, matriculation, political affiliation, genetic information, disability, past or current military service, or any other legally protected characteristic. The AAMC is committed to the full inclusion of all qualified individuals. As part of this commitment, the AAMC will ensure that people with disabilities are provided reasonable accommodations. If reasonable accommodation is needed to participate in the job application or interview process, perform essential job functions, and/or receive other benefits and privileges of employment, please contact the talent acquisition team.
+
+Please attach a resume as part of the application process. It is important that files DO NOT include periods ( . ) within the file name.
+
+BROWSER REQUIREMENTS: Applications must be submitted using Chrome, Mozilla Firefox, Safari, or Microsoft Edge.
+
+----------------------------------------------
+Here is my professional experience.
+
+I worked at LaborFirst from 2025-06-01 to 2026-10-01.
+I worked at LCG, INC from 2022-06-01 to 2025-05-01.
+I worked at INHERENT TECHNOLOGIES from 2019-09-01 to 2022-05-01.
+I worked at SILVERADO TECHNOLOGIES from 2015-05-01 to 2019-06-01.
+I worked at MYTEK NETWORK SOLUTIONS from 2012-04-01 to 2015-03-01.
+
+Convert the generated resume above into this Format. Don't change any contents of the above generated resume.
+Technical contents in each experience sentence should be adapted to company duration.
+
+    HTML Strings using <p>, <strong>.
+    <Summary> -
+        No contact information. only summary sentences.
+    <Skills> - 
+        In the Skills section, please include a broader range of relevant skills. Use only technical skills and industry-standard keywords, prefer commonly recognized abbreviations (e.g., CI/CD, ETL, API, SQL, AWS, Azure), and avoid descriptive phrases, soft skills, or explanatory text. Each sentence should has a style - {Broder Name}: {Skills...}.
+    <gen_company> - 
+        Elaborate on my experience, incorporating as many of the extracted keywords as possible.
+    <Job Titles> -
+        Show only one role for the job title for each company. I dont want two closely related roles combined into one job title.
+    <Challenge/Strategy> - 
+        create one <li> challenges/strategy tag for each of all my companies, use <strong> tags
+        
+Output Format.
+    <div id="resume_9226">
+        <div id="gen_summary">
+            one <p> tag
+        </div>
+        <ul id="gen_skill">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="laborfirst">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="lcg, inc">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="inherent technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="silverado technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="mytek network solutions">
+            <li>, <strong> only
+        </ul>
+        <ul id="gen_job_titles_9226">
+            <li class="gen_job_titles" data-id="laborfirst">laborfirst Job Title</li>
+            <li class="gen_job_titles" data-id="lcg, inc">lcg, inc Job Title</li>
+            <li class="gen_job_titles" data-id="inherent technologies">inherent technologies Job Title</li>
+            <li class="gen_job_titles" data-id="silverado technologies">silverado technologies Job Title</li>
+            <li class="gen_job_titles" data-id="mytek network solutions">mytek network solutions Job Title</li>
+        </ul>
+        <ul id="gen_challenge_strategy_9226">
+            <li class="gen_challenge_strategy" data-id="laborfirst"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="lcg, inc"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="inherent technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="silverado technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="mytek network solutions"><strong>Challenge/Strategy: </strong>...</li>
+        </ul>
+    <div>
+
+Dont use ** string. If you did, use <strong> instead. Make it easy to copy.
+

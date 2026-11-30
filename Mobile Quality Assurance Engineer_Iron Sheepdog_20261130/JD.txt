@@ -1,0 +1,312 @@
+Mobile Quality Assurance Engineer
+Iron Sheepdog
+•
+Williamsburg, VA • Remote
+•
+$90,000 - $114,000 a year
+Apply on company site
+
+
+
+Job details
+$90,000 - $114,000 a year
+401(k), Paid time off, Vision insurance, Dental insurance
+Remote in Williamsburg, VA
+Full job description
+Haul Yeah!
+Our team creates an efficient and service-based short haul solution with modern tools that improve the bottom line.
+
+We work together to ensure that brokers, contractors, material suppliers and haulers have what they need to be more successful. We have respect for each other and trust in our ability to problem solve on behalf of our contractors. Our team wants to change the way users think about the dump truck hauling and we are committed to deliver on our brand promise to make hauling simple and smart. And we want to have fun while we do it…haul, yeah!
+
+
+Join our dynamic team and explore exciting career opportunities that align with your skills and aspirations. We are committed to fostering a collaborative environment where innovation thrives.
+Mobile Quality Assurance Engineer
+Powered by P.I.E.
+
+Passion · Intensity · Energy | People · Integrity · Empowerment | Product · Innovation · Efficiency
+
+Every role at Iron Sheepdog is expected to embody the Iron Sheepdog Standard: industry-leading software backed by White-Glove Service and operational excellence, delivered by a flat, fast-moving, transparent, results-driven team.
+
+‍
+POSITION SUMMARY
+The Mobile Quality Assurance Engineer ensures the reliability and performance of Iron Sheepdog's multi-platform fleet and logistics management SaaS — spanning our legacy React web app, modern Next.js web app, React Native mobile application, and backend infrastructure. Sitting within our fully remote Engineering team, this role contributes to and expands our automated testing frameworks and supports every stage of the software development lifecycle. Success in the first 6–12 months means growing, repeatable automated coverage for our mobile application, expanded E2E coverage across our CI suites, and fewer defects reaching the hard-working brokers, contractors, and haulers who depend on our platform every day.
+
+‍
+KEY RESPONSIBILITIES
+Test Automation & Framework Development
+
+Write, maintain, and expand end-to-end (E2E) testing coverage using Cypress across our parallel CI suites.
+Contribute to the setup and ongoing expansion of our mobile automation framework using Playwright or a comparable tool (e.g., Detox, Appium), establishing repeatable, scalable automated test coverage for our React Native application.
+Write unit tests using Jest to ensure code quality across components and utility functions.
+‍
+Backend & Platform Validation
+
+Validate backend logic, Cloud Functions (Node.js), and Firestore security rules using the Firebase Emulator Suite.
+Collaborate with engineers to test and validate AI-powered features, including Google Vision AI for task photo OCR and Document AI for document classification.
+‍
+CI/CD & Environment Management
+
+Ensure smooth test execution and integration within our Bitbucket CI/CD pipelines.
+Use our library of 95+ Chrome snippets (browser automation scripts and admin utilities) to support environment maintenance and setup.
+‍
+Quality Insights & Collaboration
+
+Use session replay and heatmap tools such as Smartlook to debug UX issues, reproduce bugs, and improve overall application quality.
+Partner closely with the engineering team across all stages of the software development lifecycle, championing a White-Glove standard of quality for every release.
+‍
+QUALIFICATIONS
+Required
+
+2+ years of professional software testing or quality assurance experience.
+Experience testing mobile applications built with React Native.
+Experience with automated testing frameworks — specifically Cypress for E2E testing and Jest for unit testing.
+Hands-on experience with Playwright or another mobile/cross-platform automation framework (Detox, Appium).
+Experience testing modern web applications built with React 18 and Next.js 14.
+Familiarity testing Node.js backends and NoSQL databases, particularly Google Cloud Firestore.
+Experience with Git version control and code-quality tooling such as ESLint and Prettier.
+Strong communication and collaboration skills, with demonstrated success working in a remote team environment.
+‍
+Preferred
+
+Familiarity with Expo and mobile CI/CD pipelines using EAS Build and EAS Submit.
+Understanding of data warehousing and testing data synchronization processes with Google BigQuery.
+Experience testing third-party API integrations such as Twilio, SendGrid, Checkbook.io, or Samsara.
+Exposure to, or strong interest in, testing AI and machine learning applications.
+‍
+PHYSICAL REQUIREMENTS & WORK ENVIRONMENT
+Physical Demands
+
+Ability to remain in a stationary position for extended periods (typically 6–8 hours per day), primarily at a computer workstation.
+Manual dexterity for sustained keyboard, mouse, and mobile device use, including hands-on operation of multiple phones and tablets during testing.
+Visual acuity to review screen-based content, including close inspection of UI layouts, test results, and logs across devices.
+Ability to communicate effectively via video conferencing, Slack, and other remote collaboration tools.
+‍
+Work Environment
+
+Primary work environment: fully remote home office within an approved state.
+Noise level: typically quiet to moderate, consistent with a home-office setting.
+Requires a dedicated, distraction-minimized workspace and reliable high-speed internet connection.
+‍
+The physical demands and work environment characteristics described here are representative of those an employee encounters while performing the essential functions of this job. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions. This description is not exhaustive and does not create a contract of employment.
+
+‍
+COMPENSATION & TOTAL REWARDS
+The anticipated base pay range for this role is $90,000 – $114,000 annually, determined by experience, qualifications, and internal equity within Iron Sheepdog's compensation framework.
+
+‍
+Iron Sheepdog offers a competitive Total Rewards package, including:
+
+Base salary and performance-based bonus (role-dependent)
+401(k) retirement plan
+Health, dental, and vision insurance
+Paid time off and company holidays
+Fully remote work environment
+‍
+EQUAL EMPLOYMENT OPPORTUNITY & MULTI-STATE COMPLIANCE
+Iron Sheepdog is an Equal Opportunity Employer. We do not discriminate on the basis of race, color, religion, sex, national origin, age, disability, genetic information, veteran status, sexual orientation, gender identity, or any other status protected by applicable federal, state, or local law.
+
+‍
+Iron Sheepdog is committed to providing reasonable accommodations to qualified individuals with disabilities in accordance with the Americans with Disabilities Act (ADA) and applicable state law. Applicants requiring accommodation during the application or interview process should contact People & Talent.
+
+‍
+Employment with Iron Sheepdog is at-will, meaning either the employee or the company may terminate the employment relationship at any time, with or without cause or notice, except as otherwise required by law.
+
+‍
+Offers of employment are contingent upon successful completion of a background check and, where applicable under state law, verification of work authorization (E-Verify), consistent with all applicable "ban-the-box" and fair-chance hiring laws in the posting location.
+
+‍
+This job description is intended to describe the general nature and level of work performed. It is not an exhaustive list of all duties, responsibilities, and qualifications required, and duties may be added, changed, or reassigned at any time.----------------------------------------------
+Here is basic information you should use.
+Name: Matthew Billups
+Email: mbillups982@gmail.com
+Phone: +17377101427
+Address: Phoenix, AZ
+University: Fort Lewis College - Bachelor of Computer Science and Information Systems
+
+----------------------------------------------
+Here is the Job Description.
+
+Mobile Quality Assurance Engineer
+Iron Sheepdog
+•
+Williamsburg, VA • Remote
+•
+$90,000 - $114,000 a year
+Apply on company site
+
+
+
+Job details
+$90,000 - $114,000 a year
+401(k), Paid time off, Vision insurance, Dental insurance
+Remote in Williamsburg, VA
+Full job description
+Haul Yeah!
+Our team creates an efficient and service-based short haul solution with modern tools that improve the bottom line.
+
+We work together to ensure that brokers, contractors, material suppliers and haulers have what they need to be more successful. We have respect for each other and trust in our ability to problem solve on behalf of our contractors. Our team wants to change the way users think about the dump truck hauling and we are committed to deliver on our brand promise to make hauling simple and smart. And we want to have fun while we do it…haul, yeah!
+
+
+Join our dynamic team and explore exciting career opportunities that align with your skills and aspirations. We are committed to fostering a collaborative environment where innovation thrives.
+Mobile Quality Assurance Engineer
+Powered by P.I.E.
+
+Passion · Intensity · Energy | People · Integrity · Empowerment | Product · Innovation · Efficiency
+
+Every role at Iron Sheepdog is expected to embody the Iron Sheepdog Standard: industry-leading software backed by White-Glove Service and operational excellence, delivered by a flat, fast-moving, transparent, results-driven team.
+
+‍
+POSITION SUMMARY
+The Mobile Quality Assurance Engineer ensures the reliability and performance of Iron Sheepdog's multi-platform fleet and logistics management SaaS — spanning our legacy React web app, modern Next.js web app, React Native mobile application, and backend infrastructure. Sitting within our fully remote Engineering team, this role contributes to and expands our automated testing frameworks and supports every stage of the software development lifecycle. Success in the first 6–12 months means growing, repeatable automated coverage for our mobile application, expanded E2E coverage across our CI suites, and fewer defects reaching the hard-working brokers, contractors, and haulers who depend on our platform every day.
+
+‍
+KEY RESPONSIBILITIES
+Test Automation & Framework Development
+
+Write, maintain, and expand end-to-end (E2E) testing coverage using Cypress across our parallel CI suites.
+Contribute to the setup and ongoing expansion of our mobile automation framework using Playwright or a comparable tool (e.g., Detox, Appium), establishing repeatable, scalable automated test coverage for our React Native application.
+Write unit tests using Jest to ensure code quality across components and utility functions.
+‍
+Backend & Platform Validation
+
+Validate backend logic, Cloud Functions (Node.js), and Firestore security rules using the Firebase Emulator Suite.
+Collaborate with engineers to test and validate AI-powered features, including Google Vision AI for task photo OCR and Document AI for document classification.
+‍
+CI/CD & Environment Management
+
+Ensure smooth test execution and integration within our Bitbucket CI/CD pipelines.
+Use our library of 95+ Chrome snippets (browser automation scripts and admin utilities) to support environment maintenance and setup.
+‍
+Quality Insights & Collaboration
+
+Use session replay and heatmap tools such as Smartlook to debug UX issues, reproduce bugs, and improve overall application quality.
+Partner closely with the engineering team across all stages of the software development lifecycle, championing a White-Glove standard of quality for every release.
+‍
+QUALIFICATIONS
+Required
+
+2+ years of professional software testing or quality assurance experience.
+Experience testing mobile applications built with React Native.
+Experience with automated testing frameworks — specifically Cypress for E2E testing and Jest for unit testing.
+Hands-on experience with Playwright or another mobile/cross-platform automation framework (Detox, Appium).
+Experience testing modern web applications built with React 18 and Next.js 14.
+Familiarity testing Node.js backends and NoSQL databases, particularly Google Cloud Firestore.
+Experience with Git version control and code-quality tooling such as ESLint and Prettier.
+Strong communication and collaboration skills, with demonstrated success working in a remote team environment.
+‍
+Preferred
+
+Familiarity with Expo and mobile CI/CD pipelines using EAS Build and EAS Submit.
+Understanding of data warehousing and testing data synchronization processes with Google BigQuery.
+Experience testing third-party API integrations such as Twilio, SendGrid, Checkbook.io, or Samsara.
+Exposure to, or strong interest in, testing AI and machine learning applications.
+‍
+PHYSICAL REQUIREMENTS & WORK ENVIRONMENT
+Physical Demands
+
+Ability to remain in a stationary position for extended periods (typically 6–8 hours per day), primarily at a computer workstation.
+Manual dexterity for sustained keyboard, mouse, and mobile device use, including hands-on operation of multiple phones and tablets during testing.
+Visual acuity to review screen-based content, including close inspection of UI layouts, test results, and logs across devices.
+Ability to communicate effectively via video conferencing, Slack, and other remote collaboration tools.
+‍
+Work Environment
+
+Primary work environment: fully remote home office within an approved state.
+Noise level: typically quiet to moderate, consistent with a home-office setting.
+Requires a dedicated, distraction-minimized workspace and reliable high-speed internet connection.
+‍
+The physical demands and work environment characteristics described here are representative of those an employee encounters while performing the essential functions of this job. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions. This description is not exhaustive and does not create a contract of employment.
+
+‍
+COMPENSATION & TOTAL REWARDS
+The anticipated base pay range for this role is $90,000 – $114,000 annually, determined by experience, qualifications, and internal equity within Iron Sheepdog's compensation framework.
+
+‍
+Iron Sheepdog offers a competitive Total Rewards package, including:
+
+Base salary and performance-based bonus (role-dependent)
+401(k) retirement plan
+Health, dental, and vision insurance
+Paid time off and company holidays
+Fully remote work environment
+‍
+EQUAL EMPLOYMENT OPPORTUNITY & MULTI-STATE COMPLIANCE
+Iron Sheepdog is an Equal Opportunity Employer. We do not discriminate on the basis of race, color, religion, sex, national origin, age, disability, genetic information, veteran status, sexual orientation, gender identity, or any other status protected by applicable federal, state, or local law.
+
+‍
+Iron Sheepdog is committed to providing reasonable accommodations to qualified individuals with disabilities in accordance with the Americans with Disabilities Act (ADA) and applicable state law. Applicants requiring accommodation during the application or interview process should contact People & Talent.
+
+‍
+Employment with Iron Sheepdog is at-will, meaning either the employee or the company may terminate the employment relationship at any time, with or without cause or notice, except as otherwise required by law.
+
+‍
+Offers of employment are contingent upon successful completion of a background check and, where applicable under state law, verification of work authorization (E-Verify), consistent with all applicable "ban-the-box" and fair-chance hiring laws in the posting location.
+
+‍
+This job description is intended to describe the general nature and level of work performed. It is not an exhaustive list of all duties, responsibilities, and qualifications required, and duties may be added, changed, or reassigned at any time.
+
+----------------------------------------------
+Here is my professional experience.
+
+I worked at LaborFirst from 2025-06-01 to 2026-10-01.
+I worked at LCG, INC from 2022-06-01 to 2025-05-01.
+I worked at INHERENT TECHNOLOGIES from 2019-09-01 to 2022-05-01.
+I worked at SILVERADO TECHNOLOGIES from 2015-05-01 to 2019-06-01.
+I worked at MYTEK NETWORK SOLUTIONS from 2012-04-01 to 2015-03-01.
+
+Convert the generated resume above into this Format. Don't change any contents of the above generated resume.
+Technical contents in each experience sentence should be adapted to company duration.
+
+    HTML Strings using <p>, <strong>.
+    <Summary> -
+        No contact information. only summary sentences.
+    <Skills> - 
+        In the Skills section, please include a broader range of relevant skills. Use only technical skills and industry-standard keywords, prefer commonly recognized abbreviations (e.g., CI/CD, ETL, API, SQL, AWS, Azure), and avoid descriptive phrases, soft skills, or explanatory text. Each sentence should has a style - {Broder Name}: {Skills...}.
+    <gen_company> - 
+        Elaborate on my experience, incorporating as many of the extracted keywords as possible.
+    <Job Titles> -
+        Show only one role for the job title for each company. I dont want two closely related roles combined into one job title.
+    <Challenge/Strategy> - 
+        create one <li> challenges/strategy tag for each of all my companies, use <strong> tags
+        
+Output Format.
+    <div id="resume_9226">
+        <div id="gen_summary">
+            one <p> tag
+        </div>
+        <ul id="gen_skill">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="laborfirst">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="lcg, inc">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="inherent technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="silverado technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="mytek network solutions">
+            <li>, <strong> only
+        </ul>
+        <ul id="gen_job_titles_9226">
+            <li class="gen_job_titles" data-id="laborfirst">laborfirst Job Title</li>
+            <li class="gen_job_titles" data-id="lcg, inc">lcg, inc Job Title</li>
+            <li class="gen_job_titles" data-id="inherent technologies">inherent technologies Job Title</li>
+            <li class="gen_job_titles" data-id="silverado technologies">silverado technologies Job Title</li>
+            <li class="gen_job_titles" data-id="mytek network solutions">mytek network solutions Job Title</li>
+        </ul>
+        <ul id="gen_challenge_strategy_9226">
+            <li class="gen_challenge_strategy" data-id="laborfirst"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="lcg, inc"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="inherent technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="silverado technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="mytek network solutions"><strong>Challenge/Strategy: </strong>...</li>
+        </ul>
+    <div>
+
+Dont use ** string. If you did, use <strong> instead. Make it easy to copy.
+

@@ -1,0 +1,55 @@
+Senior Deployed AI Engineer
+Teravision Technologies
+•
+Pinecrest, FL 33156 • Remote
+Apply on company site
+
+
+
+Job details
+Pay information not provided
+Remote in Pinecrest, FL 33156
+Full job description
+Forward Deployed AI Engineer, Agentic Commerce
+
+Our client is investing in agentic commerce: AI agents that shop and pay on behalf of people. Alongside that comes “Know Your Agent” (KYA), the practices and
+
+open standards used to verify AI agents and who they act for.
+
+We are building a team of senior engineers to work embedded with the client’s own team. We are looking for software engineers with strong backend
+
+fundamentals and hands-on experience building AI agents, who are comfortable working inside a client’s team. A background in payments, identity or fraud
+
+makes a profile much stronger.
+
+The scope of work will be defined with the client, so this description focuses on the profile rather than a fixed list of tasks.Senior Engineer
+
+5 to 8 years of experience. Meets every must-have below; at least one nice- to-have preferred.
+
+Must-have (all required)
+
+Backend engineering: 5+ years in Python, TypeScript / Node.js, Java or Go, including building and integrating with external APIs (third-party APIs, partner
+integrations, webhooks).
+
+AI agents in production: built at least one AI agent or LLM application used by real users, with tool or function calling. Any stack counts: MCP, LangGraph,
+OpenAI or Anthropic SDKs, CrewAI or custom. Courses or demos alone do not count.
+
+Web authentication: hands-on experience with OAuth 2.0 / OpenID Connect, JWT, API keys or request signing.
+
+Cloud delivery: deployed services on AWS, GCP or Azure, with containers and CI/CD.
+
+Client-facing communication: fluent English and comfortable leading technical calls with client and partner engineers.
+
+Location: based in the United States, Canada or Latin America, with at least 4 hours of overlap with US Pacific time.
+
+Nice-to-have (ranked by relevance)
+
+Agentic commerce protocols: AP2, ACP, UCP, Visa Intelligent Commerce or Trusted Agent Protocol, Mastercard Agent Pay, x402. These
+standards are new, so any hands-on experience stands out.
+
+Payments: card payments, tokenization, payment processor or acquirer APIs (Stripe, Adyen, Visa or Mastercard developer APIs), 3-D Secure,
+PCI DSS.
+
+Identity, fraud or risk: KYC and identity verification, fraud scoring, device intelligence, bot management.
+
+Cryptographic identity: HTTP Message Signatures, passkeys / FIDO2 / WebAuthn, Verifiable Credentials, SD-JWT, key management.

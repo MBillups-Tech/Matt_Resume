@@ -1,0 +1,150 @@
+Director, Data Engineering - Enterprise Data Platform - Remote
+First American Title Insurance Co
+•
+Santa Ana, CA 92707 • Remote
+•
+$197,200 - $263,000 a year
+Apply with Indeed
+
+
+
+Job details
+$197,200 - $263,000 a year
+Employee stock purchase plan, 401(k), Health insurance, Paid time off, Vision insurance, Dental insurance, Paid sick time
+Full-time
+On call
+Remote in Santa Ana, CA 92707
+Full job description
+The Team You'll Join
+
+At First American, we help people and businesses navigate every stage of the real estate journey with confidence. From title insurance and settlement services to valuation, data, and technology solutions, our teams work together to simplify complex transactions and protect one of life's most important investments. Across every area of our company, our team members are integral to moving the First American mission forward. Come build your future alongside people who genuinely care about your success and the difference you make.
+The Impact You'll Make
+
+Remote Work Welcome
+
+Be part of a transformative engineering organization that is shaping how First American builds and delivers world-class data platforms and AI-enabled capabilities that power the real estate industry.
+
+We are looking for a Director of Data Engineering to shape the shared vision for our Enterprise Data Platform and own the Data Engineering strategy that makes it real. This leader is accountable for platform architecture, technical direction and execution, engineering capacity, operating standards, operational health, and the leadership system—meeting today's analytics, data product, and operational needs while building a governed foundation for future AI capabilities.
+
+You will translate strategy into measurable outcomes, lead a distributed Data Engineering organization through technical and people leaders, and partner with Product, technology, and business leaders to align priorities and outcomes.
+
+What You'll Do
+
+Set the Technical Vision and Platform Strategy
+
+Own and evolve the multi-year Data Engineering strategy and architecture for the Enterprise Data Platform, anticipating business needs and advancing analytics, data products, and AI capabilities.
+
+Set architectural direction across ingestion, transformation, storage, distributed processing, orchestration, analytical and semantic modeling, metadata, data contracts, federation, and consumption.
+
+Drive technical build, buy, modernize, coexist, and retire decisions with accountable partners, using strategic vendors to advance agreed product outcomes and platform strategy while preserving interoperability and sound economics.
+
+Operate the Platform as a Product
+
+Partner with Product on customer needs, desired outcomes, adoption, and customer experience; own the engineering approach to service boundaries, self-service capabilities, and technical delivery.
+
+Partner with Product on priorities and investment tradeoffs, balancing modernization, platform health, delivery, onboarding, support, technical debt, and responsible experimentation.
+
+Partner with Product to measure adoption and business value; own engineering measures for reliability, delivery, cost efficiency, developer experience, and data trust.
+
+Provide Technical and AI-Ready Platform Leadership
+
+Define architecture and operational decision rights; partner with Staff and senior engineers to establish scalable patterns, delegate ownership, and enable autonomy within clear guardrails.
+
+Build a governed AI-ready foundation through metadata and lineage, data and semantic contracts, lifecycle controls, strong data quality, and open interfaces and table formats.
+
+Set the domain's approach to responsible AI-assisted engineering. Evaluate and scale data-platform capabilities that enable AI use cases based on measurable value, security, governance, observability, and human accountability.
+
+Evolve the Operating Model and Partner Across Functions
+
+Own and evolve the Data Engineering operating model; with Product and cross-functional peers, determine the right balance of platform stewardship, domain-aligned data product ownership, federated governance, functional expertise, and delivery accountability.
+
+Establish clear engineering standards, decision rights, and accountability across the distributed organization.
+
+Build High-Performing, Distributed Engineering Teams
+
+Build an inclusive, psychologically safe environment where engineers can grow, challenge ideas constructively, and deliver exceptional results.
+
+Develop technical leads and senior engineers into a strong leadership bench through clear expectations, feedback, coaching, and meaningful delegation.
+
+Own organizational health and talent outcomes for the teams you lead, including hiring, performance, career development, and succession; partner with peer engineering leaders on shared expectations, cross-training, and knowledge distribution.
+
+Drive Delivery and Modernization Excellence
+
+Lead the modernization of production data platforms while protecting downstream consumers, maintaining business continuity, and guiding stakeholders through change.
+
+Establish engineering plans, technical sequencing, and execution discipline across teams, tying delivery to measurable business outcomes.
+
+Own engineering capacity planning and transparent intake, making commitments, dependencies, and delivery risks visible while protecting focus.
+
+Establish Operational Excellence, Trust, and Cost Discipline
+
+Own operational standards across observability, service levels, incident response, on-call, resilience, disaster recovery, release controls, and platform support, ensuring consistent adoption across the domain.
+
+With Security, Privacy, and Governance partners, enforce Data Engineering production-readiness guardrails for access control, lineage, auditability, governance, and data quality.
+
+Drive cost and performance discipline through metrics, postmortems, and automation that strengthen reliability, efficiency, and customer trust.
+
+What You'll Bring
+
+Experience owning the strategy, architecture, and operational outcomes of a large-scale production data platform serving many teams, workloads, data assets, and users.
+
+Deep technical fluency in distributed data processing, Apache Spark, data lakes and lakehouses, cloud data warehouses, hybrid and federated architectures, ingestion, orchestration, and production pipelines.
+
+Strong understanding of cloud networking, identity and access, storage, compute, resilience, and cloud-native services.
+
+Technical fluency in Infrastructure as Code and CI/CD, with experience guiding automated provisioning and delivery using Terraform, GitHub, or comparable tools, including automated quality and governance controls.
+
+Experience modernizing complex data environments and migrating business-critical workloads without disrupting consumers.
+
+Strong architectural and vendor judgment, including evidence-based build/buy tradeoffs across durability, time to value, interoperability, operability, and cost.
+
+Experience partnering with Product to operate an internal platform as a product through customer discovery, self-service, adoption, and outcome measurement.
+
+Experience shaping operating models and leading distributed teams through technical and people leaders in a matrixed organization.
+
+A record of setting technical strategy, guiding investment decisions, and delivering measurable business outcomes in partnership with Product and business leaders.
+
+Practical expertise in operational excellence, governance, security, privacy, data quality, cost management, and performance at scale.
+
+Excellent executive communication and change leadership, with the ability to build alignment and explain the business consequences of technical choices.
+
+Inclusive leadership and a record of developing senior talent, building a leadership bench, and creating accountability for sustained outcomes.
+
+Ideally, You'll Also Have Experience With
+
+Modern lakehouse, cloud data warehouse, and hybrid or federated architectures using Databricks, Snowflake, or comparable platforms.
+
+Designing or migrating data platforms across cloud providers such as Azure, AWS, and GCP, evaluating portability, resilience, security, and cost.
+
+Open table formats, catalogs, lineage, data and semantic modeling, contracts, lifecycle management, federation, and governed access.
+
+Supporting analytics, data science, machine learning, data products, and AI-enabled experiences on a shared platform.
+
+Highly regulated industries such as financial services, insurance, or healthcare.
+
+Pay, Benefits, and Support
+
+Pay Range: $197,200.00 - $263,000.00 Annually This hiring range is a reasonable estimate of the base pay range for this position at the time of posting. Pay is based on a number of factors which may include job-related knowledge, skills, experience, business requirements and geographic location. Based on eligibility, First American offers a comprehensive benefits package including medical, dental, vision, 401k, PTO/paid sick leave and other great benefits like an employee stock purchase plan. Our people first culture is built on creating a workplace where different perspectives are welcomed, respected, and valued. We believe teams are stronger when employees feel supported, included, and encouraged to contribute as themselves. Here, you’ll be part of a culture built on collaboration, respect, accountability, and continuous improvement — so you can do meaningful work, grow your career, and help move our customers, communities, and company forward.
+About First American
+
+First American Financial Corporation (NYSE: FAF) is a premier provider of title, settlement, and risk solutions for real estate transactions. Backed by financial strength and stability built over more than 135 years, the company is leading the digital transformation of the industry through continued investment in proprietary technologies, unmatched data assets, and scalable solutions designed for what’s next.
+
+
+
+First American’s commitment to putting its people first has resulted in numerous accolades, including being named one of the 100 Best Companies to Work For by Great Place to Work® and Fortune Magazine for more than ten consecutive years. The company has also been included on the PEOPLE® Companies that Care and Fortune Best Workplaces lists for Financial Services and Insurance, in addition to earning national recognition as a best place to work for women, parents, and LGBTQ+ employees. These accolades reflect a workplace where collaboration, respect, accountability, and continuous improvement guide how we work together every day.
+
+
+
+Learn more about the company at www.firstam.com.
+
+
+
+**Note that the following statements only apply to candidates who will be working from an unincorporated area within Los Angeles County.**
+
+
+
+First American will consider for employment all qualified applicants, including those with arrest or conviction records, in a manner consistent with the requirements of applicable state and local laws (e.g., the Los Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act).
+
+
+
+First American intends to conduct a review of an applicant’s criminal history in connection with a conditional offer. First American reasonably believes that a criminal history may have a direct, adverse and negative relationship with the following material job duties for this position potentially resulting in the withdrawal of the conditional offer of employment: handling of confidential, proprietary or trade secret information belonging to First American or its customers, administering or facilitating financial transactions, and the ability to meet customer-imposed criminal history requirements.

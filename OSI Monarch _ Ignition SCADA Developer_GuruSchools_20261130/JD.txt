@@ -1,0 +1,337 @@
+OSI Monarch / Ignition SCADA Developer
+GuruSchools
+•
+Spring, TX • Remote
+•
+$110 - $120 an hour
+Apply with Indeed
+
+
+
+Job details
+$110 - $120 an hour
+Contract
+Remote in Spring, TX
+Full job description
+OSI Monarch / Ignition SCADA Developer
+Job Title: OSI Monarch / Ignition SCADA Developer
+Location: Spring, TX (Remote)
+Job Type: 6 Months Contract (Possibility of Extension)
+Pay Rate: $120/hr
+Interview Process: 60-minute Zoom Video Interview
+
+Job Summary
+We are seeking an experienced OSI Monarch / Ignition SCADA Developer to support an ongoing project. The candidate will be responsible for developing SCADA screens, data linking, and implementing grid management solutions. The ideal candidate should have strong hands-on experience with OSI Monarch and be able to contribute from Day 1.
+
+Key Responsibilities
+Collaborate with vendors and project teams to implement software solutions for situational awareness and electrical grid monitoring.
+
+Develop SCADA screens and data linking using OSI Monarch.
+
+Implement, deploy, and support electrical grid management software components.
+
+Support electrical grid operations and ensure electrical demand requirements are met.
+
+Assist operations teams with user access and system familiarity.
+
+Share industry best practices and collaborate with team members.
+
+Required Skills
+Hands-on proficiency with OSI Monarch.
+
+Experience with Ignition and Red Lion Crimson.
+
+Minimum 3 years of experience developing, deploying, and supporting electrical grid management or SCADA systems.
+
+Experience with electrical IEDs and control devices such as SEL, Schneider, and Allen-Bradley.
+
+Strong communication and collaboration skills.
+
+Preferred Qualifications
+Experience developing, deploying, and supporting SCADA HMIs.
+
+Electrical distribution and transmission industry experience.
+
+Experience supporting control room environments.
+
+Knowledge of configuring and maintaining electrical control systems.
+
+Experience with Agile software development methodologies.
+
+Experience in SCADA system design, testing, implementation, deployment, and support.
+
+----------------------------------------------
+Here is basic information you should use.
+Name: Matthew Billups
+Email: mbillups982@gmail.com
+Phone: +17377101427
+Address: Phoenix, AZ
+University: Fort Lewis College - Bachelor of Computer Science and Information Systems
+
+----------------------------------------------
+Here is the Job Description.
+
+OSI Monarch / Ignition SCADA Developer
+GuruSchools
+•
+Spring, TX • Remote
+•
+$110 - $120 an hour
+Apply with Indeed
+
+
+
+Job details
+$110 - $120 an hour
+Contract
+Remote in Spring, TX
+Full job description
+OSI Monarch / Ignition SCADA Developer
+Job Title: OSI Monarch / Ignition SCADA Developer
+Location: Spring, TX (Remote)
+Job Type: 6 Months Contract (Possibility of Extension)
+Pay Rate: $120/hr
+Interview Process: 60-minute Zoom Video Interview
+
+Job Summary
+We are seeking an experienced OSI Monarch / Ignition SCADA Developer to support an ongoing project. The candidate will be responsible for developing SCADA screens, data linking, and implementing grid management solutions. The ideal candidate should have strong hands-on experience with OSI Monarch and be able to contribute from Day 1.
+
+Key Responsibilities
+Collaborate with vendors and project teams to implement software solutions for situational awareness and electrical grid monitoring.
+
+Develop SCADA screens and data linking using OSI Monarch.
+
+Implement, deploy, and support electrical grid management software components.
+
+Support electrical grid operations and ensure electrical demand requirements are met.
+
+Assist operations teams with user access and system familiarity.
+
+Share industry best practices and collaborate with team members.
+
+Required Skills
+Hands-on proficiency with OSI Monarch.
+
+Experience with Ignition and Red Lion Crimson.
+
+Minimum 3 years of experience developing, deploying, and supporting electrical grid management or SCADA systems.
+
+Experience with electrical IEDs and control devices such as SEL, Schneider, and Allen-Bradley.
+
+Strong communication and collaboration skills.
+
+Preferred Qualifications
+Experience developing, deploying, and supporting SCADA HMIs.
+
+Electrical distribution and transmission industry experience.
+
+Experience supporting control room environments.
+
+Knowledge of configuring and maintaining electrical control systems.
+
+Experience with Agile software development methodologies.
+
+Experience in SCADA system design, testing, implementation, deployment, and support.
+
+----------------------------------------------
+Here is my professional experience.
+
+I worked at LaborFirst from 2025-06-01 to 2026-10-01.
+I worked at LCG, INC from 2022-06-01 to 2025-05-01.
+I worked at INHERENT TECHNOLOGIES from 2019-09-01 to 2022-05-01.
+I worked at SILVERADO TECHNOLOGIES from 2015-05-01 to 2019-06-01.
+I worked at MYTEK NETWORK SOLUTIONS from 2012-04-01 to 2015-03-01.
+
+Convert the generated resume above into this Format. Don't change any contents of the above generated resume.
+Technical contents in each experience sentence should be adapted to company duration.
+
+    HTML Strings using <p>, <strong>.
+    <Summary> -
+        No contact information. only summary sentences.
+    <Skills> - 
+        In the Skills section, please include a broader range of relevant skills. Use only technical skills and industry-standard keywords, prefer commonly recognized abbreviations (e.g., CI/CD, ETL, API, SQL, AWS, Azure), and avoid descriptive phrases, soft skills, or explanatory text. Each sentence should has a style - {Broder Name}: {Skills...}.
+    <gen_company> - 
+        Elaborate on my experience, incorporating as many of the extracted keywords as possible.
+    <Job Titles> -
+        Show only one role for the job title for each company. I dont want two closely related roles combined into one job title.
+    <Challenge/Strategy> - 
+        create one <li> challenges/strategy tag for each of all my companies, use <strong> tags
+        
+Output Format.
+    <div id="resume_9226">
+        <div id="gen_summary">
+            one <p> tag
+        </div>
+        <ul id="gen_skill">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="laborfirst">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="lcg, inc">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="inherent technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="silverado technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="mytek network solutions">
+            <li>, <strong> only
+        </ul>
+        <ul id="gen_job_titles_9226">
+            <li class="gen_job_titles" data-id="laborfirst">laborfirst Job Title</li>
+            <li class="gen_job_titles" data-id="lcg, inc">lcg, inc Job Title</li>
+            <li class="gen_job_titles" data-id="inherent technologies">inherent technologies Job Title</li>
+            <li class="gen_job_titles" data-id="silverado technologies">silverado technologies Job Title</li>
+            <li class="gen_job_titles" data-id="mytek network solutions">mytek network solutions Job Title</li>
+        </ul>
+        <ul id="gen_challenge_strategy_9226">
+            <li class="gen_challenge_strategy" data-id="laborfirst"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="lcg, inc"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="inherent technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="silverado technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="mytek network solutions"><strong>Challenge/Strategy: </strong>...</li>
+        </ul>
+    <div>
+
+Dont use ** string. If you did, use <strong> instead. Make it easy to copy.
+----------------------------------------------
+Here is basic information you should use.
+Name: Matthew Billups
+Email: mbillups982@gmail.com
+Phone: +17377101427
+Address: Phoenix, AZ
+University: Fort Lewis College - Bachelor of Computer Science and Information Systems
+
+----------------------------------------------
+Here is the Job Description.
+
+OSI Monarch / Ignition SCADA Developer
+GuruSchools
+•
+Spring, TX • Remote
+•
+$110 - $120 an hour
+Apply with Indeed
+
+
+
+Job details
+$110 - $120 an hour
+Contract
+Remote in Spring, TX
+Full job description
+OSI Monarch / Ignition SCADA Developer
+Job Title: OSI Monarch / Ignition SCADA Developer
+Location: Spring, TX (Remote)
+Job Type: 6 Months Contract (Possibility of Extension)
+Pay Rate: $120/hr
+Interview Process: 60-minute Zoom Video Interview
+
+Job Summary
+We are seeking an experienced OSI Monarch / Ignition SCADA Developer to support an ongoing project. The candidate will be responsible for developing SCADA screens, data linking, and implementing grid management solutions. The ideal candidate should have strong hands-on experience with OSI Monarch and be able to contribute from Day 1.
+
+Key Responsibilities
+Collaborate with vendors and project teams to implement software solutions for situational awareness and electrical grid monitoring.
+
+Develop SCADA screens and data linking using OSI Monarch.
+
+Implement, deploy, and support electrical grid management software components.
+
+Support electrical grid operations and ensure electrical demand requirements are met.
+
+Assist operations teams with user access and system familiarity.
+
+Share industry best practices and collaborate with team members.
+
+Required Skills
+Hands-on proficiency with OSI Monarch.
+
+Experience with Ignition and Red Lion Crimson.
+
+Minimum 3 years of experience developing, deploying, and supporting electrical grid management or SCADA systems.
+
+Experience with electrical IEDs and control devices such as SEL, Schneider, and Allen-Bradley.
+
+Strong communication and collaboration skills.
+
+Preferred Qualifications
+Experience developing, deploying, and supporting SCADA HMIs.
+
+Electrical distribution and transmission industry experience.
+
+Experience supporting control room environments.
+
+Knowledge of configuring and maintaining electrical control systems.
+
+Experience with Agile software development methodologies.
+
+Experience in SCADA system design, testing, implementation, deployment, and support.
+
+----------------------------------------------
+Here is my professional experience.
+
+I worked at LaborFirst from 2025-06-01 to 2026-10-01.
+I worked at LCG, INC from 2022-06-01 to 2025-05-01.
+I worked at INHERENT TECHNOLOGIES from 2019-09-01 to 2022-05-01.
+I worked at SILVERADO TECHNOLOGIES from 2015-05-01 to 2019-06-01.
+I worked at MYTEK NETWORK SOLUTIONS from 2012-04-01 to 2015-03-01.
+
+Convert the generated resume above into this Format. Don't change any contents of the above generated resume.
+Technical contents in each experience sentence should be adapted to company duration.
+
+    HTML Strings using <p>, <strong>.
+    <Summary> -
+        No contact information. only summary sentences.
+    <Skills> - 
+        In the Skills section, please include a broader range of relevant skills. Use only technical skills and industry-standard keywords, prefer commonly recognized abbreviations (e.g., CI/CD, ETL, API, SQL, AWS, Azure), and avoid descriptive phrases, soft skills, or explanatory text. Each sentence should has a style - {Broder Name}: {Skills...}.
+    <gen_company> - 
+        Elaborate on my experience, incorporating as many of the extracted keywords as possible.
+    <Job Titles> -
+        Show only one role for the job title for each company. I dont want two closely related roles combined into one job title.
+    <Challenge/Strategy> - 
+        create one <li> challenges/strategy tag for each of all my companies, use <strong> tags
+        
+Output Format.
+    <div id="resume_9226">
+        <div id="gen_summary">
+            one <p> tag
+        </div>
+        <ul id="gen_skill">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="laborfirst">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="lcg, inc">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="inherent technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="silverado technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="mytek network solutions">
+            <li>, <strong> only
+        </ul>
+        <ul id="gen_job_titles_9226">
+            <li class="gen_job_titles" data-id="laborfirst">laborfirst Job Title</li>
+            <li class="gen_job_titles" data-id="lcg, inc">lcg, inc Job Title</li>
+            <li class="gen_job_titles" data-id="inherent technologies">inherent technologies Job Title</li>
+            <li class="gen_job_titles" data-id="silverado technologies">silverado technologies Job Title</li>
+            <li class="gen_job_titles" data-id="mytek network solutions">mytek network solutions Job Title</li>
+        </ul>
+        <ul id="gen_challenge_strategy_9226">
+            <li class="gen_challenge_strategy" data-id="laborfirst"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="lcg, inc"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="inherent technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="silverado technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="mytek network solutions"><strong>Challenge/Strategy: </strong>...</li>
+        </ul>
+    <div>
+
+Dont use ** string. If you did, use <strong> instead. Make it easy to copy.
+

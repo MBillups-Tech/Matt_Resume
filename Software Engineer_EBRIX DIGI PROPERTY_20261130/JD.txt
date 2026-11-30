@@ -1,0 +1,46 @@
+Software Engineer
+EBRIX DIGI PROPERTY
+•
+Los Angeles, CA • Remote
+•
+$114,000 - $139,000 a year
+Apply with Indeed
+
+
+
+Job details
+$114,000 - $139,000 a year
+AD&D insurance, Health insurance, Vision insurance, Dental insurance, Relocation assistance, Visa sponsorship, Green card sponsorship
+Part-time, Full-time
+Remote in Los Angeles, CA
+Full job description
+Job Summary
+
+As a Software Engineer, you’ll build and improve applications that help users and teams work effectively. You’ll contribute across software design, web development, and application development, turning requirements into reliable features. You’ll collaborate through Agile software development practices and help create scalable systems that can evolve with changing needs.
+
+Responsibilities
+
+Design, develop, test, and maintain software, web applications, and RESTful APIs.
+Apply system design principles, design patterns, and microservices where appropriate to support scalability.
+Work across front-end development and back-end services, integrating APIs and data stores such as MySQL.
+Use version control and CI/CD (continuous integration and continuous delivery) workflows to review, test, and release changes.
+Your impact: By building dependable, scalable applications, you help users access useful features and teams deliver improvements with confidence.
+Requirements
+
+Experience with software engineering and programming languages; Ruby on Rails, JavaScript, Java, Python, C, C++, or VBA may be relevant.
+Familiarity with JavaScript frameworks, React, Express, SQL, REST, and software development practices.
+Knowledge of IT infrastructure, cloud infrastructure, Linux, and platforms such as AWS or Azure is useful.
+Experience with Git, GitHub, or SVN; understanding of role-based access control (RBAC) is a plus.
+Agile experience is preferred. Quantum engineering knowledge is a nice-to-have; equivalent relevant skills and experience are welcome.
+Pay: $114,000.00 - $139,000.00 per year
+
+Benefits:
+
+AD&D insurance
+Dental insurance
+Green card sponsorship
+Health insurance
+Relocation assistance
+Visa sponsorship
+Vision insurance
+Work Location: Remote

@@ -1,0 +1,320 @@
+Senior/Staff Software Engineer, Guest Lifecycle & Loyalty
+Owner.com
+•
+Remote
+•
+$190,000 - $260,000 a year
+Apply on company site
+
+
+
+Job details
+$190,000 - $260,000 a year
+Health insurance, Unlimited paid time off
+Full-time
+Remote
+Full job description
+About Owner
+
+Owner is the AI-native system local business owners use to succeed, starting with restaurants.
+
+We’re building the system that replaces the many tools owners use to run their business.
+
+It powers everything from the restaurant’s website, online ordering, CRM, POS, and more.
+
+Product philosophy
+
+Most small business software makes owners do the work to get what they want: sales growth and profit growth. Owner does the work for them agentically.
+
+Our system drives demand, converts it, and helps operators run their business day to day. As it improves, the business improves with it.
+
+Using Owner should feel like having a team of great operators, engineers, and marketers working for you.
+
+Our vision
+
+We’re starting by helping independent restaurants succeed online.
+
+But it’s not just restaurants that need our help. Most local businesses are struggling with these same problems. Huge technology corporations are taking their customers, bleeding their profits, and making it hard for them to survive.
+
+Once we nail the solution for restaurants – we’ll scale it into every other local business type.
+
+In the future we envision, tens of millions of local business owners will use our technology to succeed in the digital age.
+
+Our traction
+
+Since 2020, we've generated tens of millions in revenue and processed over a billion dollars of online orders. 1 in 5 Americans have used an Owner.com website.
+
+More importantly, we’ve helped over 20,000 restaurant owners, and saved them nearly $200 million in fees.
+
+Our team
+
+Our team is now in the low hundreds. We’ve got top talent from the most successful companies in SMB software, including: Shopify, HubSpot, DoorDash, ServiceTitan, Rappi, Faire and Stripe.
+
+We’ll be scaling even faster in 2026 to keep pace with our customer growth.
+
+Where we work
+
+Owner is a remote-first, global company headquartered in San Francisco, with a sales hub in Toronto. For a few of our roles we prioritize in-person collaboration at one of our office locations. Most of our teammates are distributed throughout the globe. Please review the role description and discuss with your recruiter for more details on location!
+
+About the Team
+
+The Guest Lifecycle & Loyalty (LILO) team is building what amounts to a world-class marketing agency for every restaurant on Owner — running automatically, at scale, with data-driven optimization that even a great agency could never match. We own the messaging, loyalty, and discounting systems that turn first-time visits into repeat guests and long-term regulars across email, SMS, and push — so restaurants can reliably grow repeat orders and lifetime value.
+
+Our work sits at the intersection of product, data, personalization, and deliverability/reliability: we're scaling high-volume communications safely, improving attribution and experimentation rigor, and raising the quality and timeliness of the customer data that drives personalized outreach.
+
+And we're at an inflection point. The foundations — reliable delivery, trustworthy attribution, modern campaign infrastructure — are established. That unlocks the exciting part: making marketing radically more personalized at both the restaurant and the guest level. Picture campaigns that generate themselves from real-world signals relevant to each location and its guests, creative that adapts to each restaurant's brand voice, and channel, item, and offer decisions optimized for each individual guest.
+
+
+What you’ll work on
+
+Own high-impact lifecycle and loyalty initiatives end-to-end from ambiguous goal design build launch iteration.
+
+Build the next-generation segmentation and targeting platform allowing restaurants to reach their guests at the right time, with the right content and offers to drive engagement.
+
+Build reliable messaging and data pipelines that power campaign execution (segmentation, scheduling, send-time optimization) across email/SMS/push at scale.
+
+Raise the bar on deliverability and compliance (domain warmup, provider policies, Twilio registration, throttling/guardrails), ensuring we can send safely while maximizing reach and performance.
+
+Improve platform observability and operational excellence with SLOs, dashboards, alerting, and incident-ready runbooks for business-critical pipelines.
+
+Ship AI-assisted capabilities that make lifecycle marketing more autonomous (e.g., smarter targeting, creative generation, and adaptive campaign optimization), with a bias toward production-ready systems.
+
+Multiply the team through technical leadership: set engineering standards, review designs, mentor engineers, and partner cross-functionally with Product, Data, Marketing, and other GPV Growth teams.
+
+
+What we need
+
+Strong technical leadership and action bias.
+
+Proven ability to drive multi-quarter, cross-functional initiatives from problem framing through measurable outcomes.
+
+Experience building marketing technology, CRMs, or advertising systems.
+
+Prior work on systems that segment and target recipients so they receive content that is relevant and personalized to them.
+
+AI-leaning builder.
+
+Hands-on experience shipping AI-assisted features or platform capabilities (e.g. content generation, research pipelines), and a pragmatic approach to evaluation, safety, and iteration.
+
+Strong end-to-end ownership.
+
+Ability to take projects from vague problem statements through design, implementation, and production support.
+
+Product-oriented engineering judgment.
+
+Able to make tradeoffs that balance speed, quality, and long-term platform leverage in a fast-moving environment.
+
+Strong communication and collaboration.
+
+Ability to align stakeholders and influence decisions across teams without authority.
+
+Compensation and benefits
+
+
+The estimated starting base salary range for this role is $190K-260K depending on level, location and experience, plus a generous pre-IPO equity package
+
+Other benefits include comprehensive health coverage, work from anywhere (remote-first workplace), unlimited PTO - plus extra fun perks!
+
+Notice - Employment Scams
+
+Communication from our team regarding job opportunities will only be made by an Owner team member with an @owner.com email address.
+
+We do not conduct interviews over email or chat platforms, and we will never ask you to provide personal or financial information such as your mailing address, social security number, credit card numbers or banking information. If you believe you are being contacted by a scammer, please mark the communication as "phishing" or “spam” and do not respond.----------------------------------------------
+Here is basic information you should use.
+Name: Matthew Billups
+Email: mbillups982@gmail.com
+Phone: +17377101427
+Address: Phoenix, AZ
+University: Fort Lewis College - Bachelor of Computer Science and Information Systems
+
+----------------------------------------------
+Here is the Job Description.
+
+Senior/Staff Software Engineer, Guest Lifecycle & Loyalty
+Owner.com
+•
+Remote
+•
+$190,000 - $260,000 a year
+Apply on company site
+
+
+
+Job details
+$190,000 - $260,000 a year
+Health insurance, Unlimited paid time off
+Full-time
+Remote
+Full job description
+About Owner
+
+Owner is the AI-native system local business owners use to succeed, starting with restaurants.
+
+We’re building the system that replaces the many tools owners use to run their business.
+
+It powers everything from the restaurant’s website, online ordering, CRM, POS, and more.
+
+Product philosophy
+
+Most small business software makes owners do the work to get what they want: sales growth and profit growth. Owner does the work for them agentically.
+
+Our system drives demand, converts it, and helps operators run their business day to day. As it improves, the business improves with it.
+
+Using Owner should feel like having a team of great operators, engineers, and marketers working for you.
+
+Our vision
+
+We’re starting by helping independent restaurants succeed online.
+
+But it’s not just restaurants that need our help. Most local businesses are struggling with these same problems. Huge technology corporations are taking their customers, bleeding their profits, and making it hard for them to survive.
+
+Once we nail the solution for restaurants – we’ll scale it into every other local business type.
+
+In the future we envision, tens of millions of local business owners will use our technology to succeed in the digital age.
+
+Our traction
+
+Since 2020, we've generated tens of millions in revenue and processed over a billion dollars of online orders. 1 in 5 Americans have used an Owner.com website.
+
+More importantly, we’ve helped over 20,000 restaurant owners, and saved them nearly $200 million in fees.
+
+Our team
+
+Our team is now in the low hundreds. We’ve got top talent from the most successful companies in SMB software, including: Shopify, HubSpot, DoorDash, ServiceTitan, Rappi, Faire and Stripe.
+
+We’ll be scaling even faster in 2026 to keep pace with our customer growth.
+
+Where we work
+
+Owner is a remote-first, global company headquartered in San Francisco, with a sales hub in Toronto. For a few of our roles we prioritize in-person collaboration at one of our office locations. Most of our teammates are distributed throughout the globe. Please review the role description and discuss with your recruiter for more details on location!
+
+About the Team
+
+The Guest Lifecycle & Loyalty (LILO) team is building what amounts to a world-class marketing agency for every restaurant on Owner — running automatically, at scale, with data-driven optimization that even a great agency could never match. We own the messaging, loyalty, and discounting systems that turn first-time visits into repeat guests and long-term regulars across email, SMS, and push — so restaurants can reliably grow repeat orders and lifetime value.
+
+Our work sits at the intersection of product, data, personalization, and deliverability/reliability: we're scaling high-volume communications safely, improving attribution and experimentation rigor, and raising the quality and timeliness of the customer data that drives personalized outreach.
+
+And we're at an inflection point. The foundations — reliable delivery, trustworthy attribution, modern campaign infrastructure — are established. That unlocks the exciting part: making marketing radically more personalized at both the restaurant and the guest level. Picture campaigns that generate themselves from real-world signals relevant to each location and its guests, creative that adapts to each restaurant's brand voice, and channel, item, and offer decisions optimized for each individual guest.
+
+
+What you’ll work on
+
+Own high-impact lifecycle and loyalty initiatives end-to-end from ambiguous goal design build launch iteration.
+
+Build the next-generation segmentation and targeting platform allowing restaurants to reach their guests at the right time, with the right content and offers to drive engagement.
+
+Build reliable messaging and data pipelines that power campaign execution (segmentation, scheduling, send-time optimization) across email/SMS/push at scale.
+
+Raise the bar on deliverability and compliance (domain warmup, provider policies, Twilio registration, throttling/guardrails), ensuring we can send safely while maximizing reach and performance.
+
+Improve platform observability and operational excellence with SLOs, dashboards, alerting, and incident-ready runbooks for business-critical pipelines.
+
+Ship AI-assisted capabilities that make lifecycle marketing more autonomous (e.g., smarter targeting, creative generation, and adaptive campaign optimization), with a bias toward production-ready systems.
+
+Multiply the team through technical leadership: set engineering standards, review designs, mentor engineers, and partner cross-functionally with Product, Data, Marketing, and other GPV Growth teams.
+
+
+What we need
+
+Strong technical leadership and action bias.
+
+Proven ability to drive multi-quarter, cross-functional initiatives from problem framing through measurable outcomes.
+
+Experience building marketing technology, CRMs, or advertising systems.
+
+Prior work on systems that segment and target recipients so they receive content that is relevant and personalized to them.
+
+AI-leaning builder.
+
+Hands-on experience shipping AI-assisted features or platform capabilities (e.g. content generation, research pipelines), and a pragmatic approach to evaluation, safety, and iteration.
+
+Strong end-to-end ownership.
+
+Ability to take projects from vague problem statements through design, implementation, and production support.
+
+Product-oriented engineering judgment.
+
+Able to make tradeoffs that balance speed, quality, and long-term platform leverage in a fast-moving environment.
+
+Strong communication and collaboration.
+
+Ability to align stakeholders and influence decisions across teams without authority.
+
+Compensation and benefits
+
+
+The estimated starting base salary range for this role is $190K-260K depending on level, location and experience, plus a generous pre-IPO equity package
+
+Other benefits include comprehensive health coverage, work from anywhere (remote-first workplace), unlimited PTO - plus extra fun perks!
+
+Notice - Employment Scams
+
+Communication from our team regarding job opportunities will only be made by an Owner team member with an @owner.com email address.
+
+We do not conduct interviews over email or chat platforms, and we will never ask you to provide personal or financial information such as your mailing address, social security number, credit card numbers or banking information. If you believe you are being contacted by a scammer, please mark the communication as "phishing" or “spam” and do not respond.
+
+----------------------------------------------
+Here is my professional experience.
+
+I worked at LaborFirst from 2025-06-01 to 2026-10-01.
+I worked at LCG, INC from 2022-06-01 to 2025-05-01.
+I worked at INHERENT TECHNOLOGIES from 2019-09-01 to 2022-05-01.
+I worked at SILVERADO TECHNOLOGIES from 2015-05-01 to 2019-06-01.
+I worked at MYTEK NETWORK SOLUTIONS from 2012-04-01 to 2015-03-01.
+
+Convert the generated resume above into this Format. Don't change any contents of the above generated resume.
+Technical contents in each experience sentence should be adapted to company duration.
+
+    HTML Strings using <p>, <strong>.
+    <Summary> -
+        No contact information. only summary sentences.
+    <Skills> - 
+        In the Skills section, please include a broader range of relevant skills. Use only technical skills and industry-standard keywords, prefer commonly recognized abbreviations (e.g., CI/CD, ETL, API, SQL, AWS, Azure), and avoid descriptive phrases, soft skills, or explanatory text. Each sentence should has a style - {Broder Name}: {Skills...}.
+    <gen_company> - 
+        Elaborate on my experience, incorporating as many of the extracted keywords as possible.
+    <Job Titles> -
+        Show only one role for the job title for each company. I dont want two closely related roles combined into one job title.
+    <Challenge/Strategy> - 
+        create one <li> challenges/strategy tag for each of all my companies, use <strong> tags
+        
+Output Format.
+    <div id="resume_9226">
+        <div id="gen_summary">
+            one <p> tag
+        </div>
+        <ul id="gen_skill">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="laborfirst">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="lcg, inc">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="inherent technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="silverado technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="mytek network solutions">
+            <li>, <strong> only
+        </ul>
+        <ul id="gen_job_titles_9226">
+            <li class="gen_job_titles" data-id="laborfirst">laborfirst Job Title</li>
+            <li class="gen_job_titles" data-id="lcg, inc">lcg, inc Job Title</li>
+            <li class="gen_job_titles" data-id="inherent technologies">inherent technologies Job Title</li>
+            <li class="gen_job_titles" data-id="silverado technologies">silverado technologies Job Title</li>
+            <li class="gen_job_titles" data-id="mytek network solutions">mytek network solutions Job Title</li>
+        </ul>
+        <ul id="gen_challenge_strategy_9226">
+            <li class="gen_challenge_strategy" data-id="laborfirst"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="lcg, inc"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="inherent technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="silverado technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="mytek network solutions"><strong>Challenge/Strategy: </strong>...</li>
+        </ul>
+    <div>
+
+Dont use ** string. If you did, use <strong> instead. Make it easy to copy.
+

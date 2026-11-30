@@ -1,0 +1,286 @@
+Salesforce Engineer
+All Star Healthcare Solutions - Internal
+•
+Boca Raton, FL 33431 • Remote
+Apply on company site
+
+
+
+Job details
+Pay information not provided
+Paid parental leave, Health insurance, 401(k) matching, Vision insurance, Dental insurance
+Full-time
+Remote in Boca Raton, FL 33431
+Full job description
+Who We Are
+All Star Healthcare Solutions is one of the nation's fastest-growing locum tenens healthcare staffing firms, proudly serving Providers, Clients, and the Community with excellence. Headquartered in Boca Raton, FL, we offer a professional, fast-paced environment that is collaborative, innovative, and never overly corporate.
+
+We recruit, credential, license, and place physicians and advanced practice providers with hospitals and health systems in every state, and we support the full lifecycle of that relationship.
+
+As a Sun-Sentinel Top Places to Work recipient, we invest in our people—their personal, professional, and financial goals—while fostering a culture built on teamwork, accountability, and continuous improvement. If you're looking for the opportunity to influence strategy, lead transformational initiatives, and help shape the future of a growing organization, All Star is the place to build your career.
+
+What You Will Do
+All Star Healthcare Solutions is seeking an experienced S enior Salesforce Engineer to design, build, test, and deploy solutions across the Salesforce Platform. This role serves as a technical expert across multiple Salesforce Clouds and integrations, leading engineering initiatives of varying size and complexity.
+
+The Senior Salesforce Engineer combines deep technical expertise, analytical thinking, and business process knowledge to develop innovative, scalable solutions that enhance system performance, strengthen data integrity, and support organizational growth. Working collaboratively with stakeholders across the business, this position plays a key role in shaping Salesforce architecture, advancing AI capabilities, and maintaining a reliable, high-performing technology environment.
+
+Knowledge, Skills & Abilities
+You Will Own the Following:
+Design, build, test, and deploy scalable solutions across the Salesforce Platform, ensuring reliability, performance, and alignment with business objectives.
+
+Serve as a trusted technical advisor to stakeholders, providing guidance on Salesforce architecture, integrations, and platform capabilities.
+
+Lead discovery, architecture, and design workshops to identify business needs, define requirements, and develop effective technical solutions.
+
+Evaluate existing business processes and technology infrastructure to identify opportunities for optimization, automation, and continuous improvement.
+
+Develop solution prototypes, establish implementation strategies, and guide initiatives from design through production deployment.
+
+Own end-to-end Salesforce data architecture, including data modeling, data quality, governance, integrations, migrations, and reporting infrastructure.
+
+Design and govern AI and Agentforce solutions, establishing appropriate safeguards for data access, accuracy, security, and oversight.
+
+Collaborate with cross-functional teams to align technical solutions with business priorities, manage stakeholder expectations, and drive consensus.
+
+Identify opportunities to modernize the Salesforce environment, improve scalability, and reduce technical debt.
+
+Provide technical leadership, documentation, and knowledge sharing to support ongoing platform development and organizational growth.
+
+Required Education and Experience
+6+ years of hands-on experience architecting, administering, and delivering solutions across multiple Salesforce Clouds, including Sales, Service, Experience, and Data Cloud.
+
+Advanced experience with Salesforce technologies, including Flow, Flow Orchestration, Lightning Web Components, Dynamic Forms, Salesforce DX, Platform Events, and API-based integrations.
+
+Experience evaluating, designing, and implementing Salesforce Agentforce and Einstein AI capabilities, including prompt design, agent actions, testing, and governance.
+
+Experience with Salesforce Data Cloud, including profile unification, data harmonization, identity resolution, and cross-system activation.
+
+Strong understanding of Salesforce data architecture, including object relationships, large data volumes, sharing models, visibility controls, and archival strategies.
+
+Demonstrated experience managing data quality and governance, including deduplication, matching rules, validation, enrichment, master data management, and data stewardship.
+
+Experience with enterprise data migrations and integrations, including ETL/ELT processes, middleware, real-time and batch integrations, reconciliation, and cutover planning.
+
+Experience designing reporting and analytics solutions supported by reliable data architecture, including data warehouses and business intelligence platforms.
+
+Working knowledge of data security, privacy, and regulatory requirements, including PHI/HIPAA considerations.
+
+Experience leading Salesforce platform upgrades, enhancements, and end-to-end engineering initiatives.
+
+Advanced understanding of continuous integration and continuous deployment (CI/CD), unit testing, and software development best practices.
+
+Strong knowledge of Agile development methodologies, including Scrum and Kanban.
+
+Excellent analytical, problem-solving, communication, and stakeholder management skills.
+
+Strong presentation, documentation, and technical writing skills are a plus.
+
+Why You'll Love Working Here
+At All Star Healthcare Solutions, we believe our employees are our greatest investment. We offer a competitive total rewards package designed to support your career growth, well-being, and work-life balance.
+
+Perks & Benefits
+Competitive base salary with an annual discretionary bonus opportunity
+
+Remote work model that supports flexibility while fostering collaboration and connection
+
+Comprehensive medical, dental, and vision insurance
+
+401(k) with company match to help you plan for the future
+
+Three weeks of paid time off, plus 10 paid holidays
+
+Paid parental leave
+
+Ongoing professional development and leadership growth opportunities
+
+Opportunity to help shape the technology strategy of one of the nation's fastest-growing healthcare staffing organizations
+
+A collaborative, people-first culture where your ideas are valued and innovation is encouraged
+
+Location
+This position offers the flexibility to work remotely, allowing you to contribute, collaborate, and stay connected with the team from your home workspace. We're looking for someone who thrives in a remote environment and can communicate and collaborate effectively across teams.
+
+The above statements are intended to describe the general nature and level of work being performed by people assigned to this job. They are not to be construed as an exhaustive list of all responsibilities, duties, and skills required of personnel so classified. All personnel may be required to perform duties outside of their normal responsibilities from time to time, as needed. All Star Healthcare Solutions reserves the right to amend and change responsibilities to meet business and organizational needs as necessary. This job description is NOT a contract for employment and does not modify or circumvent the employee’s ‘at-will’ employment relationship with the company.
+
+All Star Recruiting Locums, LLC and affiliates are an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to status as a protected veteran or a qualified individual with a disability, or other protected status, such as race, religion, color, national origin, sex, sexual orientation, gender identity, age or any other category protected by law.----------------------------------------------
+Here is basic information you should use.
+Name: Matthew Billups
+Email: mbillups982@gmail.com
+Phone: +17377101427
+Address: Phoenix, AZ
+University: Fort Lewis College - Bachelor of Computer Science and Information Systems
+
+----------------------------------------------
+Here is the Job Description.
+
+Salesforce Engineer
+All Star Healthcare Solutions - Internal
+•
+Boca Raton, FL 33431 • Remote
+Apply on company site
+
+
+
+Job details
+Pay information not provided
+Paid parental leave, Health insurance, 401(k) matching, Vision insurance, Dental insurance
+Full-time
+Remote in Boca Raton, FL 33431
+Full job description
+Who We Are
+All Star Healthcare Solutions is one of the nation's fastest-growing locum tenens healthcare staffing firms, proudly serving Providers, Clients, and the Community with excellence. Headquartered in Boca Raton, FL, we offer a professional, fast-paced environment that is collaborative, innovative, and never overly corporate.
+
+We recruit, credential, license, and place physicians and advanced practice providers with hospitals and health systems in every state, and we support the full lifecycle of that relationship.
+
+As a Sun-Sentinel Top Places to Work recipient, we invest in our people—their personal, professional, and financial goals—while fostering a culture built on teamwork, accountability, and continuous improvement. If you're looking for the opportunity to influence strategy, lead transformational initiatives, and help shape the future of a growing organization, All Star is the place to build your career.
+
+What You Will Do
+All Star Healthcare Solutions is seeking an experienced S enior Salesforce Engineer to design, build, test, and deploy solutions across the Salesforce Platform. This role serves as a technical expert across multiple Salesforce Clouds and integrations, leading engineering initiatives of varying size and complexity.
+
+The Senior Salesforce Engineer combines deep technical expertise, analytical thinking, and business process knowledge to develop innovative, scalable solutions that enhance system performance, strengthen data integrity, and support organizational growth. Working collaboratively with stakeholders across the business, this position plays a key role in shaping Salesforce architecture, advancing AI capabilities, and maintaining a reliable, high-performing technology environment.
+
+Knowledge, Skills & Abilities
+You Will Own the Following:
+Design, build, test, and deploy scalable solutions across the Salesforce Platform, ensuring reliability, performance, and alignment with business objectives.
+
+Serve as a trusted technical advisor to stakeholders, providing guidance on Salesforce architecture, integrations, and platform capabilities.
+
+Lead discovery, architecture, and design workshops to identify business needs, define requirements, and develop effective technical solutions.
+
+Evaluate existing business processes and technology infrastructure to identify opportunities for optimization, automation, and continuous improvement.
+
+Develop solution prototypes, establish implementation strategies, and guide initiatives from design through production deployment.
+
+Own end-to-end Salesforce data architecture, including data modeling, data quality, governance, integrations, migrations, and reporting infrastructure.
+
+Design and govern AI and Agentforce solutions, establishing appropriate safeguards for data access, accuracy, security, and oversight.
+
+Collaborate with cross-functional teams to align technical solutions with business priorities, manage stakeholder expectations, and drive consensus.
+
+Identify opportunities to modernize the Salesforce environment, improve scalability, and reduce technical debt.
+
+Provide technical leadership, documentation, and knowledge sharing to support ongoing platform development and organizational growth.
+
+Required Education and Experience
+6+ years of hands-on experience architecting, administering, and delivering solutions across multiple Salesforce Clouds, including Sales, Service, Experience, and Data Cloud.
+
+Advanced experience with Salesforce technologies, including Flow, Flow Orchestration, Lightning Web Components, Dynamic Forms, Salesforce DX, Platform Events, and API-based integrations.
+
+Experience evaluating, designing, and implementing Salesforce Agentforce and Einstein AI capabilities, including prompt design, agent actions, testing, and governance.
+
+Experience with Salesforce Data Cloud, including profile unification, data harmonization, identity resolution, and cross-system activation.
+
+Strong understanding of Salesforce data architecture, including object relationships, large data volumes, sharing models, visibility controls, and archival strategies.
+
+Demonstrated experience managing data quality and governance, including deduplication, matching rules, validation, enrichment, master data management, and data stewardship.
+
+Experience with enterprise data migrations and integrations, including ETL/ELT processes, middleware, real-time and batch integrations, reconciliation, and cutover planning.
+
+Experience designing reporting and analytics solutions supported by reliable data architecture, including data warehouses and business intelligence platforms.
+
+Working knowledge of data security, privacy, and regulatory requirements, including PHI/HIPAA considerations.
+
+Experience leading Salesforce platform upgrades, enhancements, and end-to-end engineering initiatives.
+
+Advanced understanding of continuous integration and continuous deployment (CI/CD), unit testing, and software development best practices.
+
+Strong knowledge of Agile development methodologies, including Scrum and Kanban.
+
+Excellent analytical, problem-solving, communication, and stakeholder management skills.
+
+Strong presentation, documentation, and technical writing skills are a plus.
+
+Why You'll Love Working Here
+At All Star Healthcare Solutions, we believe our employees are our greatest investment. We offer a competitive total rewards package designed to support your career growth, well-being, and work-life balance.
+
+Perks & Benefits
+Competitive base salary with an annual discretionary bonus opportunity
+
+Remote work model that supports flexibility while fostering collaboration and connection
+
+Comprehensive medical, dental, and vision insurance
+
+401(k) with company match to help you plan for the future
+
+Three weeks of paid time off, plus 10 paid holidays
+
+Paid parental leave
+
+Ongoing professional development and leadership growth opportunities
+
+Opportunity to help shape the technology strategy of one of the nation's fastest-growing healthcare staffing organizations
+
+A collaborative, people-first culture where your ideas are valued and innovation is encouraged
+
+Location
+This position offers the flexibility to work remotely, allowing you to contribute, collaborate, and stay connected with the team from your home workspace. We're looking for someone who thrives in a remote environment and can communicate and collaborate effectively across teams.
+
+The above statements are intended to describe the general nature and level of work being performed by people assigned to this job. They are not to be construed as an exhaustive list of all responsibilities, duties, and skills required of personnel so classified. All personnel may be required to perform duties outside of their normal responsibilities from time to time, as needed. All Star Healthcare Solutions reserves the right to amend and change responsibilities to meet business and organizational needs as necessary. This job description is NOT a contract for employment and does not modify or circumvent the employee’s ‘at-will’ employment relationship with the company.
+
+All Star Recruiting Locums, LLC and affiliates are an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to status as a protected veteran or a qualified individual with a disability, or other protected status, such as race, religion, color, national origin, sex, sexual orientation, gender identity, age or any other category protected by law.
+
+----------------------------------------------
+Here is my professional experience.
+
+I worked at LaborFirst from 2025-06-01 to 2026-10-01.
+I worked at LCG, INC from 2022-06-01 to 2025-05-01.
+I worked at INHERENT TECHNOLOGIES from 2019-09-01 to 2022-05-01.
+I worked at SILVERADO TECHNOLOGIES from 2015-05-01 to 2019-06-01.
+I worked at MYTEK NETWORK SOLUTIONS from 2012-04-01 to 2015-03-01.
+
+Convert the generated resume above into this Format. Don't change any contents of the above generated resume.
+Technical contents in each experience sentence should be adapted to company duration.
+
+    HTML Strings using <p>, <strong>.
+    <Summary> -
+        No contact information. only summary sentences.
+    <Skills> - 
+        In the Skills section, please include a broader range of relevant skills. Use only technical skills and industry-standard keywords, prefer commonly recognized abbreviations (e.g., CI/CD, ETL, API, SQL, AWS, Azure), and avoid descriptive phrases, soft skills, or explanatory text. Each sentence should has a style - {Broder Name}: {Skills...}.
+    <gen_company> - 
+        Elaborate on my experience, incorporating as many of the extracted keywords as possible.
+    <Job Titles> -
+        Show only one role for the job title for each company. I dont want two closely related roles combined into one job title.
+    <Challenge/Strategy> - 
+        create one <li> challenges/strategy tag for each of all my companies, use <strong> tags
+        
+Output Format.
+    <div id="resume_9226">
+        <div id="gen_summary">
+            one <p> tag
+        </div>
+        <ul id="gen_skill">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="laborfirst">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="lcg, inc">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="inherent technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="silverado technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="mytek network solutions">
+            <li>, <strong> only
+        </ul>
+        <ul id="gen_job_titles_9226">
+            <li class="gen_job_titles" data-id="laborfirst">laborfirst Job Title</li>
+            <li class="gen_job_titles" data-id="lcg, inc">lcg, inc Job Title</li>
+            <li class="gen_job_titles" data-id="inherent technologies">inherent technologies Job Title</li>
+            <li class="gen_job_titles" data-id="silverado technologies">silverado technologies Job Title</li>
+            <li class="gen_job_titles" data-id="mytek network solutions">mytek network solutions Job Title</li>
+        </ul>
+        <ul id="gen_challenge_strategy_9226">
+            <li class="gen_challenge_strategy" data-id="laborfirst"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="lcg, inc"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="inherent technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="silverado technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="mytek network solutions"><strong>Challenge/Strategy: </strong>...</li>
+        </ul>
+    <div>
+
+Dont use ** string. If you did, use <strong> instead. Make it easy to copy.
+

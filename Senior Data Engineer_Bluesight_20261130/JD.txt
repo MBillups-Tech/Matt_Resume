@@ -1,0 +1,284 @@
+Senior Data Engineer
+$130k – $155k
+|
+Remote (
+United States
+)
+|4 years of exp
+|Full Time
+Posted: 5 days ago
+Hires remotely in
+United States
+Remote Work Policy
+Remote only
+
+Company Location
+Washington DC
+Visa Sponsorship
+Not Available
+
+Relocation
+Allowed
+Skills
+Python
+SQL
+Mapreduce
+Spark
+LAMBDA
+Docker
+AWS
+Terraform
+Athena
+Glue
+About the job
+At Bluesight, our mission is to create groundbreaking solutions that increase efficiency, safety and visibility for health systems, hospital pharmacy, and pharmaceutical manufacturers. We empower our customers to deliver the right medicine to the right patient at the right time, every time. We are a high growth healthcare information technology company with a start-up 'vibe' but over 3,000 customers using our proven solutions.
+
+Bluesight is looking for a Senior Data Engineer to help us redefine and grow our suite of data pipelines in support of the company's mission of powering hospital and pharmacy operations. Our customers rely on us to keep their patients safe and their pharmacies running smoothly while delighting them with every release. Through our pharmacy management and controlled substance tracking platforms, we're committed to improving medication management and compliance for our nation's healthcare providers; and our data operations form the backbone of that mission.
+
+Data at Bluesight is a team sport. The pipelines you build will carry data from hospital systems, third-party sources, and our own applications into products that pharmacy directors and compliance teams use every day. That only works when engineers, product owners, analysts, and security partners design together—so this role is as much about how you work with people as it is about how you work with data. You'll own medium to large initiatives spanning several pipelines, and part of how we'll measure you is how much easier you make everyone else's work.
+
+You Can Expect To
+
+Work with product owners and application engineering teams to gather and understand business requirements, plan work, and own delivery of projects
+Negotiate data contracts with our partner teams
+Design pipelines that are idempotent and recoverable, able to handle backfills, replays, and late-arriving data, establishing and documenting patterns that are usable across the team
+Build data quality checks and observability into your work, with useful and actionable alerts
+Champion good data stewardship and governance across the company, and work closely with DevOps and Security on access controls, PHI minimization, and customer assurance
+Mentor data engineers earlier in their careers
+Work alongside our partners in data science, implementation, support, and analytics, treating their needs as requirements on the platform rather than requests to triage later
+Actively reduce technical debt in our data systems so the next engineer inherits something better than you found
+Required Skills & Qualifications
+
+A bachelor's degree or equivalent work experience in a quantitative or data-intensive field
+4+ years of data engineering experience, or comparable depth gained alongside backend engineering work
+Ability to communicate clearly with varied audiences about data architecture and implementations, with minimal preparation, including non-technical audiences
+Strong written and analytical skills
+Strong command of data modeling
+Experience with both SQL-style and distributed querying (e.g. MapReduce, Spark), and deep understanding when each approach is appropriate
+Solid programming skills and the engineering discipline to test, review, and version your data code like any other software
+Experience owning production pipelines end to end, including their orchestration, deployment, and monitoring
+Experience working in a major cloud environment, with infrastructure managed as code
+Proven ability to debug complex data issues across the stack and to explain what went wrong afterward
+A collaborative, consensus-building approach to technical decisions
+Comfort working through ambiguity with open communication and autonomy
+Exceptional attention to detail and strong critical-thinking and problem-solving abilities
+Preferred Qualifications
+
+Experience working with PHI, HIPAA-regulated systems, or another compliance-driven domain
+Knowledge of hospital data systems (e.g. EHR, FHIR, automated dispensing systems, purchasing reports) or the pharmaceutical supply chain
+Experience supporting analysts and data scientists as internal customers
+Experience with change data capture or event-driven ingestion in addition to batch
+Experience introducing a data catalog, documentation practice, or quality framework that outlasted your involvement in it
+The Tools We Use
+
+The Data Products team works primarily in Python, on AWS. We orchestrate using Lambda and Glue, use Docker for machine images, and manage our infrastructure using Terraform.
+
+We work with data in a variety of input file formats, pulled from third-party APIs, extracted from RDS databases, and numerous other sources. We deliver data as the teams using it need, and build Athena databases backed by parquet files.
+
+We value knowledge, judgment, and collaboration more than specific tool experience. However, with this Senior role, we also expect experience in at least some parts of our technology stack.
+
+$130,000 - $155,000 a year
+
+The standard base pay range for this role is $130,000 - $155,000 when annualized. In addition to a base salary, this position is also eligible for an amazing benefits package. The actual amount of salary offered will vary depending on the position level, experience, performance, and location. This position is fully remote and open to applicants in the continental United States.
+
+This position is a remote position and open to qualified applicants in the continental United States who are eligible to work in the United States without Visa sponsorship.
+
+This position is open to applicants in the continental United States.
+
+Why Bluesight?
+
+Bluesight’s culture is built on innovation and teamwork. There’s room to grow and opportunities to take initiative. You will partner with sharp, motivated teammates looking to disrupt a massive industry—and have fun doing it. We truly believe that where you work and what you do matters. Join us as we revolutionize the hospital pharmacy landscape!
+
+-Competitive salary
+
+-Time off when you need it – unlimited vacation days!
+
+-Generous insurance coverage
+
+-401k program with a company match
+
+-Fun, collaborative culture!
+
+EOE AA M/F/VET/Disability
+
+All qualified applicants will receive consideration for employment and will not be discriminated against on the basis of race, religion, color, national origin, sex, protected veteran status, disability, or any other basis protected by federal, state or local laws.----------------------------------------------
+Here is basic information you should use.
+Name: Matthew Billups
+Email: mbillups982@gmail.com
+Phone: +17377101427
+Address: Phoenix, AZ
+University: Fort Lewis College - Bachelor of Computer Science and Information Systems
+
+----------------------------------------------
+Here is the Job Description.
+
+Senior Data Engineer
+$130k – $155k
+|
+Remote (
+United States
+)
+|4 years of exp
+|Full Time
+Posted: 5 days ago
+Hires remotely in
+United States
+Remote Work Policy
+Remote only
+
+Company Location
+Washington DC
+Visa Sponsorship
+Not Available
+
+Relocation
+Allowed
+Skills
+Python
+SQL
+Mapreduce
+Spark
+LAMBDA
+Docker
+AWS
+Terraform
+Athena
+Glue
+About the job
+At Bluesight, our mission is to create groundbreaking solutions that increase efficiency, safety and visibility for health systems, hospital pharmacy, and pharmaceutical manufacturers. We empower our customers to deliver the right medicine to the right patient at the right time, every time. We are a high growth healthcare information technology company with a start-up 'vibe' but over 3,000 customers using our proven solutions.
+
+Bluesight is looking for a Senior Data Engineer to help us redefine and grow our suite of data pipelines in support of the company's mission of powering hospital and pharmacy operations. Our customers rely on us to keep their patients safe and their pharmacies running smoothly while delighting them with every release. Through our pharmacy management and controlled substance tracking platforms, we're committed to improving medication management and compliance for our nation's healthcare providers; and our data operations form the backbone of that mission.
+
+Data at Bluesight is a team sport. The pipelines you build will carry data from hospital systems, third-party sources, and our own applications into products that pharmacy directors and compliance teams use every day. That only works when engineers, product owners, analysts, and security partners design together—so this role is as much about how you work with people as it is about how you work with data. You'll own medium to large initiatives spanning several pipelines, and part of how we'll measure you is how much easier you make everyone else's work.
+
+You Can Expect To
+
+Work with product owners and application engineering teams to gather and understand business requirements, plan work, and own delivery of projects
+Negotiate data contracts with our partner teams
+Design pipelines that are idempotent and recoverable, able to handle backfills, replays, and late-arriving data, establishing and documenting patterns that are usable across the team
+Build data quality checks and observability into your work, with useful and actionable alerts
+Champion good data stewardship and governance across the company, and work closely with DevOps and Security on access controls, PHI minimization, and customer assurance
+Mentor data engineers earlier in their careers
+Work alongside our partners in data science, implementation, support, and analytics, treating their needs as requirements on the platform rather than requests to triage later
+Actively reduce technical debt in our data systems so the next engineer inherits something better than you found
+Required Skills & Qualifications
+
+A bachelor's degree or equivalent work experience in a quantitative or data-intensive field
+4+ years of data engineering experience, or comparable depth gained alongside backend engineering work
+Ability to communicate clearly with varied audiences about data architecture and implementations, with minimal preparation, including non-technical audiences
+Strong written and analytical skills
+Strong command of data modeling
+Experience with both SQL-style and distributed querying (e.g. MapReduce, Spark), and deep understanding when each approach is appropriate
+Solid programming skills and the engineering discipline to test, review, and version your data code like any other software
+Experience owning production pipelines end to end, including their orchestration, deployment, and monitoring
+Experience working in a major cloud environment, with infrastructure managed as code
+Proven ability to debug complex data issues across the stack and to explain what went wrong afterward
+A collaborative, consensus-building approach to technical decisions
+Comfort working through ambiguity with open communication and autonomy
+Exceptional attention to detail and strong critical-thinking and problem-solving abilities
+Preferred Qualifications
+
+Experience working with PHI, HIPAA-regulated systems, or another compliance-driven domain
+Knowledge of hospital data systems (e.g. EHR, FHIR, automated dispensing systems, purchasing reports) or the pharmaceutical supply chain
+Experience supporting analysts and data scientists as internal customers
+Experience with change data capture or event-driven ingestion in addition to batch
+Experience introducing a data catalog, documentation practice, or quality framework that outlasted your involvement in it
+The Tools We Use
+
+The Data Products team works primarily in Python, on AWS. We orchestrate using Lambda and Glue, use Docker for machine images, and manage our infrastructure using Terraform.
+
+We work with data in a variety of input file formats, pulled from third-party APIs, extracted from RDS databases, and numerous other sources. We deliver data as the teams using it need, and build Athena databases backed by parquet files.
+
+We value knowledge, judgment, and collaboration more than specific tool experience. However, with this Senior role, we also expect experience in at least some parts of our technology stack.
+
+$130,000 - $155,000 a year
+
+The standard base pay range for this role is $130,000 - $155,000 when annualized. In addition to a base salary, this position is also eligible for an amazing benefits package. The actual amount of salary offered will vary depending on the position level, experience, performance, and location. This position is fully remote and open to applicants in the continental United States.
+
+This position is a remote position and open to qualified applicants in the continental United States who are eligible to work in the United States without Visa sponsorship.
+
+This position is open to applicants in the continental United States.
+
+Why Bluesight?
+
+Bluesight’s culture is built on innovation and teamwork. There’s room to grow and opportunities to take initiative. You will partner with sharp, motivated teammates looking to disrupt a massive industry—and have fun doing it. We truly believe that where you work and what you do matters. Join us as we revolutionize the hospital pharmacy landscape!
+
+-Competitive salary
+
+-Time off when you need it – unlimited vacation days!
+
+-Generous insurance coverage
+
+-401k program with a company match
+
+-Fun, collaborative culture!
+
+EOE AA M/F/VET/Disability
+
+All qualified applicants will receive consideration for employment and will not be discriminated against on the basis of race, religion, color, national origin, sex, protected veteran status, disability, or any other basis protected by federal, state or local laws.
+
+----------------------------------------------
+Here is my professional experience.
+
+I worked at LaborFirst from 2025-06-01 to 2026-10-01.
+I worked at LCG, INC from 2022-06-01 to 2025-05-01.
+I worked at INHERENT TECHNOLOGIES from 2019-09-01 to 2022-05-01.
+I worked at SILVERADO TECHNOLOGIES from 2015-05-01 to 2019-06-01.
+I worked at MYTEK NETWORK SOLUTIONS from 2012-04-01 to 2015-03-01.
+
+Convert the generated resume above into this Format. Don't change any contents of the above generated resume.
+Technical contents in each experience sentence should be adapted to company duration.
+
+    HTML Strings using <p>, <strong>.
+    <Summary> -
+        No contact information. only summary sentences.
+    <Skills> - 
+        In the Skills section, please include a broader range of relevant skills. Use only technical skills and industry-standard keywords, prefer commonly recognized abbreviations (e.g., CI/CD, ETL, API, SQL, AWS, Azure), and avoid descriptive phrases, soft skills, or explanatory text. Each sentence should has a style - {Broder Name}: {Skills...}.
+    <gen_company> - 
+        Elaborate on my experience, incorporating as many of the extracted keywords as possible.
+    <Job Titles> -
+        Show only one role for the job title for each company. I dont want two closely related roles combined into one job title.
+    <Challenge/Strategy> - 
+        create one <li> challenges/strategy tag for each of all my companies, use <strong> tags
+        
+Output Format.
+    <div id="resume_9226">
+        <div id="gen_summary">
+            one <p> tag
+        </div>
+        <ul id="gen_skill">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="laborfirst">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="lcg, inc">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="inherent technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="silverado technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="mytek network solutions">
+            <li>, <strong> only
+        </ul>
+        <ul id="gen_job_titles_9226">
+            <li class="gen_job_titles" data-id="laborfirst">laborfirst Job Title</li>
+            <li class="gen_job_titles" data-id="lcg, inc">lcg, inc Job Title</li>
+            <li class="gen_job_titles" data-id="inherent technologies">inherent technologies Job Title</li>
+            <li class="gen_job_titles" data-id="silverado technologies">silverado technologies Job Title</li>
+            <li class="gen_job_titles" data-id="mytek network solutions">mytek network solutions Job Title</li>
+        </ul>
+        <ul id="gen_challenge_strategy_9226">
+            <li class="gen_challenge_strategy" data-id="laborfirst"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="lcg, inc"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="inherent technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="silverado technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="mytek network solutions"><strong>Challenge/Strategy: </strong>...</li>
+        </ul>
+    <div>
+
+Dont use ** string. If you did, use <strong> instead. Make it easy to copy.
+

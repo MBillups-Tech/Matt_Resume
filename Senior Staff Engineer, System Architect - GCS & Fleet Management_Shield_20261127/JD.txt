@@ -1,0 +1,224 @@
+Senior Staff Engineer, System Architect - GCS & Fleet Management
+Shield
+•
+San Diego, CA • Remote
+•
+$175,000 - $262,000 a year
+Apply with Indeed
+
+
+
+Job details
+$175,000 - $262,000 a year
+Full-time
+Remote in San Diego, CA
+Full job description
+About the role
+Shield AI is seeking an experienced System Architect to shape the technical architecture of Hivemind Enterprise (HME) and help engineering teams translate that architecture into integrated, verified product capabilities. This is a senior individual contributor role for a technical leader who combines system-level judgment, software engineering depth, and the ability to bring teams together around practical technical solutions.
+
+This role focuses on leading the technical definition for ground control system platforms, fleet management applications, and fielded tools that help teams rapidly refine autonomy using real-world operational findings. You’ll connect how autonomous systems are commanded, how software and configurations are managed across deployed fleets, and how operational experience feeds continued development.
+
+You will work across the breadth of HME, connecting product intent, system requirements, software design, implementation, and verification. You will lead through technical credibility and influence rather than organizational authority, partnering with Engineering, Systems Engineering, Product, and Integration & Test (I&T) to resolve ambiguity, make sound tradeoffs, and maintain alignment through delivery.
+
+This is a hands-on architecture role, not a design-only advisory position. You will actively participate in multi-team software development activities, help teams resolve implementation challenges, and use evidence from integration and test to ensure the architecture works in practice and remains sustainable as the product evolves.
+
+What you'll do
+Architect the platform for ground control systems: Lead the technical evolution of shared services, interfaces, data flows, and application foundations that enable ground control capabilities. Establish clear boundaries among platform services, applications, and vehicle-side autonomy, supporting consistent integration while allowing applications and autonomy capabilities to evolve independently.
+
+Define fleet software management architecture: Architect capabilities for software distribution, deployment, configuration management, version and dependency compatibility, and fleet software-state visibility. Address controlled rollout, updated verification, recovery, and rollback across distributed assets, including environments with intermittent connectivity.
+
+Connect operational findings to rapid autonomy refinement: Architect fielded tools and workflows that capture observations, logs, telemetry, configuration context, and operator feedback and enable authorized users to refine autonomy logic and behavior. Preserve the provenance needed to reproduce issues and assess deployed behavior, and define the path from field findings through modification, evaluation, validation, and controlled deployment, balancing iteration speed with safety, security, traceability, and recovery.
+
+Define coherent, sustainable architecture: Translate product objectives and system requirements into implementable designs with clear component responsibilities, boundaries, interfaces, and data flows. Maintain a consistent system-level view, applying patterns that manage coupling and support reuse, testability, maintainability, and extensibility. Address architectural debt and balance near-term delivery with long-term product health.
+
+Lead technical convergence and architectural decisions: Build trust, facilitate constructive disagreement, and bring engineering teams to actionable decisions through influence rather than reporting authority. Lead trade studies across capability, performance, reliability, safety, security, scalability, complexity, cost, and schedule. Clarify assumptions, constraints, ownership, and rationale; engage appropriate decision makers; and mentor others to foster shared ownership.
+
+Carry architecture into implementation: Contribute code, prototypes, reference implementations, and reviews where they have the greatest architectural impact. Partner with teams to adopt and preserve design intent, close implementation gaps, and evolve the architecture based on implementation and test evidence.
+
+Align requirements and verification: Partner with Systems Engineering, Product, Engineering, and I&T to define clear, feasible, appropriately allocated requirements. Align verification methods and acceptance criteria with intended outcomes, and use results to assess whether the implemented system meets those outcomes.
+
+Maintain structured architectural definition: Maintain a version-controlled, traceable architectural model of system structure, behavior, interfaces, allocations, constraints, and decisions. Connect requirements, implementation, and verification evidence to support change-impact analysis and preserve decision context.
+
+Track execution and surface risk: Partner with engineering leads to track architecture-critical milestones, dependencies, integration readiness, and technical issues. Surface risks early with clear impacts and mitigations, and help teams adjust scope, sequencing, or implementation to protect delivery objectives.
+
+Required qualifications
+Experience: 10+ years of relevant experience in software development, software-intensive systems engineering, or system architecture, including substantial responsibility for the architecture and delivery of complex, software-intensive systems.
+
+System-level architectural judgment: Demonstrated ability to decompose complex systems, define component interfaces and behaviors, evaluate architectural alternatives, and deliver solutions that span multiple engineering teams.
+
+Software engineering depth and breadth: Strong hands-on development proficiency in one or more relevant languages, with working knowledge of technologies such as C++, Python, Go, TypeScript, and React. Ability to reason about design, integration, and technology tradeoffs across the stack, learn unfamiliar areas quickly, and engage credibly with specialists.
+
+Cross-team technical leadership: A demonstrated record of leading through influence, resolving technical disagreements, and bringing teams with different priorities to a shared technical direction.
+
+Implementation accountability: Experience staying engaged from architectural definition through software implementation, integration, and verification, including direct technical contributions that helped teams realize the intended architecture.
+
+Decision-making and execution awareness: Experience leading trade studies, communicating decision rationale, tracking technical dependencies and progress, and escalating risks with actionable recommendations.
+
+Structured technical communication: Ability to maintain clear, traceable architectural definitions and explain system behavior, design intent, tradeoffs, and risks to both technical and nontechnical stakeholders.
+
+Distributed application architecture: Experience architecting software platforms or applications with distributed state, service interfaces, configuration and version management, or deployment workflows. Ability to reason about consistency, compatibility, connectivity constraints, and recovery across connected systems.
+
+Education: Bachelor's degree or higher in Computer Science, Software Engineering, Computer Engineering, Electrical Engineering, Systems Engineering, or a closely related technical discipline.
+
+Desired qualifications
+Autonomous systems: Experience developing, integrating, or deploying autonomous systems, robotics, or software that interacts with complex physical environments.
+
+Aerospace, defense, or safety-critical applications: Experience architecting and delivering systems where assurance, reliability, safety, security, and rigorous verification are central considerations.
+
+Computing platform breadth: Experience architecting systems across a range of computing platforms and deployment environments, including cloud, on-premises, edge, and embedded platforms, with an understanding of their differing resource, connectivity, timing, and operational constraints.
+
+Operational feedback and field iteration: Experience with telemetry and diagnostic pipelines, software configuration management, over-the-air deployment, or tools that connect field findings to reproducible evaluation and validated software or behavior changes.
+
+Model-based engineering: Experience applying MBSE, SysML, and tools such as Cameo to represent system structure and behavior, allocate requirements, define interfaces, and maintain traceability across the development lifecycle.
+
+Compensation Range: $175K - $262K----------------------------------------------
+Here is basic information you should use.
+Name: Matthew Billups
+Email: mbillups982@gmail.com
+Phone: +17377101427
+Address: Phoenix, AZ
+University: Fort Lewis College - Bachelor of Computer Science and Information Systems
+
+----------------------------------------------
+Here is the Job Description.
+
+Senior Staff Engineer, System Architect - GCS & Fleet Management
+Shield
+•
+San Diego, CA • Remote
+•
+$175,000 - $262,000 a year
+Apply with Indeed
+
+
+
+Job details
+$175,000 - $262,000 a year
+Full-time
+Remote in San Diego, CA
+Full job description
+About the role
+Shield AI is seeking an experienced System Architect to shape the technical architecture of Hivemind Enterprise (HME) and help engineering teams translate that architecture into integrated, verified product capabilities. This is a senior individual contributor role for a technical leader who combines system-level judgment, software engineering depth, and the ability to bring teams together around practical technical solutions.
+
+This role focuses on leading the technical definition for ground control system platforms, fleet management applications, and fielded tools that help teams rapidly refine autonomy using real-world operational findings. You’ll connect how autonomous systems are commanded, how software and configurations are managed across deployed fleets, and how operational experience feeds continued development.
+
+You will work across the breadth of HME, connecting product intent, system requirements, software design, implementation, and verification. You will lead through technical credibility and influence rather than organizational authority, partnering with Engineering, Systems Engineering, Product, and Integration & Test (I&T) to resolve ambiguity, make sound tradeoffs, and maintain alignment through delivery.
+
+This is a hands-on architecture role, not a design-only advisory position. You will actively participate in multi-team software development activities, help teams resolve implementation challenges, and use evidence from integration and test to ensure the architecture works in practice and remains sustainable as the product evolves.
+
+What you'll do
+Architect the platform for ground control systems: Lead the technical evolution of shared services, interfaces, data flows, and application foundations that enable ground control capabilities. Establish clear boundaries among platform services, applications, and vehicle-side autonomy, supporting consistent integration while allowing applications and autonomy capabilities to evolve independently.
+
+Define fleet software management architecture: Architect capabilities for software distribution, deployment, configuration management, version and dependency compatibility, and fleet software-state visibility. Address controlled rollout, updated verification, recovery, and rollback across distributed assets, including environments with intermittent connectivity.
+
+Connect operational findings to rapid autonomy refinement: Architect fielded tools and workflows that capture observations, logs, telemetry, configuration context, and operator feedback and enable authorized users to refine autonomy logic and behavior. Preserve the provenance needed to reproduce issues and assess deployed behavior, and define the path from field findings through modification, evaluation, validation, and controlled deployment, balancing iteration speed with safety, security, traceability, and recovery.
+
+Define coherent, sustainable architecture: Translate product objectives and system requirements into implementable designs with clear component responsibilities, boundaries, interfaces, and data flows. Maintain a consistent system-level view, applying patterns that manage coupling and support reuse, testability, maintainability, and extensibility. Address architectural debt and balance near-term delivery with long-term product health.
+
+Lead technical convergence and architectural decisions: Build trust, facilitate constructive disagreement, and bring engineering teams to actionable decisions through influence rather than reporting authority. Lead trade studies across capability, performance, reliability, safety, security, scalability, complexity, cost, and schedule. Clarify assumptions, constraints, ownership, and rationale; engage appropriate decision makers; and mentor others to foster shared ownership.
+
+Carry architecture into implementation: Contribute code, prototypes, reference implementations, and reviews where they have the greatest architectural impact. Partner with teams to adopt and preserve design intent, close implementation gaps, and evolve the architecture based on implementation and test evidence.
+
+Align requirements and verification: Partner with Systems Engineering, Product, Engineering, and I&T to define clear, feasible, appropriately allocated requirements. Align verification methods and acceptance criteria with intended outcomes, and use results to assess whether the implemented system meets those outcomes.
+
+Maintain structured architectural definition: Maintain a version-controlled, traceable architectural model of system structure, behavior, interfaces, allocations, constraints, and decisions. Connect requirements, implementation, and verification evidence to support change-impact analysis and preserve decision context.
+
+Track execution and surface risk: Partner with engineering leads to track architecture-critical milestones, dependencies, integration readiness, and technical issues. Surface risks early with clear impacts and mitigations, and help teams adjust scope, sequencing, or implementation to protect delivery objectives.
+
+Required qualifications
+Experience: 10+ years of relevant experience in software development, software-intensive systems engineering, or system architecture, including substantial responsibility for the architecture and delivery of complex, software-intensive systems.
+
+System-level architectural judgment: Demonstrated ability to decompose complex systems, define component interfaces and behaviors, evaluate architectural alternatives, and deliver solutions that span multiple engineering teams.
+
+Software engineering depth and breadth: Strong hands-on development proficiency in one or more relevant languages, with working knowledge of technologies such as C++, Python, Go, TypeScript, and React. Ability to reason about design, integration, and technology tradeoffs across the stack, learn unfamiliar areas quickly, and engage credibly with specialists.
+
+Cross-team technical leadership: A demonstrated record of leading through influence, resolving technical disagreements, and bringing teams with different priorities to a shared technical direction.
+
+Implementation accountability: Experience staying engaged from architectural definition through software implementation, integration, and verification, including direct technical contributions that helped teams realize the intended architecture.
+
+Decision-making and execution awareness: Experience leading trade studies, communicating decision rationale, tracking technical dependencies and progress, and escalating risks with actionable recommendations.
+
+Structured technical communication: Ability to maintain clear, traceable architectural definitions and explain system behavior, design intent, tradeoffs, and risks to both technical and nontechnical stakeholders.
+
+Distributed application architecture: Experience architecting software platforms or applications with distributed state, service interfaces, configuration and version management, or deployment workflows. Ability to reason about consistency, compatibility, connectivity constraints, and recovery across connected systems.
+
+Education: Bachelor's degree or higher in Computer Science, Software Engineering, Computer Engineering, Electrical Engineering, Systems Engineering, or a closely related technical discipline.
+
+Desired qualifications
+Autonomous systems: Experience developing, integrating, or deploying autonomous systems, robotics, or software that interacts with complex physical environments.
+
+Aerospace, defense, or safety-critical applications: Experience architecting and delivering systems where assurance, reliability, safety, security, and rigorous verification are central considerations.
+
+Computing platform breadth: Experience architecting systems across a range of computing platforms and deployment environments, including cloud, on-premises, edge, and embedded platforms, with an understanding of their differing resource, connectivity, timing, and operational constraints.
+
+Operational feedback and field iteration: Experience with telemetry and diagnostic pipelines, software configuration management, over-the-air deployment, or tools that connect field findings to reproducible evaluation and validated software or behavior changes.
+
+Model-based engineering: Experience applying MBSE, SysML, and tools such as Cameo to represent system structure and behavior, allocate requirements, define interfaces, and maintain traceability across the development lifecycle.
+
+Compensation Range: $175K - $262K
+
+----------------------------------------------
+Here is my professional experience.
+
+I worked at LaborFirst from 2025-06-01 to 2026-10-01.
+I worked at LCG, INC from 2022-06-01 to 2025-05-01.
+I worked at INHERENT TECHNOLOGIES from 2019-09-01 to 2022-05-01.
+I worked at SILVERADO TECHNOLOGIES from 2015-05-01 to 2019-06-01.
+I worked at MYTEK NETWORK SOLUTIONS from 2012-04-01 to 2015-03-01.
+
+Convert the generated resume above into this Format. Don't change any contents of the above generated resume.
+Technical contents in each experience sentence should be adapted to company duration.
+
+    HTML Strings using <p>, <strong>.
+    <Summary> -
+        No contact information. only summary sentences.
+    <Skills> - 
+        In the Skills section, please include a broader range of relevant skills. Use only technical skills and industry-standard keywords, prefer commonly recognized abbreviations (e.g., CI/CD, ETL, API, SQL, AWS, Azure), and avoid descriptive phrases, soft skills, or explanatory text. Each sentence should has a style - {Broder Name}: {Skills...}.
+    <gen_company> - 
+        Elaborate on my experience, incorporating as many of the extracted keywords as possible.
+    <Job Titles> -
+        Show only one role for the job title for each company. I dont want two closely related roles combined into one job title.
+    <Challenge/Strategy> - 
+        create one <li> challenges/strategy tag for each of all my companies, use <strong> tags
+        
+Output Format.
+    <div id="resume_9226">
+        <div id="gen_summary">
+            one <p> tag
+        </div>
+        <ul id="gen_skill">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="laborfirst">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="lcg, inc">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="inherent technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="silverado technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="mytek network solutions">
+            <li>, <strong> only
+        </ul>
+        <ul id="gen_job_titles_9226">
+            <li class="gen_job_titles" data-id="laborfirst">laborfirst Job Title</li>
+            <li class="gen_job_titles" data-id="lcg, inc">lcg, inc Job Title</li>
+            <li class="gen_job_titles" data-id="inherent technologies">inherent technologies Job Title</li>
+            <li class="gen_job_titles" data-id="silverado technologies">silverado technologies Job Title</li>
+            <li class="gen_job_titles" data-id="mytek network solutions">mytek network solutions Job Title</li>
+        </ul>
+        <ul id="gen_challenge_strategy_9226">
+            <li class="gen_challenge_strategy" data-id="laborfirst"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="lcg, inc"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="inherent technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="silverado technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="mytek network solutions"><strong>Challenge/Strategy: </strong>...</li>
+        </ul>
+    <div>
+
+Dont use ** string. If you did, use <strong> instead. Make it easy to copy.
+

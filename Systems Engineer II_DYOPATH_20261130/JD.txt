@@ -1,0 +1,91 @@
+Systems Engineer II
+DYOPATH
+•
+Oakbrook Terrace, IL • Remote
+•
+$105,000 a year
+Apply with Indeed
+
+
+
+Job details
+$105,000 a year
+Pet insurance, Health insurance, 401(k) matching, Vision insurance, Health savings account, Dental insurance, Flexible spending account, Life insurance
+
+Show 1 more
+Remote in Oakbrook Terrace, IL
+Full job description
+Join DYOPATH as a Systems Engineer II
+Are you energized by solving complex systems challenges, keeping critical infrastructure running smoothly, and helping users stay connected and productive?
+
+DYOPATH is looking for a Systems Engineer II who brings strong systems administration experience, technical problem-solving skills, and a commitment to delivering reliable IT support.
+
+Why You'll Love Working Here
+Purpose with Passion – Join a company whose L.O.V.E. philosophy (Living Our Values Every Day) transforms everyday work into meaningful impact
+Growth & Development – Access certifications, training, and clear career paths
+Award-Winning Culture – Known for delivering outstanding IT services internally and externally
+Collaborative Environment – Work in a respectful, team-oriented setting where achievements are recognized
+Benefits
+Medical, Dental, and Vision coverage
+Life insurance
+401(k) with company match
+"You Pick a Day" paid holiday
+FSA and HSA options
+Pet insurance
+Additional benefits available
+Full details available at dyopath.com/careers
+Role Overview
+Location: Remote (US)
+Schedule: 1st Shift; Monday through Friday
+Pay Rate: $105,000 (annually)
+Your Mission as a Systems Engineer II
+Monitor server performance to ensure systems operate efficiently and troubleshoot issues as they arise
+Establish and maintain server configuration standards
+Install new server software and applications, apply security patches, and remove software that is no longer required
+Monitor server storage capacity to ensure adequate space and system availability
+Recommend server hardware and software upgrades to support increasing performance demands
+Partner with IT teams to maintain network security and protect systems against unauthorized access and service disruptions
+Configure network settings, including IP addresses, DNS settings, and routing protocols
+Administer and support Azure and Microsoft 365 environments
+Provide technical support to users experiencing issues with company computer systems, including through remote support tools
+Oversee or assist Level I Engineers with system hardware installations and minor equipment repairs
+Participate in service quality and continuous improvement initiatives
+What You Bring to the Team
+Education & Experience
+
+Bachelor's degree required
+Five years of experience in the networking field
+Bachelor's degree in information technology preferred
+Certifications
+
+MCSE certification required
+VMware, Microsoft 365, Azure, A+, and OEM equipment certifications preferred
+ASTEA familiarity preferred
+Experience & Technical Skills
+
+Strong server administration, monitoring, configuration, and troubleshooting experience
+Experience installing and maintaining server software, applications, updates, and security patches
+Knowledge of network configuration, including IP addressing, DNS, and routing protocols
+Experience monitoring system performance and server storage capacity
+Understanding of network security practices and protection against unauthorized system access
+Experience with Azure and Microsoft 365 administration
+Ability to troubleshoot and provide technical support for end-user and system issues
+Ability to identify infrastructure needs and recommend appropriate server hardware or software upgrades
+Professional Skills
+
+Strong organizational and prioritization skills
+Self-motivated with the ability to work effectively within a team environment
+Outstanding interpersonal and communication skills
+Ability to communicate effectively with team members, customers, and management
+Strong analytical and practical problem-solving skills
+Ability to interpret technical procedures and documentation and communicate technical information effectively
+Commitment to service quality, continuous improvement, and established safety procedures
+Why This Role Matters
+As a Systems Engineer II, you will play an important role in maintaining the performance, security, and reliability of critical IT infrastructure. You'll work across server, Azure, Microsoft 365, and network environments while supporting users, collaborating with other IT professionals, and identifying opportunities to improve system performance and service delivery.
+
+Apply Today
+If you have hands-on systems administration experience and enjoy troubleshooting complex technical challenges, maintaining reliable infrastructure, and providing excellent technical support, DYOPATH encourages you to apply for the Systems Engineer II position.
+
+Equal Opportunity Employer
+
+DYOPATH is committed to a work environment free of all forms of discrimination. DYOPATH recruits and hires without regard to age, color, disability, gender, gender identity, genetic information, marital status, military status, national origin, race, religion, sexual orientation, veteran status, or any other legally protected characteristic. For more information about DYOPATH, please visit our website at www.dyopath.com. The above information has been designed to indicate the general nature and level of work performed by employees in this classification. It is not designed to contain or to be interpreted as a comprehensive inventory of all duties, responsibilities, and qualifications required of the employee assigned to this job.

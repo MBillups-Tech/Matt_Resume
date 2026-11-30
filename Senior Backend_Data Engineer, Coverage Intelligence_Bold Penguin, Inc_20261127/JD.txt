@@ -1,0 +1,152 @@
+----------------------------------------------
+Here is basic information you should use.
+Name: Matthew Billups
+Email: mbillups982@gmail.com
+Phone: +17377101427
+Address: Phoenix, AZ
+University: Fort Lewis College - Bachelor of Computer Science and Information Systems
+
+----------------------------------------------
+Here is the Job Description.
+
+Senior Backend/Data Engineer, Coverage Intelligence
+Bold Penguin, Inc.
+•
+Remote
+•
+$124,300 - $158,000 a year
+Apply on company site
+
+
+
+Job details
+$124,300 - $158,000 a year
+Parental leave, Health insurance, 401(k) matching, Paid time off, Vision insurance, Dental insurance, Life insurance, Employee assistance program
+
+Show 1 more
+Remote
+Full job description
+YOUR ROLE
+
+As a Senior Backend / Data Engineer on the Coverage Intelligence team, you build the data foundation and services that turn coverage intelligence into a dependable production capability inside the Digital Exchange, powered by DeX ai. You own how data moves through the system, from ingestion through to the products that rely on it, and you make sure it is accurate, traceable and secure. You work closely with AI engineers and domain specialists, and help shape the team’s data and platform architecture as it grows.
+
+
+WHAT YOU'LL DO
+
+
+Design, build and operate the pipelines and data stores behind coverage intelligence.
+Build the services and data contracts that deliver coverage insights to other teams and products.
+Ensure every result can be traced back to its source, with strong data quality and lineage.
+Build the data infrastructure that lets the team measure accuracy and improve it with every release.
+Own the reliability, performance and cost of the team’s production services.
+Uphold security and privacy standards for sensitive policy and customer data.
+Partner with engineers and specialists across teams to integrate coverage data into the wider platform.
+Other duties and responsibilities as assigned.
+YOUR LOCATION
+This is a fully remote role, with the exception of onboarding and optional in-office events.
+
+SKILLS AND QUALIFICATIONS
+
+
+7+ years’ experience in backend or data engineering, including technical leadership of production services and pipelines at scale.
+Expert Python and SQL, with a track record of setting coding standards and raising the bar through code review.
+Deep experience with MongoDB and relational databases (PostgreSQL or similar), including schema design, data modeling and performance tuning at scale.
+Proven experience designing and governing APIs and data contracts consumed by multiple teams.
+Experience architecting workflow orchestration (e.g., Prefect or Airflow) and batch and event-driven processing systems.
+Extensive hands-on AWS experience, including containers, infrastructure as code and observability tooling, with ownership of reliability, performance and cost.
+Experience modeling versioned, effective-dated reference data.
+Strong working knowledge of CI/CD pipelines and engineering best practices.
+Track record of leading architecture decisions and mentoring other engineers.
+Excellent written and verbal communication skills, with the ability to influence technical direction across teams and stakeholders.
+Works autonomously with minimal direction, sets a clear path through ambiguity, and holds a high bar for quality.
+Thrives on the energy of a start up: comfortable with pace, changing priorities, and building the function while running it.
+Experience supporting machine learning or LLM systems in production, such as data pipelines, evaluation data or model serving (strongly preferred).
+Experience with search stores such as OpenSearch (preferred).
+Experience supporting LLM observability or evaluation tooling (preferred).
+Insurance or insurtech experience, including familiarity with insurance concepts and insurance-specific canonical data models (preferred).
+Physical Requirements
+Must be able to sit/stand/walk for prolonged periods of time (up to 8 hours per day), at a desk working on a computer.
+Must be able to use standard office equipment for extended periods of time, including but not limited to, a mouse, keyboard, phone and video conferencing.
+Must be able to travel to the Bold Penguin office in Dublin, Ohio for New Hire Onboarding & Orientation (2 days, 2 nights); travel costs are covered by Bold Penguin.
+Must be able to travel occasionally (up to 10%) for corporate events and team planning sessions.
+Bold Penguin is the premier digital broker for commercial insurance. Their technology expands top-of-funnel demand and increases yield for enterprise partners. Through digital distribution, wholesale capabilities, and AI-driven insights, they transform the lifecycle of both simple and complex risks, from prospecting to placement.
+
+Benefits
+
+
+We offer competitive compensation and progressive benefits that include:
+Medical, Dental, and Vision
+Flexible PTO Policy
+401(k) with a company match
+Employee Assistance Program
+Parental Leave
+Disability and Life Benefits
+Stay connected to the Glacier. We have great SLACK channels for work and play. We also like to video conference and hold all-hands "Waddles" regularly.
+Penguin bling. Like swag themed after a certain Antarctic bird? Just. You. Wait.
+Bold Penguin believes in inclusion. That’s why we’re proud to be an equal opportunity employer that considers all qualified applicants regardless of race, color, religion, gender identity or expression, sexual orientation, national origin, genetics, disability, age, or veteran status. To learn more about our results-focused culture and employee-focused perks, read more on our careers page.
+
+----------------------------------------------
+Here is my professional experience.
+
+I worked at LaborFirst from 2025-06-01 to 2026-10-01.
+I worked at LCG, INC from 2022-06-01 to 2025-05-01.
+I worked at INHERENT TECHNOLOGIES from 2019-09-01 to 2022-05-01.
+I worked at SILVERADO TECHNOLOGIES from 2015-05-01 to 2019-06-01.
+I worked at MYTEK NETWORK SOLUTIONS from 2012-04-01 to 2015-03-01.
+
+Convert the generated resume above into this Format. Don't change any contents of the above generated resume.
+Technical contents in each experience sentence should be adapted to company duration.
+
+    HTML Strings using <p>, <strong>.
+    <Summary> -
+        No contact information. only summary sentences.
+    <Skills> - 
+        In the Skills section, please include a broader range of relevant skills. Use only technical skills and industry-standard keywords, prefer commonly recognized abbreviations (e.g., CI/CD, ETL, API, SQL, AWS, Azure), and avoid descriptive phrases, soft skills, or explanatory text. Each sentence should has a style - {Broder Name}: {Skills...}.
+    <gen_company> - 
+        Elaborate on my experience, incorporating as many of the extracted keywords as possible.
+    <Job Titles> -
+        Show only one role for the job title for each company. I dont want two closely related roles combined into one job title.
+    <Challenge/Strategy> - 
+        create one <li> challenges/strategy tag for each of all my companies, use <strong> tags
+        
+Output Format.
+    <div id="resume_9226">
+        <div id="gen_summary">
+            one <p> tag
+        </div>
+        <ul id="gen_skill">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="laborfirst">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="lcg, inc">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="inherent technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="silverado technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="mytek network solutions">
+            <li>, <strong> only
+        </ul>
+        <ul id="gen_job_titles_9226">
+            <li class="gen_job_titles" data-id="laborfirst">laborfirst Job Title</li>
+            <li class="gen_job_titles" data-id="lcg, inc">lcg, inc Job Title</li>
+            <li class="gen_job_titles" data-id="inherent technologies">inherent technologies Job Title</li>
+            <li class="gen_job_titles" data-id="silverado technologies">silverado technologies Job Title</li>
+            <li class="gen_job_titles" data-id="mytek network solutions">mytek network solutions Job Title</li>
+        </ul>
+        <ul id="gen_challenge_strategy_9226">
+            <li class="gen_challenge_strategy" data-id="laborfirst"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="lcg, inc"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="inherent technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="silverado technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="mytek network solutions"><strong>Challenge/Strategy: </strong>...</li>
+        </ul>
+    <div>
+
+Dont use ** string. If you did, use <strong> instead. Make it easy to copy.
+

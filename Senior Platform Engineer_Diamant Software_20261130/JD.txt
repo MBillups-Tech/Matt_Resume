@@ -1,0 +1,42 @@
+Senior Platform Engineer
+Diamant Software
+•
+New York, NY • Remote
+•
+$81 - $110 an hour
+Apply with Indeed
+
+
+
+Job details
+$81 - $110 an hour
+Employee discount, Family leave, Pension plan, Flexible schedule
+Remote in New York, NY
+Full job description
+About The Role
+Diamant Software operates as a software provider, and this remote position within System and Network Administration supports our technical infrastructure. As a Senior Platform Engineer, you will maintain and scale our platform systems to ensure reliable performance across our operations.
+
+Your role and responsibilities
+Manage and optimize platform infrastructure using Kubernetes, Terraform, and cloud services.
+
+Monitor system performance, troubleshoot incidents, and maintain high availability across all environments.
+
+Collaborate with development teams to streamline deployment pipelines and release processes.
+
+Implement security policies and infrastructure automation to support growing operational demands.
+
+Manage and scale our Postgres databases: performance, migrations, backups, and reliability.
+
+Move up the stack to build the abstractions, internal tools, and paved paths that let product engineers focus on the product.
+
+Your first months at Diamant Software
+You will take on core platform maintenance tasks, get familiar with our deployment pipelines, and help resolve incoming infrastructure tickets. In your first months, you will ship your first configuration updates and collaborate with engineering teams to stabilize core services.
+
+Benefits
+Life & disability insurance provides financial protection for you and your family. The company pension plan supports your long-term financial planning. Employee discounts give you access to various special offers. Flexible working hours and home office options allow you to organize your schedule around your needs. Remote work lets you carry out your role from your chosen location with home office equipment provided. Paid family leave gives you time when you need it most.
+
+Compensation
+USD 81–110 per hour
+
+Applying for this role
+Review the duties above to see how your background aligns with our platform needs. Submit your details through the platform to share your experience with our team.
