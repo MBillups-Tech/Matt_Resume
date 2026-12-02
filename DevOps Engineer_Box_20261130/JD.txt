@@ -1,0 +1,107 @@
+DevOps Engineer
+Box
+•
+Remote
+•
+$140,000 - $180,000 a year
+Apply with Indeed
+
+
+
+Job details
+$140,000 - $180,000 a year
+Parental leave, 401(k), Dental insurance, Opportunities for advancement, Flexible schedule
+Temporary, Full-time, Contract
+On call
+Remote
+Full job description
+DevOps Engineer
+
+Company: Box
+Location: Remote – United States & Latin America
+Employment Type: Full-Time
+Work Arrangement: 100% Remote
+
+About Box
+
+Box is a leading cloud content management company that helps organizations securely manage, share, collaborate on, and protect their content. We build technology that enables businesses to work smarter and more securely.
+
+We are looking for a talented DevOps Engineer to join our engineering team and help build, automate, scale, and maintain reliable cloud infrastructure and deployment environments.
+
+About the Role
+
+As a DevOps Engineer at Box, you will work closely with Software Engineering, Infrastructure, Security, and Operations teams to improve infrastructure reliability, streamline software delivery, and ensure highly available and scalable systems.
+
+You will play a key role in designing automation solutions, managing cloud infrastructure, implementing CI/CD pipelines, and improving monitoring and operational processes.
+
+Key Responsibilities
+
+Design, implement, and maintain scalable cloud infrastructure.
+Build and maintain CI/CD pipelines for automated software delivery.
+Manage infrastructure as code using Terraform, CloudFormation, or similar tools.
+Deploy, configure, and manage Kubernetes and Docker environments.
+Monitor system performance, availability, and reliability.
+Implement observability solutions using tools such as Prometheus, Grafana, Datadog, or similar platforms.
+Automate infrastructure provisioning, configuration management, and operational tasks.
+Collaborate with development teams to improve deployment processes and engineering productivity.
+Troubleshoot production incidents and participate in root cause analysis.
+Implement security best practices, access controls, and infrastructure compliance standards.
+Support cloud infrastructure optimization, scalability, and cost efficiency.
+Required Qualifications
+
+3+ years of experience in DevOps, Site Reliability Engineering (SRE), or Cloud Infrastructure Engineering.
+Strong experience with AWS, Azure, or Google Cloud Platform.
+Hands-on experience with Docker and Kubernetes.
+Experience implementing CI/CD pipelines using Jenkins, GitHub Actions, GitLab CI, or similar tools.
+Proficiency in Infrastructure as Code (Terraform, CloudFormation, or equivalent).
+Strong scripting skills in Python, Bash, or Go.
+Experience with Linux administration and networking fundamentals.
+Knowledge of monitoring, logging, and observability tools.
+Understanding of security best practices and cloud infrastructure management.
+Strong troubleshooting, analytical, and problem-solving skills.
+Excellent communication and collaboration skills.
+Preferred Qualifications
+
+Experience working with large-scale distributed systems.
+Knowledge of microservices architecture.
+Experience with configuration management tools such as Ansible.
+Familiarity with incident management and on-call practices.
+Experience with cloud security, compliance, and infrastructure governance.
+Experience working with Agile and DevOps methodologies.
+What We Offer
+
+Fully remote work environment.
+Opportunity to work with international engineering teams.
+Competitive compensation based on location and experience.
+Professional development and career growth opportunities.
+Collaborative and inclusive engineering culture.
+Opportunity to work on scalable cloud infrastructure and enterprise technology.
+Location & Eligibility
+
+This is a fully remote opportunity open to candidates residing in:
+
+United States
+Mexico
+Brazil
+Argentina
+Colombia
+Chile
+Costa Rica
+Peru
+Uruguay
+Other eligible Latin American countries, subject to Box's hiring and employment arrangements.
+Equal Opportunity
+
+Box is committed to building an inclusive workplace where individuals from diverse backgrounds can thrive. We welcome qualified candidates regardless of race, ethnicity, gender, age, disability, or other protected characteristics.
+
+Apply today and join Box as a DevOps Engineer!
+
+Pay: $140,000.00 - $180,000.00 per year
+
+Benefits:
+
+401(k)
+Dental insurance
+Flexible schedule
+Parental leave
+Work Location: Remote

@@ -1,0 +1,216 @@
+Software Engineer, AI analytics platform (Chord)
+Chord Commerce, Inc
+•
+New York, NY • Remote
+•
+$150 - $200 a year
+Apply with Indeed
+
+
+
+Job details
+$150 - $200 a year
+Work from home stipend, Parental leave, Paid time off, Dependent health insurance coverage, Work from home
+Full-time
+Remote in New York, NY
+Full job description
+About Chord
+
+Most AI analytics breaks the moment it meets a real business. Fetching the numbers is the easy part. The hard part is knowing which definition of revenue the finance team trusts, and why last quarter’s spike shouldn’t count. Chord gives AI that context, so teams can ask questions in plain language and get answers they can act on.
+
+Chord recently acquired Zenlytic, combining Chord’s data foundation (from collection through modeling) with Zenlytic’s analytics agent. We started in commerce and now work with enterprise teams well beyond it. Our next big bet is context that improves itself: a system that learns from every correction and decision, so the agent gets more accurate the more a company uses it.
+
+We’re a small engineering team that puts AI at the center of how we build, and every engineer owns meaningful parts of the product end to end. Chord is backed by top investors and led by experienced operators.
+
+Our company is proudly remote-first, distributed across North America. For this role, we prefer candidates based in New York City, and we’ll also consider candidates in Montreal, Canada. US residency is not required.
+
+The Opportunity
+
+We’re looking for a Software Engineer to help Chord build the context layer for agentic commerce — the platform that enables AI agents to understand, reason, and safely operate real commerce businesses.
+You’ll help build Chord’s AI analytics platform, including the agent harness and data layer it runs on, shipping real work from week one. You’ll do it mostly by directing coding agents well, then owning the result. A large part of the role is supporting our largest enterprise customer, which runs Chord in a private cloud, and becoming their main technical point of contact. Our stack includes a Python backend (Flask/FastAPI, Celery, SQLAlchemy on Postgres) and a React/TypeScript frontend built with Vite, running on Docker and Kubernetes. As our next Software Engineer, you will be a key member of the engineering team and will report directly to our VP of Engineering.
+As our next Chordian, you will:
+
+Build on our AI analytics platform, including the agent harness, the semantic layer, and the data tooling behind it.
+Work product tickets end to end: triage, spec, design, implement with agents, review, and ship, making sound design calls with limited direction.
+Support our largest enterprise customer’s private-cloud deployment on a two-week release cycle, including UAT fixes, deploy-day support, and bug turnaround, and become their main technical point of contact within your first few months.
+Shape our coding-agent workflow, where agents pick up tickets from Slack and Linear, by finding where it breaks and owning the fixes.
+Review pull requests from teammates and agents, and help raise the bar on how we use coding agents.
+Document your work, including runbooks, ticket specs, and release notes.
+
+To be successful in this role, you’ll need:
+
+About 3 to 6 years of experience shipping production software, including debugging in production.
+Experience building or debugging LLM-backed features in production, such as agent loops, tool calling, and tracking down non-deterministic failures.
+Something real you’ve shipped with AI coding tools (Claude Code, Cursor, or similar) that you can show us.
+Experience with Python or TypeScript/React, and a willingness to work in both.
+The ability to read code you didn’t write, including agent output, and spot what’s wrong, including design and maintainability problems, not just bugs.
+Clear written communication, including with customers, and comfort being the person a customer turns to when something breaks.
+Experience with enterprise software releases, UAT cycles, or private-cloud deployments is a plus.
+Comfort reading SQL is a plus. Most of ours is generated from a YAML semantic layer (similar to LookML), so writing it by hand matters less.
+Experience building or using MCP servers or clients, including auth and tool design, is a plus.
+Experience owning containerized releases on Kubernetes, including image builds, versioning, rollback, and fixing vulnerabilities a scan flags, is a plus.
+Customer-facing or support experience is a plus.
+
+Working at Chord, you can expect:
+
+An investment in your physical and mental well-being; we offer 100% employee Medical Benefits coverage, with 69% dependent coverage.
+Flexible PTO; we encourage you to take the time you need to be your best self at work.
+An onboarding package and annual work from home stipend to ensure you have everything you need to be successful while working remote.
+Generous Parental Leave with customizable transition back to work program.
+The benefits of working from home, with opportunities to spend quality time with the team at Chord in-person events throughout the year.
+To make an impact! We’re an early-stage company, which means there is space to champion ideas, and create and lead initiatives at any level in the Organization.
+This is a full-time, salaried position that includes Equity.
+About your application and the interview process
+Chord is an equal opportunity employer, and we value diversity. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status. If you’re unsure about your qualifications for this position, we still encourage you to apply.
+
+Our interview process for the role begins with an exploratory conversation with a member of the hiring team. After that, we’ll invite you to Zoom sessions with a range of stakeholders from across our organization. We aim to get to know you and allow you to learn more about our team and product while being respectful of your time.
+
+The pay range for this role is:
+150 - 200 USD per year(New York, NY)
+150 - 200 CAD per year(Remote (Montreal, QC, CA))----------------------------------------------
+Here is basic information you should use.
+Name: Matthew Billups
+Email: mbillups982@gmail.com
+Phone: +17377101427
+Address: Phoenix, AZ
+University: Fort Lewis College - Bachelor of Computer Science and Information Systems
+
+----------------------------------------------
+Here is the Job Description.
+
+Software Engineer, AI analytics platform (Chord)
+Chord Commerce, Inc
+•
+New York, NY • Remote
+•
+$150 - $200 a year
+Apply with Indeed
+
+
+
+Job details
+$150 - $200 a year
+Work from home stipend, Parental leave, Paid time off, Dependent health insurance coverage, Work from home
+Full-time
+Remote in New York, NY
+Full job description
+About Chord
+
+Most AI analytics breaks the moment it meets a real business. Fetching the numbers is the easy part. The hard part is knowing which definition of revenue the finance team trusts, and why last quarter’s spike shouldn’t count. Chord gives AI that context, so teams can ask questions in plain language and get answers they can act on.
+
+Chord recently acquired Zenlytic, combining Chord’s data foundation (from collection through modeling) with Zenlytic’s analytics agent. We started in commerce and now work with enterprise teams well beyond it. Our next big bet is context that improves itself: a system that learns from every correction and decision, so the agent gets more accurate the more a company uses it.
+
+We’re a small engineering team that puts AI at the center of how we build, and every engineer owns meaningful parts of the product end to end. Chord is backed by top investors and led by experienced operators.
+
+Our company is proudly remote-first, distributed across North America. For this role, we prefer candidates based in New York City, and we’ll also consider candidates in Montreal, Canada. US residency is not required.
+
+The Opportunity
+
+We’re looking for a Software Engineer to help Chord build the context layer for agentic commerce — the platform that enables AI agents to understand, reason, and safely operate real commerce businesses.
+You’ll help build Chord’s AI analytics platform, including the agent harness and data layer it runs on, shipping real work from week one. You’ll do it mostly by directing coding agents well, then owning the result. A large part of the role is supporting our largest enterprise customer, which runs Chord in a private cloud, and becoming their main technical point of contact. Our stack includes a Python backend (Flask/FastAPI, Celery, SQLAlchemy on Postgres) and a React/TypeScript frontend built with Vite, running on Docker and Kubernetes. As our next Software Engineer, you will be a key member of the engineering team and will report directly to our VP of Engineering.
+As our next Chordian, you will:
+
+Build on our AI analytics platform, including the agent harness, the semantic layer, and the data tooling behind it.
+Work product tickets end to end: triage, spec, design, implement with agents, review, and ship, making sound design calls with limited direction.
+Support our largest enterprise customer’s private-cloud deployment on a two-week release cycle, including UAT fixes, deploy-day support, and bug turnaround, and become their main technical point of contact within your first few months.
+Shape our coding-agent workflow, where agents pick up tickets from Slack and Linear, by finding where it breaks and owning the fixes.
+Review pull requests from teammates and agents, and help raise the bar on how we use coding agents.
+Document your work, including runbooks, ticket specs, and release notes.
+
+To be successful in this role, you’ll need:
+
+About 3 to 6 years of experience shipping production software, including debugging in production.
+Experience building or debugging LLM-backed features in production, such as agent loops, tool calling, and tracking down non-deterministic failures.
+Something real you’ve shipped with AI coding tools (Claude Code, Cursor, or similar) that you can show us.
+Experience with Python or TypeScript/React, and a willingness to work in both.
+The ability to read code you didn’t write, including agent output, and spot what’s wrong, including design and maintainability problems, not just bugs.
+Clear written communication, including with customers, and comfort being the person a customer turns to when something breaks.
+Experience with enterprise software releases, UAT cycles, or private-cloud deployments is a plus.
+Comfort reading SQL is a plus. Most of ours is generated from a YAML semantic layer (similar to LookML), so writing it by hand matters less.
+Experience building or using MCP servers or clients, including auth and tool design, is a plus.
+Experience owning containerized releases on Kubernetes, including image builds, versioning, rollback, and fixing vulnerabilities a scan flags, is a plus.
+Customer-facing or support experience is a plus.
+
+Working at Chord, you can expect:
+
+An investment in your physical and mental well-being; we offer 100% employee Medical Benefits coverage, with 69% dependent coverage.
+Flexible PTO; we encourage you to take the time you need to be your best self at work.
+An onboarding package and annual work from home stipend to ensure you have everything you need to be successful while working remote.
+Generous Parental Leave with customizable transition back to work program.
+The benefits of working from home, with opportunities to spend quality time with the team at Chord in-person events throughout the year.
+To make an impact! We’re an early-stage company, which means there is space to champion ideas, and create and lead initiatives at any level in the Organization.
+This is a full-time, salaried position that includes Equity.
+About your application and the interview process
+Chord is an equal opportunity employer, and we value diversity. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status. If you’re unsure about your qualifications for this position, we still encourage you to apply.
+
+Our interview process for the role begins with an exploratory conversation with a member of the hiring team. After that, we’ll invite you to Zoom sessions with a range of stakeholders from across our organization. We aim to get to know you and allow you to learn more about our team and product while being respectful of your time.
+
+The pay range for this role is:
+150 - 200 USD per year(New York, NY)
+150 - 200 CAD per year(Remote (Montreal, QC, CA))
+
+----------------------------------------------
+Here is my professional experience.
+
+I worked at LaborFirst from 2025-06-01 to 2026-10-01.
+I worked at LCG, INC from 2022-06-01 to 2025-05-01.
+I worked at INHERENT TECHNOLOGIES from 2019-09-01 to 2022-05-01.
+I worked at SILVERADO TECHNOLOGIES from 2015-05-01 to 2019-06-01.
+I worked at MYTEK NETWORK SOLUTIONS from 2012-04-01 to 2015-03-01.
+
+Convert the generated resume above into this Format. Don't change any contents of the above generated resume.
+Technical contents in each experience sentence should be adapted to company duration.
+
+    HTML Strings using <p>, <strong>.
+    <Summary> -
+        No contact information. only summary sentences.
+    <Skills> - 
+        In the Skills section, please include a broader range of relevant skills. Use only technical skills and industry-standard keywords, prefer commonly recognized abbreviations (e.g., CI/CD, ETL, API, SQL, AWS, Azure), and avoid descriptive phrases, soft skills, or explanatory text. Each sentence should has a style - {Broder Name}: {Skills...}.
+    <gen_company> - 
+        Elaborate on my experience, incorporating as many of the extracted keywords as possible.
+    <Job Titles> -
+        Show only one role for the job title for each company. I dont want two closely related roles combined into one job title.
+    <Challenge/Strategy> - 
+        create one <li> challenges/strategy tag for each of all my companies, use <strong> tags
+        
+Output Format.
+    <div id="resume_9226">
+        <div id="gen_summary">
+            one <p> tag
+        </div>
+        <ul id="gen_skill">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="laborfirst">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="lcg, inc">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="inherent technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="silverado technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="mytek network solutions">
+            <li>, <strong> only
+        </ul>
+        <ul id="gen_job_titles_9226">
+            <li class="gen_job_titles" data-id="laborfirst">laborfirst Job Title</li>
+            <li class="gen_job_titles" data-id="lcg, inc">lcg, inc Job Title</li>
+            <li class="gen_job_titles" data-id="inherent technologies">inherent technologies Job Title</li>
+            <li class="gen_job_titles" data-id="silverado technologies">silverado technologies Job Title</li>
+            <li class="gen_job_titles" data-id="mytek network solutions">mytek network solutions Job Title</li>
+        </ul>
+        <ul id="gen_challenge_strategy_9226">
+            <li class="gen_challenge_strategy" data-id="laborfirst"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="lcg, inc"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="inherent technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="silverado technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="mytek network solutions"><strong>Challenge/Strategy: </strong>...</li>
+        </ul>
+    <div>
+
+Dont use ** string. If you did, use <strong> instead. Make it easy to copy.
+

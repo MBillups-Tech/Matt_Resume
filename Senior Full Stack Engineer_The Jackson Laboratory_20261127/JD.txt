@@ -1,0 +1,487 @@
+Senior Full Stack Engineer
+The Jackson Laboratory
+•
+Farmington, CT 06032 • Remote
+•
+$92,192 - $133,678 a year
+Apply with Indeed
+
+
+
+Job details
+$92,192 - $133,678 a year
+Remote in Farmington, CT 06032
+Full job description
+The opportunity
+
+JAX is looking for a Senior Full Stack Engineer to build, maintain and support our public website and digital platforms. You will turn approved product requirements, designs and technical direction into secure, accessible, high-performance software, and you will own day-to-day application development, deployment pipelines, environments and headless CMS configuration.
+
+You will work as part of an integrated, cross-functional Agile team, tackling complex functional, technical and architectural challenges while delivering value incrementally. You will also provide hands-on technical oversight of external implementation partners and mentor a Front End Web Developer. Your work will strengthen JAX's technical capabilities and support both scientific research and operational needs.
+
+
+Fully remote with occasional travel
+
+
+What you'll do
+
+Build and maintain full-stack applications
+
+Develop, test, deploy and maintain front-end and back-end code
+Build responsive, accessible interfaces using React, Next.js, HTML, CSS and JavaScript/TypeScript
+Maintain reusable components, Storybook libraries, and clean, documented code in Git
+Configure and manage our headless CMS
+
+Configure and maintain Contentstack, including roles, permissions, workflows, content types, references, validation and authoring standards
+Implement approved content models, governed page-builder patterns, locked-down layouts and localization workflows with Digital Product, UX and Content
+Run deployment environments and CI/CD
+
+Maintain Vercel development, preview/staging and production environments, including edge/serverless functions, routing and redirects
+Build and maintain GitHub Actions and Vercel-integrated CI/CD workflows, automated lint/build/test gates and secure deployment configurations, in partnership with IT
+Connect systems and prepare for AI
+
+Develop and maintain APIs, data models, middleware and integrations across Contentstack, Bynder, Algolia, CRM, analytics, personalization and enterprise systems
+Tune search relevance and indexing, improve discoverability, implement event tracking, and support AI-ready content and search strategies for future generative experiences
+Deliver performance, accessibility and reliability
+
+Optimize SSR, SSG and ISR rendering; implement schema.org structured data, technical SEO and Core Web Vitals improvements
+Ensure WCAG 2.1 AA accessibility
+Diagnose performance and integration issues using logs, monitoring and request tracing
+Guide technical implementation and external partners
+
+Translate approved requirements, designs, component inventories and dependencies into implementation tasks and estimates
+Identify feasibility and security constraints early, implement approved architecture decisions, and review vendor code against standards and acceptance criteria
+Give actionable feedback and verify production readiness
+Support developers and mentor your team
+
+Serve as the first point of contact for engineering, environment and CMS configuration questions
+Maintain technical documentation and reusable practices
+Assign and prioritize work, conduct code reviews, pair on complex problems, and mentor the Front End Web Developer
+Provide strategic leadership and help advance software practices and direction for each platform
+
+What you bring
+
+Required
+
+Bachelor's degree in Computer Science, Software Engineering, Information Systems or a related technical discipline, or an equivalent combination of education and experience. Master’s degree preferred
+10 years of experience in a same or similar role, 15+ years preferred
+Over 10 years of experience in software development and/or application configuration, ideally in an Agile environment
+Proficiency in at least 5 of these Agile software development techniques: data analytics, business and system analysis, technical design, automated unit and functional testing, test strategy, user-centered design, and continuous integration/deployment
+Proficiency in at least 5 of these leadership skills: collaboration, product management, facilitation, conflict resolution and mentorship
+Strong knowledge of React, Next.js, JavaScript/TypeScript and Node.js
+Strong understanding of headless CMS and composable architectures, including structured content modeling, API-driven content delivery, workflows, permissions, validation and reusable page-building patterns
+Experience developing, deploying and maintaining production applications, including development/staging/production environments, CI/CD pipelines, automated quality checks, and cloud hosting on Vercel or comparable platforms
+Experience building reusable components and shared component libraries within a design system
+Strong understanding of API design, RESTful services, middleware and system integrations across CMS, DAM, search, CRM, analytics and personalization platforms
+Experience integrating search platforms, including indexing and relevance tuning
+Familiarity with digital asset management systems
+Experience implementing analytics instrumentation and event tracking
+Strong grounding in technical SEO, structured data, Core Web Vitals and performance optimization, including SSR, SSG and ISR rendering strategies
+Knowledge of web accessibility standards and accessible development practices, including WCAG 2.1 AA
+Ability to assess technical feasibility, identify risks and dependencies, translate product, design and business requirements into implementation tasks and estimates, and review code from external or distributed development partners
+Experience mentoring or guiding developers, conducting code reviews and providing technical feedback
+Strong written and verbal communication skills, including technical documentation and the ability to explain technical concepts to technical and nontechnical audiences
+Ability to manage ambiguity, troubleshoot complex technical issues and balance competing priorities in a cross-functional environment
+Preferred Skills
+
+Contentstack experience
+Vercel and GitHub Actions experience
+Storybook experience
+Algolia experience
+Bynder experience
+Hands-on experience implementing AI-ready content structures, AI-powered search, embeddings or generative AI integrations
+GA4 or comparable analytics platform experience
+Accessibility testing experience
+React Query experience
+Formal people-management experience
+Experience working on complex, content-driven public websites in marketing, communications, research, higher education, nonprofit or similar environments
+
+Salary Range: $92,192 – $133,678 based on years of related experience and internal equity considerations.
+
+
+About JAX:
+
+The Jackson Laboratory is an independent, nonprofit biomedical research institution with a National Cancer Institute-designated Cancer Center and nearly 3,000 employees in locations across the United States (Maine, Connecticut, California, New York, Florida), Japan and China. Its mission is to discover precise genomic solutions for disease and empower the global biomedical community in the shared quest to improve human health.
+
+
+Founded in 1929, JAX applies over nine decades of expertise in genetics to increase understanding of human disease, advancing treatments and cures for cancer, neurological and immune disorders, diabetes, aging and heart disease. It models and interprets genomic complexity, integrates basic research with clinical application, educates current and future scientists, and provides critical data, tools and services to the global biomedical community. For more information, please visit www.jax.org.
+
+
+EEO Statement:
+
+The Jackson Laboratory provides equal employment opportunities to all employees and applicants for employment in all job classifications without regard to race, color, religion, age, mental disability, physical disability, medical condition, gender, sexual orientation, genetic information, ancestry, marital status, national origin, veteran status, and other classifications protected by applicable state and local non-discrimination laws.
+
+----------------------------------------------
+Here is basic information you should use.
+Name: Matthew Billups
+Email: mbillups982@gmail.com
+Phone: +17377101427
+Address: Phoenix, AZ
+University: Fort Lewis College - Bachelor of Computer Science and Information Systems
+
+----------------------------------------------
+Here is the Job Description.
+
+Senior Full Stack Engineer
+The Jackson Laboratory
+•
+Farmington, CT 06032 • Remote
+•
+$92,192 - $133,678 a year
+Apply with Indeed
+
+
+
+Job details
+$92,192 - $133,678 a year
+Remote in Farmington, CT 06032
+Full job description
+The opportunity
+
+JAX is looking for a Senior Full Stack Engineer to build, maintain and support our public website and digital platforms. You will turn approved product requirements, designs and technical direction into secure, accessible, high-performance software, and you will own day-to-day application development, deployment pipelines, environments and headless CMS configuration.
+
+You will work as part of an integrated, cross-functional Agile team, tackling complex functional, technical and architectural challenges while delivering value incrementally. You will also provide hands-on technical oversight of external implementation partners and mentor a Front End Web Developer. Your work will strengthen JAX's technical capabilities and support both scientific research and operational needs.
+
+
+Fully remote with occasional travel
+
+
+What you'll do
+
+Build and maintain full-stack applications
+
+Develop, test, deploy and maintain front-end and back-end code
+Build responsive, accessible interfaces using React, Next.js, HTML, CSS and JavaScript/TypeScript
+Maintain reusable components, Storybook libraries, and clean, documented code in Git
+Configure and manage our headless CMS
+
+Configure and maintain Contentstack, including roles, permissions, workflows, content types, references, validation and authoring standards
+Implement approved content models, governed page-builder patterns, locked-down layouts and localization workflows with Digital Product, UX and Content
+Run deployment environments and CI/CD
+
+Maintain Vercel development, preview/staging and production environments, including edge/serverless functions, routing and redirects
+Build and maintain GitHub Actions and Vercel-integrated CI/CD workflows, automated lint/build/test gates and secure deployment configurations, in partnership with IT
+Connect systems and prepare for AI
+
+Develop and maintain APIs, data models, middleware and integrations across Contentstack, Bynder, Algolia, CRM, analytics, personalization and enterprise systems
+Tune search relevance and indexing, improve discoverability, implement event tracking, and support AI-ready content and search strategies for future generative experiences
+Deliver performance, accessibility and reliability
+
+Optimize SSR, SSG and ISR rendering; implement schema.org structured data, technical SEO and Core Web Vitals improvements
+Ensure WCAG 2.1 AA accessibility
+Diagnose performance and integration issues using logs, monitoring and request tracing
+Guide technical implementation and external partners
+
+Translate approved requirements, designs, component inventories and dependencies into implementation tasks and estimates
+Identify feasibility and security constraints early, implement approved architecture decisions, and review vendor code against standards and acceptance criteria
+Give actionable feedback and verify production readiness
+Support developers and mentor your team
+
+Serve as the first point of contact for engineering, environment and CMS configuration questions
+Maintain technical documentation and reusable practices
+Assign and prioritize work, conduct code reviews, pair on complex problems, and mentor the Front End Web Developer
+Provide strategic leadership and help advance software practices and direction for each platform
+
+What you bring
+
+Required
+
+Bachelor's degree in Computer Science, Software Engineering, Information Systems or a related technical discipline, or an equivalent combination of education and experience. Master’s degree preferred
+10 years of experience in a same or similar role, 15+ years preferred
+Over 10 years of experience in software development and/or application configuration, ideally in an Agile environment
+Proficiency in at least 5 of these Agile software development techniques: data analytics, business and system analysis, technical design, automated unit and functional testing, test strategy, user-centered design, and continuous integration/deployment
+Proficiency in at least 5 of these leadership skills: collaboration, product management, facilitation, conflict resolution and mentorship
+Strong knowledge of React, Next.js, JavaScript/TypeScript and Node.js
+Strong understanding of headless CMS and composable architectures, including structured content modeling, API-driven content delivery, workflows, permissions, validation and reusable page-building patterns
+Experience developing, deploying and maintaining production applications, including development/staging/production environments, CI/CD pipelines, automated quality checks, and cloud hosting on Vercel or comparable platforms
+Experience building reusable components and shared component libraries within a design system
+Strong understanding of API design, RESTful services, middleware and system integrations across CMS, DAM, search, CRM, analytics and personalization platforms
+Experience integrating search platforms, including indexing and relevance tuning
+Familiarity with digital asset management systems
+Experience implementing analytics instrumentation and event tracking
+Strong grounding in technical SEO, structured data, Core Web Vitals and performance optimization, including SSR, SSG and ISR rendering strategies
+Knowledge of web accessibility standards and accessible development practices, including WCAG 2.1 AA
+Ability to assess technical feasibility, identify risks and dependencies, translate product, design and business requirements into implementation tasks and estimates, and review code from external or distributed development partners
+Experience mentoring or guiding developers, conducting code reviews and providing technical feedback
+Strong written and verbal communication skills, including technical documentation and the ability to explain technical concepts to technical and nontechnical audiences
+Ability to manage ambiguity, troubleshoot complex technical issues and balance competing priorities in a cross-functional environment
+Preferred Skills
+
+Contentstack experience
+Vercel and GitHub Actions experience
+Storybook experience
+Algolia experience
+Bynder experience
+Hands-on experience implementing AI-ready content structures, AI-powered search, embeddings or generative AI integrations
+GA4 or comparable analytics platform experience
+Accessibility testing experience
+React Query experience
+Formal people-management experience
+Experience working on complex, content-driven public websites in marketing, communications, research, higher education, nonprofit or similar environments
+
+Salary Range: $92,192 – $133,678 based on years of related experience and internal equity considerations.
+
+
+About JAX:
+
+The Jackson Laboratory is an independent, nonprofit biomedical research institution with a National Cancer Institute-designated Cancer Center and nearly 3,000 employees in locations across the United States (Maine, Connecticut, California, New York, Florida), Japan and China. Its mission is to discover precise genomic solutions for disease and empower the global biomedical community in the shared quest to improve human health.
+
+
+Founded in 1929, JAX applies over nine decades of expertise in genetics to increase understanding of human disease, advancing treatments and cures for cancer, neurological and immune disorders, diabetes, aging and heart disease. It models and interprets genomic complexity, integrates basic research with clinical application, educates current and future scientists, and provides critical data, tools and services to the global biomedical community. For more information, please visit www.jax.org.
+
+
+EEO Statement:
+
+The Jackson Laboratory provides equal employment opportunities to all employees and applicants for employment in all job classifications without regard to race, color, religion, age, mental disability, physical disability, medical condition, gender, sexual orientation, genetic information, ancestry, marital status, national origin, veteran status, and other classifications protected by applicable state and local non-discrimination laws.
+
+----------------------------------------------
+Here is my professional experience.
+
+I worked at LaborFirst from 2025-06-01 to 2026-10-01.
+I worked at LCG, INC from 2022-06-01 to 2025-05-01.
+I worked at INHERENT TECHNOLOGIES from 2019-09-01 to 2022-05-01.
+I worked at SILVERADO TECHNOLOGIES from 2015-05-01 to 2019-06-01.
+I worked at MYTEK NETWORK SOLUTIONS from 2012-04-01 to 2015-03-01.
+
+Convert the generated resume above into this Format. Don't change any contents of the above generated resume.
+Technical contents in each experience sentence should be adapted to company duration.
+
+    HTML Strings using <p>, <strong>.
+    <Summary> -
+        No contact information. only summary sentences.
+    <Skills> - 
+        In the Skills section, please include a broader range of relevant skills. Use only technical skills and industry-standard keywords, prefer commonly recognized abbreviations (e.g., CI/CD, ETL, API, SQL, AWS, Azure), and avoid descriptive phrases, soft skills, or explanatory text. Each sentence should has a style - {Broder Name}: {Skills...}.
+    <gen_company> - 
+        Elaborate on my experience, incorporating as many of the extracted keywords as possible.
+    <Job Titles> -
+        Show only one role for the job title for each company. I dont want two closely related roles combined into one job title.
+    <Challenge/Strategy> - 
+        create one <li> challenges/strategy tag for each of all my companies, use <strong> tags
+        
+Output Format.
+    <div id="resume_9226">
+        <div id="gen_summary">
+            one <p> tag
+        </div>
+        <ul id="gen_skill">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="laborfirst">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="lcg, inc">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="inherent technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="silverado technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="mytek network solutions">
+            <li>, <strong> only
+        </ul>
+        <ul id="gen_job_titles_9226">
+            <li class="gen_job_titles" data-id="laborfirst">laborfirst Job Title</li>
+            <li class="gen_job_titles" data-id="lcg, inc">lcg, inc Job Title</li>
+            <li class="gen_job_titles" data-id="inherent technologies">inherent technologies Job Title</li>
+            <li class="gen_job_titles" data-id="silverado technologies">silverado technologies Job Title</li>
+            <li class="gen_job_titles" data-id="mytek network solutions">mytek network solutions Job Title</li>
+        </ul>
+        <ul id="gen_challenge_strategy_9226">
+            <li class="gen_challenge_strategy" data-id="laborfirst"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="lcg, inc"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="inherent technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="silverado technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="mytek network solutions"><strong>Challenge/Strategy: </strong>...</li>
+        </ul>
+    <div>
+
+Dont use ** string. If you did, use <strong> instead. Make it easy to copy.
+----------------------------------------------
+Here is basic information you should use.
+Name: Matthew Billups
+Email: mbillups982@gmail.com
+Phone: +17377101427
+Address: Phoenix, AZ
+University: Fort Lewis College - Bachelor of Computer Science and Information Systems
+
+----------------------------------------------
+Here is the Job Description.
+
+Senior Full Stack Engineer
+The Jackson Laboratory
+•
+Farmington, CT 06032 • Remote
+•
+$92,192 - $133,678 a year
+Apply with Indeed
+
+
+
+Job details
+$92,192 - $133,678 a year
+Remote in Farmington, CT 06032
+Full job description
+The opportunity
+
+JAX is looking for a Senior Full Stack Engineer to build, maintain and support our public website and digital platforms. You will turn approved product requirements, designs and technical direction into secure, accessible, high-performance software, and you will own day-to-day application development, deployment pipelines, environments and headless CMS configuration.
+
+You will work as part of an integrated, cross-functional Agile team, tackling complex functional, technical and architectural challenges while delivering value incrementally. You will also provide hands-on technical oversight of external implementation partners and mentor a Front End Web Developer. Your work will strengthen JAX's technical capabilities and support both scientific research and operational needs.
+
+
+Fully remote with occasional travel
+
+
+What you'll do
+
+Build and maintain full-stack applications
+
+Develop, test, deploy and maintain front-end and back-end code
+Build responsive, accessible interfaces using React, Next.js, HTML, CSS and JavaScript/TypeScript
+Maintain reusable components, Storybook libraries, and clean, documented code in Git
+Configure and manage our headless CMS
+
+Configure and maintain Contentstack, including roles, permissions, workflows, content types, references, validation and authoring standards
+Implement approved content models, governed page-builder patterns, locked-down layouts and localization workflows with Digital Product, UX and Content
+Run deployment environments and CI/CD
+
+Maintain Vercel development, preview/staging and production environments, including edge/serverless functions, routing and redirects
+Build and maintain GitHub Actions and Vercel-integrated CI/CD workflows, automated lint/build/test gates and secure deployment configurations, in partnership with IT
+Connect systems and prepare for AI
+
+Develop and maintain APIs, data models, middleware and integrations across Contentstack, Bynder, Algolia, CRM, analytics, personalization and enterprise systems
+Tune search relevance and indexing, improve discoverability, implement event tracking, and support AI-ready content and search strategies for future generative experiences
+Deliver performance, accessibility and reliability
+
+Optimize SSR, SSG and ISR rendering; implement schema.org structured data, technical SEO and Core Web Vitals improvements
+Ensure WCAG 2.1 AA accessibility
+Diagnose performance and integration issues using logs, monitoring and request tracing
+Guide technical implementation and external partners
+
+Translate approved requirements, designs, component inventories and dependencies into implementation tasks and estimates
+Identify feasibility and security constraints early, implement approved architecture decisions, and review vendor code against standards and acceptance criteria
+Give actionable feedback and verify production readiness
+Support developers and mentor your team
+
+Serve as the first point of contact for engineering, environment and CMS configuration questions
+Maintain technical documentation and reusable practices
+Assign and prioritize work, conduct code reviews, pair on complex problems, and mentor the Front End Web Developer
+Provide strategic leadership and help advance software practices and direction for each platform
+
+What you bring
+
+Required
+
+Bachelor's degree in Computer Science, Software Engineering, Information Systems or a related technical discipline, or an equivalent combination of education and experience. Master’s degree preferred
+10 years of experience in a same or similar role, 15+ years preferred
+Over 10 years of experience in software development and/or application configuration, ideally in an Agile environment
+Proficiency in at least 5 of these Agile software development techniques: data analytics, business and system analysis, technical design, automated unit and functional testing, test strategy, user-centered design, and continuous integration/deployment
+Proficiency in at least 5 of these leadership skills: collaboration, product management, facilitation, conflict resolution and mentorship
+Strong knowledge of React, Next.js, JavaScript/TypeScript and Node.js
+Strong understanding of headless CMS and composable architectures, including structured content modeling, API-driven content delivery, workflows, permissions, validation and reusable page-building patterns
+Experience developing, deploying and maintaining production applications, including development/staging/production environments, CI/CD pipelines, automated quality checks, and cloud hosting on Vercel or comparable platforms
+Experience building reusable components and shared component libraries within a design system
+Strong understanding of API design, RESTful services, middleware and system integrations across CMS, DAM, search, CRM, analytics and personalization platforms
+Experience integrating search platforms, including indexing and relevance tuning
+Familiarity with digital asset management systems
+Experience implementing analytics instrumentation and event tracking
+Strong grounding in technical SEO, structured data, Core Web Vitals and performance optimization, including SSR, SSG and ISR rendering strategies
+Knowledge of web accessibility standards and accessible development practices, including WCAG 2.1 AA
+Ability to assess technical feasibility, identify risks and dependencies, translate product, design and business requirements into implementation tasks and estimates, and review code from external or distributed development partners
+Experience mentoring or guiding developers, conducting code reviews and providing technical feedback
+Strong written and verbal communication skills, including technical documentation and the ability to explain technical concepts to technical and nontechnical audiences
+Ability to manage ambiguity, troubleshoot complex technical issues and balance competing priorities in a cross-functional environment
+Preferred Skills
+
+Contentstack experience
+Vercel and GitHub Actions experience
+Storybook experience
+Algolia experience
+Bynder experience
+Hands-on experience implementing AI-ready content structures, AI-powered search, embeddings or generative AI integrations
+GA4 or comparable analytics platform experience
+Accessibility testing experience
+React Query experience
+Formal people-management experience
+Experience working on complex, content-driven public websites in marketing, communications, research, higher education, nonprofit or similar environments
+
+Salary Range: $92,192 – $133,678 based on years of related experience and internal equity considerations.
+
+
+About JAX:
+
+The Jackson Laboratory is an independent, nonprofit biomedical research institution with a National Cancer Institute-designated Cancer Center and nearly 3,000 employees in locations across the United States (Maine, Connecticut, California, New York, Florida), Japan and China. Its mission is to discover precise genomic solutions for disease and empower the global biomedical community in the shared quest to improve human health.
+
+
+Founded in 1929, JAX applies over nine decades of expertise in genetics to increase understanding of human disease, advancing treatments and cures for cancer, neurological and immune disorders, diabetes, aging and heart disease. It models and interprets genomic complexity, integrates basic research with clinical application, educates current and future scientists, and provides critical data, tools and services to the global biomedical community. For more information, please visit www.jax.org.
+
+
+EEO Statement:
+
+The Jackson Laboratory provides equal employment opportunities to all employees and applicants for employment in all job classifications without regard to race, color, religion, age, mental disability, physical disability, medical condition, gender, sexual orientation, genetic information, ancestry, marital status, national origin, veteran status, and other classifications protected by applicable state and local non-discrimination laws.
+
+----------------------------------------------
+Here is my professional experience.
+
+I worked at LaborFirst from 2025-06-01 to 2026-10-01.
+I worked at LCG, INC from 2022-06-01 to 2025-05-01.
+I worked at INHERENT TECHNOLOGIES from 2019-09-01 to 2022-05-01.
+I worked at SILVERADO TECHNOLOGIES from 2015-05-01 to 2019-06-01.
+I worked at MYTEK NETWORK SOLUTIONS from 2012-04-01 to 2015-03-01.
+
+Convert the generated resume above into this Format. Don't change any contents of the above generated resume.
+Technical contents in each experience sentence should be adapted to company duration.
+
+    HTML Strings using <p>, <strong>.
+    <Summary> -
+        No contact information. only summary sentences.
+    <Skills> - 
+        In the Skills section, please include a broader range of relevant skills. Use only technical skills and industry-standard keywords, prefer commonly recognized abbreviations (e.g., CI/CD, ETL, API, SQL, AWS, Azure), and avoid descriptive phrases, soft skills, or explanatory text. Each sentence should has a style - {Broder Name}: {Skills...}.
+    <gen_company> - 
+        Elaborate on my experience, incorporating as many of the extracted keywords as possible.
+    <Job Titles> -
+        Show only one role for the job title for each company. I dont want two closely related roles combined into one job title.
+    <Challenge/Strategy> - 
+        create one <li> challenges/strategy tag for each of all my companies, use <strong> tags
+        
+Output Format.
+    <div id="resume_9226">
+        <div id="gen_summary">
+            one <p> tag
+        </div>
+        <ul id="gen_skill">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="laborfirst">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="lcg, inc">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="inherent technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="silverado technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="mytek network solutions">
+            <li>, <strong> only
+        </ul>
+        <ul id="gen_job_titles_9226">
+            <li class="gen_job_titles" data-id="laborfirst">laborfirst Job Title</li>
+            <li class="gen_job_titles" data-id="lcg, inc">lcg, inc Job Title</li>
+            <li class="gen_job_titles" data-id="inherent technologies">inherent technologies Job Title</li>
+            <li class="gen_job_titles" data-id="silverado technologies">silverado technologies Job Title</li>
+            <li class="gen_job_titles" data-id="mytek network solutions">mytek network solutions Job Title</li>
+        </ul>
+        <ul id="gen_challenge_strategy_9226">
+            <li class="gen_challenge_strategy" data-id="laborfirst"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="lcg, inc"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="inherent technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="silverado technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="mytek network solutions"><strong>Challenge/Strategy: </strong>...</li>
+        </ul>
+    <div>
+
+Dont use ** string. If you did, use <strong> instead. Make it easy to copy.
+

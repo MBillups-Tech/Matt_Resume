@@ -1,0 +1,256 @@
+Senior Salesforce Consultant - Part-time Contractor Position
+Sertus Solutions
+•
+Remote
+•
+$80 - $95 an hour
+Apply on company site
+
+
+
+Job details
+$80 - $95 an hour
+Part-time
+Remote
+Full job description
+We’re seeking a Senior Salesforce Consultant on a part-time, contract basis (approximately 20 hours per week) to support our nonprofit and philanthropic clients with advanced Salesforce administration, automation, and solution design. This contractor will work remotely in close collaboration with our internal team and clients, functioning as a trusted technical advisor and hands-on builder.
+
+Description
+ABOUT SERTUS
+Sertus Partners is a small consulting practice and a Salesforce Partner. We transform complex data into actionable insights for mission-driven organizations. Through thoughtfully designed Salesforce and Tableau solutions, we serve as strategic technology partners for nonprofits, philanthropic organizations, and small businesses. We empower teams to confidently leverage their data, measure their impact, and create lasting change. Our collaborative approach delivers efficient, secure, and integrated platforms that bring ease and clarity to organizations ready to grow. Sertus Partners is a woman-owned, minority-owned consulting practice.
+
+
+
+Engagement type: Independent contractor (1099), part-time, ~20 hours/week
+
+
+
+Compensation: Competitive hourly rate commensurate with experience; no employee benefits are included with this contractor engagement
+
+
+
+What You’ll Do (Contract Scope)
+Technical implementation & problem-solving
+Design, build, test, and optimize complex automation using Screen Flows, Record-Triggered Flows, and Scheduled Flows, including untangling and improving existing automation.
+Configure and customize Salesforce platforms including NPSP / Nonprofit Cloud, Sales Cloud, Service Cloud, and Experience Cloud, including user roles, security settings, profiles, permission sets, sharing rules, and validation rules.
+Build and maintain integrations with existing systems and third-party applications where needed.
+Perform data migrations, transformations, and complex data management tasks using appropriate tools.
+Troubleshoot technical issues and provide expert-level support to client users during active engagements.
+Client partnership & advisory
+Serve as a technical expert and strategic advisor to our nonprofit and philanthropic clients, translating business challenges into effective Salesforce solutions.
+Lead or contribute to discovery sessions to understand client needs, current processes, and pain points, then document recommendations.
+Provide strategic technical recommendations grounded in Salesforce best practices and tailored to each organization’s context.
+Facilitate demos and training sessions that empower clients to maximize their Salesforce investment.
+Communicate clearly with non-technical stakeholders and build trusted relationships with client leadership and staff.
+Project collaboration & delivery
+Collaborate with Sertus project managers, business analysts, and other consultants to ensure successful project outcomes within the defined hours and scope.
+Break down complex requirements into actionable tasks with clear specifications and realistic estimates, aligned to a 20-hours/week capacity.
+Manage your time effectively across multiple concurrent client projects, providing regular updates via ClickUp and Slack.
+Proactively flag risks, dependencies, and scope issues so that timelines and expectations can be adjusted.
+Conduct thorough testing across multiple scenarios before handing work off for QA and client review.
+Documentation & knowledge sharing
+Create clear, comprehensive technical documentation that enables client self-sufficiency after your work is complete.
+Maintain configuration guides, process documentation, and technical specifications for the solutions you implement.
+Contribute to internal best practices and patterns for nonprofit Salesforce implementations.
+When appropriate, mentor junior Sertus team members on technical approaches, especially around advanced Flows.
+Required Experience & Skills
+Salesforce Administrator certification; Advanced Administrator strongly preferred.
+5+ years of hands-on Salesforce configuration and administration experience with demonstrated expertise across core Salesforce functionality.
+Proven, advanced Flow expertise (including complex automation and sophisticated Screen Flows, plus troubleshooting/optimizing existing Flows).
+Deep knowledge of Salesforce NPSP and/or Nonprofit Cloud, including common nonprofit use cases such as fundraising, programs, grants, and volunteer management.
+At least 3 years of consulting or other client-facing experience, ideally with small to mid-sized organizations.
+Strong understanding of Salesforce data model, security architecture, and common integration patterns.
+Based in the U.S. with consistent availability during Eastern Time business hours for client meetings and team collaboration (within a 20-hour weekly cap).
+Experience with data migration tools and ETL processes.
+Excellent problem-solving skills and the ability to design elegant, pragmatic solutions.
+Outstanding written and verbal communication skills.
+Self-directed work style with strong organizational skills, attention to detail, and comfort working as an independent contractor.
+Preferred Qualifications
+Experience with Apex triggers and classes, Lightning Web Components or Aura Components, and good judgment about when to use code vs. clicks.
+Additional Salesforce certifications such as Advanced Administrator, Platform App Builder, Platform Developer I, or Experience Cloud Consultant.
+Experience with Salesforce APIs and middleware platforms.
+Familiarity with DevOps tools and version control (e.g., Gearset, Git).
+Experience with Tableau or other data visualization tools.
+Knowledge of common nonprofit technology integrations (e.g., donor CRMs, email marketing, volunteer platforms).
+Prior experience working in or closely with nonprofit or philanthropic organizations.+1
+Contractor Logistics
+This is a remote contractor engagement; you will provide your own equipment and workspace.
+Expected capacity is approximately 20 hours per week, with some flexibility to scale up or down during peak periods by mutual agreement.
+Hourly rate and initial statement of work (SOW) will be defined during the contracting process; extensions and additional SOWs are likely for strong performers.
+
+THIS POSITION IS RIGHT FOR YOU IF:
+Put clients first—you instinctively think about what you'd want if this were your money, your staff, your organization
+Have restless attention to quality—you're not comfortable until the details are buttoned up
+Communicate proactively—you surface issues early and keep people informed without being asked
+Are resourceful and dependable—you bring solutions, not excuses, and own the outcome
+Thrive while juggling multiple projects and demanding stakeholders without dropping balls
+Love mission-driven work and want your technical skills to help organizations create social impact
+Want the startup environment—you're excited to shape processes and to grow with the business
+
+Sertus Partners is an equal opportunity employer. We do not discriminate on the basis of race, color, religion, gender, sexual orientation, national origin, age, disability, or any other protected characteristic.----------------------------------------------
+Here is basic information you should use.
+Name: Matthew Billups
+Email: mbillups982@gmail.com
+Phone: +17377101427
+Address: Phoenix, AZ
+University: Fort Lewis College - Bachelor of Computer Science and Information Systems
+
+----------------------------------------------
+Here is the Job Description.
+
+Senior Salesforce Consultant - Part-time Contractor Position
+Sertus Solutions
+•
+Remote
+•
+$80 - $95 an hour
+Apply on company site
+
+
+
+Job details
+$80 - $95 an hour
+Part-time
+Remote
+Full job description
+We’re seeking a Senior Salesforce Consultant on a part-time, contract basis (approximately 20 hours per week) to support our nonprofit and philanthropic clients with advanced Salesforce administration, automation, and solution design. This contractor will work remotely in close collaboration with our internal team and clients, functioning as a trusted technical advisor and hands-on builder.
+
+Description
+ABOUT SERTUS
+Sertus Partners is a small consulting practice and a Salesforce Partner. We transform complex data into actionable insights for mission-driven organizations. Through thoughtfully designed Salesforce and Tableau solutions, we serve as strategic technology partners for nonprofits, philanthropic organizations, and small businesses. We empower teams to confidently leverage their data, measure their impact, and create lasting change. Our collaborative approach delivers efficient, secure, and integrated platforms that bring ease and clarity to organizations ready to grow. Sertus Partners is a woman-owned, minority-owned consulting practice.
+
+
+
+Engagement type: Independent contractor (1099), part-time, ~20 hours/week
+
+
+
+Compensation: Competitive hourly rate commensurate with experience; no employee benefits are included with this contractor engagement
+
+
+
+What You’ll Do (Contract Scope)
+Technical implementation & problem-solving
+Design, build, test, and optimize complex automation using Screen Flows, Record-Triggered Flows, and Scheduled Flows, including untangling and improving existing automation.
+Configure and customize Salesforce platforms including NPSP / Nonprofit Cloud, Sales Cloud, Service Cloud, and Experience Cloud, including user roles, security settings, profiles, permission sets, sharing rules, and validation rules.
+Build and maintain integrations with existing systems and third-party applications where needed.
+Perform data migrations, transformations, and complex data management tasks using appropriate tools.
+Troubleshoot technical issues and provide expert-level support to client users during active engagements.
+Client partnership & advisory
+Serve as a technical expert and strategic advisor to our nonprofit and philanthropic clients, translating business challenges into effective Salesforce solutions.
+Lead or contribute to discovery sessions to understand client needs, current processes, and pain points, then document recommendations.
+Provide strategic technical recommendations grounded in Salesforce best practices and tailored to each organization’s context.
+Facilitate demos and training sessions that empower clients to maximize their Salesforce investment.
+Communicate clearly with non-technical stakeholders and build trusted relationships with client leadership and staff.
+Project collaboration & delivery
+Collaborate with Sertus project managers, business analysts, and other consultants to ensure successful project outcomes within the defined hours and scope.
+Break down complex requirements into actionable tasks with clear specifications and realistic estimates, aligned to a 20-hours/week capacity.
+Manage your time effectively across multiple concurrent client projects, providing regular updates via ClickUp and Slack.
+Proactively flag risks, dependencies, and scope issues so that timelines and expectations can be adjusted.
+Conduct thorough testing across multiple scenarios before handing work off for QA and client review.
+Documentation & knowledge sharing
+Create clear, comprehensive technical documentation that enables client self-sufficiency after your work is complete.
+Maintain configuration guides, process documentation, and technical specifications for the solutions you implement.
+Contribute to internal best practices and patterns for nonprofit Salesforce implementations.
+When appropriate, mentor junior Sertus team members on technical approaches, especially around advanced Flows.
+Required Experience & Skills
+Salesforce Administrator certification; Advanced Administrator strongly preferred.
+5+ years of hands-on Salesforce configuration and administration experience with demonstrated expertise across core Salesforce functionality.
+Proven, advanced Flow expertise (including complex automation and sophisticated Screen Flows, plus troubleshooting/optimizing existing Flows).
+Deep knowledge of Salesforce NPSP and/or Nonprofit Cloud, including common nonprofit use cases such as fundraising, programs, grants, and volunteer management.
+At least 3 years of consulting or other client-facing experience, ideally with small to mid-sized organizations.
+Strong understanding of Salesforce data model, security architecture, and common integration patterns.
+Based in the U.S. with consistent availability during Eastern Time business hours for client meetings and team collaboration (within a 20-hour weekly cap).
+Experience with data migration tools and ETL processes.
+Excellent problem-solving skills and the ability to design elegant, pragmatic solutions.
+Outstanding written and verbal communication skills.
+Self-directed work style with strong organizational skills, attention to detail, and comfort working as an independent contractor.
+Preferred Qualifications
+Experience with Apex triggers and classes, Lightning Web Components or Aura Components, and good judgment about when to use code vs. clicks.
+Additional Salesforce certifications such as Advanced Administrator, Platform App Builder, Platform Developer I, or Experience Cloud Consultant.
+Experience with Salesforce APIs and middleware platforms.
+Familiarity with DevOps tools and version control (e.g., Gearset, Git).
+Experience with Tableau or other data visualization tools.
+Knowledge of common nonprofit technology integrations (e.g., donor CRMs, email marketing, volunteer platforms).
+Prior experience working in or closely with nonprofit or philanthropic organizations.+1
+Contractor Logistics
+This is a remote contractor engagement; you will provide your own equipment and workspace.
+Expected capacity is approximately 20 hours per week, with some flexibility to scale up or down during peak periods by mutual agreement.
+Hourly rate and initial statement of work (SOW) will be defined during the contracting process; extensions and additional SOWs are likely for strong performers.
+
+THIS POSITION IS RIGHT FOR YOU IF:
+Put clients first—you instinctively think about what you'd want if this were your money, your staff, your organization
+Have restless attention to quality—you're not comfortable until the details are buttoned up
+Communicate proactively—you surface issues early and keep people informed without being asked
+Are resourceful and dependable—you bring solutions, not excuses, and own the outcome
+Thrive while juggling multiple projects and demanding stakeholders without dropping balls
+Love mission-driven work and want your technical skills to help organizations create social impact
+Want the startup environment—you're excited to shape processes and to grow with the business
+
+Sertus Partners is an equal opportunity employer. We do not discriminate on the basis of race, color, religion, gender, sexual orientation, national origin, age, disability, or any other protected characteristic.
+
+----------------------------------------------
+Here is my professional experience.
+
+I worked at LaborFirst from 2025-06-01 to 2026-10-01.
+I worked at LCG, INC from 2022-06-01 to 2025-05-01.
+I worked at INHERENT TECHNOLOGIES from 2019-09-01 to 2022-05-01.
+I worked at SILVERADO TECHNOLOGIES from 2015-05-01 to 2019-06-01.
+I worked at MYTEK NETWORK SOLUTIONS from 2012-04-01 to 2015-03-01.
+
+Convert the generated resume above into this Format. Don't change any contents of the above generated resume.
+Technical contents in each experience sentence should be adapted to company duration.
+
+    HTML Strings using <p>, <strong>.
+    <Summary> -
+        No contact information. only summary sentences.
+    <Skills> - 
+        In the Skills section, please include a broader range of relevant skills. Use only technical skills and industry-standard keywords, prefer commonly recognized abbreviations (e.g., CI/CD, ETL, API, SQL, AWS, Azure), and avoid descriptive phrases, soft skills, or explanatory text. Each sentence should has a style - {Broder Name}: {Skills...}.
+    <gen_company> - 
+        Elaborate on my experience, incorporating as many of the extracted keywords as possible.
+    <Job Titles> -
+        Show only one role for the job title for each company. I dont want two closely related roles combined into one job title.
+    <Challenge/Strategy> - 
+        create one <li> challenges/strategy tag for each of all my companies, use <strong> tags
+        
+Output Format.
+    <div id="resume_9226">
+        <div id="gen_summary">
+            one <p> tag
+        </div>
+        <ul id="gen_skill">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="laborfirst">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="lcg, inc">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="inherent technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="silverado technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="mytek network solutions">
+            <li>, <strong> only
+        </ul>
+        <ul id="gen_job_titles_9226">
+            <li class="gen_job_titles" data-id="laborfirst">laborfirst Job Title</li>
+            <li class="gen_job_titles" data-id="lcg, inc">lcg, inc Job Title</li>
+            <li class="gen_job_titles" data-id="inherent technologies">inherent technologies Job Title</li>
+            <li class="gen_job_titles" data-id="silverado technologies">silverado technologies Job Title</li>
+            <li class="gen_job_titles" data-id="mytek network solutions">mytek network solutions Job Title</li>
+        </ul>
+        <ul id="gen_challenge_strategy_9226">
+            <li class="gen_challenge_strategy" data-id="laborfirst"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="lcg, inc"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="inherent technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="silverado technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="mytek network solutions"><strong>Challenge/Strategy: </strong>...</li>
+        </ul>
+    <div>
+
+Dont use ** string. If you did, use <strong> instead. Make it easy to copy.
+

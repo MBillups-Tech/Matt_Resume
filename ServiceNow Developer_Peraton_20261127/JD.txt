@@ -1,0 +1,234 @@
+ServiceNow Developer
+Peraton
+•
+Washington, DC • Remote
+•
+$86,000 - $138,000 a year
+Apply on company site
+
+
+
+Job details
+$86,000 - $138,000 a year
+Parental leave, 401(k), Health insurance, Paid time off, Vision insurance, Health savings account, Dental insurance, Life insurance
+
+Show 2 more
+Remote in Washington, DC
+Full job description
+About Peraton
+Peraton is a next-generation national security company that drives missions of consequence spanning the globe and extending to the farthest reaches of the galaxy. As the world’s leading mission capability integrator and transformative enterprise IT provider, we deliver trusted, highly differentiated solutions and technologies to protect our nation and allies. Peraton operates at the critical nexus between traditional and nontraditional threats across all domains: land, sea, space, air, and cyberspace. The company serves as a valued partner to essential government agencies and supports every branch of the U.S. armed forces. Each day, our employees solve the most daunting challenges that our customers face. Visit peraton.com to learn how we’re keeping people around the world safe and secure.
+
+Program Overview
+The program operates and maintains IT infrastructure, enabling the customer to serve as a customer service organization dedicated to providing IT leadership, products, and support.
+About The Role
+Peraton is currently seeking qualified candidates for a Senior ServiceNow Developer to design, develop, customize, and maintain solutions across the ServiceNow platform, with a focus on IT Service Management (ITSM), Hardware Asset Management (HAM), and Virtual Agent (VA). This role involves building and enhancing platform capabilities, integrating third-party systems, and providing ongoing operations and maintenance (O&M) support while ensuring compliance with federal security, performance, and platform governance standards. The developer will work with modern ServiceNow development practices, cloud services, and collaborate with cross-functional teams to deliver high-quality, scalable enterprise solutions.
+
+
+Day to Day Work Responsibilities:
+
+
+Design, develop, and customize ServiceNow applications and modules across ITSM, HAM, and Virtual Agent (VA) platforms.
+Configure and enhance core ITSM processes including Incident, Problem, Change, Request, and Knowledge Management.
+Develop and maintain Hardware Asset Management (HAM) capabilities, including asset lifecycle tracking, CMDB integration, stockroom management, and asset reconciliation.
+Design, build, and maintain Virtual Agent (VA) conversations, topics, and NLU models, including integration with ITSM/HAM workflows and knowledge sources to enable self-service and automated resolution.
+Develop custom applications, workflows, business rules, script includes, UI policies, UI actions, client scripts, and flow designer flows.
+Design and maintain integrations using REST/SOAP APIs, Integration Hub, MID Servers, and third-party connectors.
+Provide ongoing operations and maintenance (O&M) support, including troubleshooting, defect resolution, performance tuning, and platform upgrades/patching.
+Maintain and optimize the Configuration Management Database (CMDB), including CI class modeling, discovery, and data integrity.
+Develop reports, dashboards, and performance analytics to support operational and executive decision-making.
+Implement platform security best practices, including access controls (ACLs), data encryption, and compliance with federal standards.
+Support ServiceNow instance management, including cloning, update set management, and release/deployment activities.
+Collaborate with stakeholders, process owners, and technical teams to gather requirements and deliver solutions aligned with business needs.
+Participate in code reviews, testing, and continuous integration/deployment practices.
+Qualifications
+Basic Qualifications:
+
+
+Bachelor's degree in Computer Science, Engineering, Information Systems, or a related field with 5+ years experience
+U.S. Citizenship
+Ability to obtain and maintain a Public Trust clearance
+5+ years of experience in software/platform development, with 5+ years of hands-on ServiceNow development experience.
+Demonstrated experience developing and customizing ServiceNow ITSM, Hardware Asset Management (HAM), and Virtual Agent (VA) applications.
+Proficiency in ServiceNow scripting (JavaScript, Glide API), including business rules, script includes, client scripts, and UI actions.
+Strong experience with Flow Designer, Workflow Editor, and Integration Hub.
+Experience designing and configuring Virtual Agent topics, conversations, and Natural Language Understanding (NLU) models.
+Hands-on experience integrating ServiceNow with external systems via REST/SOAP APIs and MID Servers.
+Experience with CMDB design, CI class modeling, and Discovery.
+ServiceNow Certified System Administrator (CSA) certification.
+Strong problem-solving, debugging, and performance optimization skills.
+Experience with Agile/Scrum development methodologies.
+Desired Skills
+
+ServiceNow Certified Application Developer (CAD) certification.
+ServiceNow Certified Implementation Specialist (CIS) certification in ITSM or HAM.
+Experience supporting federal government environments and familiarity with FedRAMP, FISMA, and NIST security standards.
+Experience with Software Asset Management (SAM), Security Operations (SecOps), or Governance, Risk, and Compliance (GRC) modules.
+Experience with Virtual Agent integrations to third-party channels (e.g., Microsoft Teams, Slack) and generative AI/Now Assist capabilities.
+Knowledge of Service Portal development and custom widget creation.
+Experience with Performance Analytics and advanced reporting/dashboarding.
+Familiarity with DevOps practices, update set/application repository management, and CI/CD pipelines for ServiceNow (e.g., ServiceNow DevOps, Automated Test Framework).
+Experience with ITIL processes; ITIL Foundation certification a plus.
+Active federal security clearance or ability to obtain a Public Trust/clearance.
+Details
+Target Salary Range: $86,000 - $138,000. This represents the typical salary range for this position. Salary is determined by various factors, including but not limited to, the scope and responsibilities of the position, the individual’s experience, education, knowledge, skills, and competencies, as well as geographic location and business and contract considerations. Depending on the position, employees may be eligible for overtime, shift differential, and a discretionary bonus in addition to base pay.
+
+Benefits Statement: Peraton offers eligible employees a variety of benefits including medical, dental, vision, life, health savings account, short/long term disability, EAP, parental leave, 401(k), paid time off (PTO) for vacation, and company paid holidays. A full listing of available benefits can be viewed at https://www.careers.peraton.com/benefits.
+
+Application Statements: The application period for the job is estimated to be 30 days from the job posting date. However, this timeline may be shortened or extended depending on business needs and the availability of qualified candidates. By applying to this job, you are expressing interest in the role and the Company. During the review of your application, you may be required to participate in an on-camera interview, as well as participate in a process to verify your identity. Use of artificial intelligence (AI) tools of any kind during Peraton interviews is strictly prohibited unless the candidate has obtained prior written authorization. All interview responses must be the candidate’s own.
+
+EEO: Equal opportunity employer, including disability and protected veterans, or other characteristics protected by law.----------------------------------------------
+Here is basic information you should use.
+Name: Matthew Billups
+Email: mbillups982@gmail.com
+Phone: +17377101427
+Address: Phoenix, AZ
+University: Fort Lewis College - Bachelor of Computer Science and Information Systems
+
+----------------------------------------------
+Here is the Job Description.
+
+ServiceNow Developer
+Peraton
+•
+Washington, DC • Remote
+•
+$86,000 - $138,000 a year
+Apply on company site
+
+
+
+Job details
+$86,000 - $138,000 a year
+Parental leave, 401(k), Health insurance, Paid time off, Vision insurance, Health savings account, Dental insurance, Life insurance
+
+Show 2 more
+Remote in Washington, DC
+Full job description
+About Peraton
+Peraton is a next-generation national security company that drives missions of consequence spanning the globe and extending to the farthest reaches of the galaxy. As the world’s leading mission capability integrator and transformative enterprise IT provider, we deliver trusted, highly differentiated solutions and technologies to protect our nation and allies. Peraton operates at the critical nexus between traditional and nontraditional threats across all domains: land, sea, space, air, and cyberspace. The company serves as a valued partner to essential government agencies and supports every branch of the U.S. armed forces. Each day, our employees solve the most daunting challenges that our customers face. Visit peraton.com to learn how we’re keeping people around the world safe and secure.
+
+Program Overview
+The program operates and maintains IT infrastructure, enabling the customer to serve as a customer service organization dedicated to providing IT leadership, products, and support.
+About The Role
+Peraton is currently seeking qualified candidates for a Senior ServiceNow Developer to design, develop, customize, and maintain solutions across the ServiceNow platform, with a focus on IT Service Management (ITSM), Hardware Asset Management (HAM), and Virtual Agent (VA). This role involves building and enhancing platform capabilities, integrating third-party systems, and providing ongoing operations and maintenance (O&M) support while ensuring compliance with federal security, performance, and platform governance standards. The developer will work with modern ServiceNow development practices, cloud services, and collaborate with cross-functional teams to deliver high-quality, scalable enterprise solutions.
+
+
+Day to Day Work Responsibilities:
+
+
+Design, develop, and customize ServiceNow applications and modules across ITSM, HAM, and Virtual Agent (VA) platforms.
+Configure and enhance core ITSM processes including Incident, Problem, Change, Request, and Knowledge Management.
+Develop and maintain Hardware Asset Management (HAM) capabilities, including asset lifecycle tracking, CMDB integration, stockroom management, and asset reconciliation.
+Design, build, and maintain Virtual Agent (VA) conversations, topics, and NLU models, including integration with ITSM/HAM workflows and knowledge sources to enable self-service and automated resolution.
+Develop custom applications, workflows, business rules, script includes, UI policies, UI actions, client scripts, and flow designer flows.
+Design and maintain integrations using REST/SOAP APIs, Integration Hub, MID Servers, and third-party connectors.
+Provide ongoing operations and maintenance (O&M) support, including troubleshooting, defect resolution, performance tuning, and platform upgrades/patching.
+Maintain and optimize the Configuration Management Database (CMDB), including CI class modeling, discovery, and data integrity.
+Develop reports, dashboards, and performance analytics to support operational and executive decision-making.
+Implement platform security best practices, including access controls (ACLs), data encryption, and compliance with federal standards.
+Support ServiceNow instance management, including cloning, update set management, and release/deployment activities.
+Collaborate with stakeholders, process owners, and technical teams to gather requirements and deliver solutions aligned with business needs.
+Participate in code reviews, testing, and continuous integration/deployment practices.
+Qualifications
+Basic Qualifications:
+
+
+Bachelor's degree in Computer Science, Engineering, Information Systems, or a related field with 5+ years experience
+U.S. Citizenship
+Ability to obtain and maintain a Public Trust clearance
+5+ years of experience in software/platform development, with 5+ years of hands-on ServiceNow development experience.
+Demonstrated experience developing and customizing ServiceNow ITSM, Hardware Asset Management (HAM), and Virtual Agent (VA) applications.
+Proficiency in ServiceNow scripting (JavaScript, Glide API), including business rules, script includes, client scripts, and UI actions.
+Strong experience with Flow Designer, Workflow Editor, and Integration Hub.
+Experience designing and configuring Virtual Agent topics, conversations, and Natural Language Understanding (NLU) models.
+Hands-on experience integrating ServiceNow with external systems via REST/SOAP APIs and MID Servers.
+Experience with CMDB design, CI class modeling, and Discovery.
+ServiceNow Certified System Administrator (CSA) certification.
+Strong problem-solving, debugging, and performance optimization skills.
+Experience with Agile/Scrum development methodologies.
+Desired Skills
+
+ServiceNow Certified Application Developer (CAD) certification.
+ServiceNow Certified Implementation Specialist (CIS) certification in ITSM or HAM.
+Experience supporting federal government environments and familiarity with FedRAMP, FISMA, and NIST security standards.
+Experience with Software Asset Management (SAM), Security Operations (SecOps), or Governance, Risk, and Compliance (GRC) modules.
+Experience with Virtual Agent integrations to third-party channels (e.g., Microsoft Teams, Slack) and generative AI/Now Assist capabilities.
+Knowledge of Service Portal development and custom widget creation.
+Experience with Performance Analytics and advanced reporting/dashboarding.
+Familiarity with DevOps practices, update set/application repository management, and CI/CD pipelines for ServiceNow (e.g., ServiceNow DevOps, Automated Test Framework).
+Experience with ITIL processes; ITIL Foundation certification a plus.
+Active federal security clearance or ability to obtain a Public Trust/clearance.
+Details
+Target Salary Range: $86,000 - $138,000. This represents the typical salary range for this position. Salary is determined by various factors, including but not limited to, the scope and responsibilities of the position, the individual’s experience, education, knowledge, skills, and competencies, as well as geographic location and business and contract considerations. Depending on the position, employees may be eligible for overtime, shift differential, and a discretionary bonus in addition to base pay.
+
+Benefits Statement: Peraton offers eligible employees a variety of benefits including medical, dental, vision, life, health savings account, short/long term disability, EAP, parental leave, 401(k), paid time off (PTO) for vacation, and company paid holidays. A full listing of available benefits can be viewed at https://www.careers.peraton.com/benefits.
+
+Application Statements: The application period for the job is estimated to be 30 days from the job posting date. However, this timeline may be shortened or extended depending on business needs and the availability of qualified candidates. By applying to this job, you are expressing interest in the role and the Company. During the review of your application, you may be required to participate in an on-camera interview, as well as participate in a process to verify your identity. Use of artificial intelligence (AI) tools of any kind during Peraton interviews is strictly prohibited unless the candidate has obtained prior written authorization. All interview responses must be the candidate’s own.
+
+EEO: Equal opportunity employer, including disability and protected veterans, or other characteristics protected by law.
+
+----------------------------------------------
+Here is my professional experience.
+
+I worked at LaborFirst from 2025-06-01 to 2026-10-01.
+I worked at LCG, INC from 2022-06-01 to 2025-05-01.
+I worked at INHERENT TECHNOLOGIES from 2019-09-01 to 2022-05-01.
+I worked at SILVERADO TECHNOLOGIES from 2015-05-01 to 2019-06-01.
+I worked at MYTEK NETWORK SOLUTIONS from 2012-04-01 to 2015-03-01.
+
+Convert the generated resume above into this Format. Don't change any contents of the above generated resume.
+Technical contents in each experience sentence should be adapted to company duration.
+
+    HTML Strings using <p>, <strong>.
+    <Summary> -
+        No contact information. only summary sentences.
+    <Skills> - 
+        In the Skills section, please include a broader range of relevant skills. Use only technical skills and industry-standard keywords, prefer commonly recognized abbreviations (e.g., CI/CD, ETL, API, SQL, AWS, Azure), and avoid descriptive phrases, soft skills, or explanatory text. Each sentence should has a style - {Broder Name}: {Skills...}.
+    <gen_company> - 
+        Elaborate on my experience, incorporating as many of the extracted keywords as possible.
+    <Job Titles> -
+        Show only one role for the job title for each company. I dont want two closely related roles combined into one job title.
+    <Challenge/Strategy> - 
+        create one <li> challenges/strategy tag for each of all my companies, use <strong> tags
+        
+Output Format.
+    <div id="resume_9226">
+        <div id="gen_summary">
+            one <p> tag
+        </div>
+        <ul id="gen_skill">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="laborfirst">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="lcg, inc">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="inherent technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="silverado technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="mytek network solutions">
+            <li>, <strong> only
+        </ul>
+        <ul id="gen_job_titles_9226">
+            <li class="gen_job_titles" data-id="laborfirst">laborfirst Job Title</li>
+            <li class="gen_job_titles" data-id="lcg, inc">lcg, inc Job Title</li>
+            <li class="gen_job_titles" data-id="inherent technologies">inherent technologies Job Title</li>
+            <li class="gen_job_titles" data-id="silverado technologies">silverado technologies Job Title</li>
+            <li class="gen_job_titles" data-id="mytek network solutions">mytek network solutions Job Title</li>
+        </ul>
+        <ul id="gen_challenge_strategy_9226">
+            <li class="gen_challenge_strategy" data-id="laborfirst"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="lcg, inc"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="inherent technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="silverado technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="mytek network solutions"><strong>Challenge/Strategy: </strong>...</li>
+        </ul>
+    <div>
+
+Dont use ** string. If you did, use <strong> instead. Make it easy to copy.
+

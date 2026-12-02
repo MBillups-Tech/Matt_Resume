@@ -1,0 +1,308 @@
+Software Engineer IV – DevSecOps
+OSC Global
+•
+Remote
+•
+$109,102 - $168,971 a year
+Apply with Indeed
+
+
+
+Job details
+$109,102 - $168,971 a year
+Health insurance, 401(k) matching, Paid time off, Vision insurance, Dental insurance, Opportunities for advancement
+Full-time
+Remote
+Full job description
+Position Overview
+
+
+The position is responsible for implementing and supporting enterprise DevSecOps capabilities across on-premises and Microsoft Azure environments. This role partners closely with Solutions Architecture, Cyber Security, Infrastructure, and Application Engineering teams to deliver secure, scalable, automated, and maintainable solutions. This position is responsible for the implementation, support and continuous improvement of DevSecOps platforms, automation frameworks, application security capabilities, cloud technologies, and engineering best practices that enable secure software delivery and operational excellence."
+
+
+In addition to hands-on engineering responsibilities, this position provides technical leadership, mentorship, and guidance to software and DevSecOps engineers while driving continuous improvement across the software development lifecycle.
+
+
+Major Activities (Typical Duties/Responsibilities)
+
+
+Collaborate in the design, implementation, support, and continuous improvement of enterprise DevSecOps platforms and services.
+Implement and maintain self-service platform capabilities, developer enablement tooling, and reusable deployment patterns that improve developer productivity and operational consistency.
+Collaborate with Cyber Security teams to integrate security controls, policy enforcement, risk management, and compliance requirements into automated development and deployment workflows.
+Provide technical guidance and architectural recommendations for cloud modernization, application delivery, infrastructure automation, and secure platform design initiatives.
+Partner with development, infrastructure, and platform teams to design, implement, and maintain CI/CD pipelines supporting application and infrastructure deployments in hybrid and Azure cloud environments.
+Contribute to the implementation and enhancement of application security capabilities, including SAST, SCA, DAST, vulnerability management, secrets management, and software supply chain security.
+Work with engineering teams to develop and maintain Infrastructure as Code (IaC), Configuration as Code (CaC), and automation solutions using tools such as Terraform, Ansible, Bicep/ARM, and PowerShell.
+Support the deployment and operation of containerized and cloud-native applications through collaboration with application and infrastructure teams.
+Participate in the development and adoption of engineering standards, reusable deployment patterns, and secure software development practices.
+Collaborate closely with architecture, security, infrastructure, and development teams to implement technical solutions aligned with organizational standards and objectives.
+Partner with cross-functional teams to troubleshoot and resolve complex technical issues spanning applications, infrastructure, networking, identity, security, and cloud services.
+Contribute to the evaluation of emerging technologies and recommend opportunities to improve developer experience, security, reliability, and operational efficiency.
+Share technical knowledge through mentoring, documentation, training, and collaboration across engineering teams.
+Perform other duties as appropriate and as assigned.
+
+Knowledge/Skills/Abilities
+
+
+Significant experience implementing, supporting and leading enterprise DevSecOps, cloud engineering, platform engineering, software delivery, or infrastructure automation initiatives.
+Experience leading complex technical initiatives involving multiple systems, technologies, and stakeholders.
+Demonstrated experience leading enterprise-scale technical initiatives involving cross-functional teams, complex system integrations, and competing business priorities.
+Strong knowledge of software development practices, secure software development lifecycle (SSDLC) principles, CI/CD, automation, cloud technologies, and application security.
+Strong analytical, troubleshooting, communication, documentation, and mentoring skills.
+Good interpersonal skills: ability to work effectively and cooperatively with all levels of management and staff, affiliated-company employees as well as outside business associates; exhibits a professional manner in dealing with others.
+Work well under pressure and independently prioritize workload, while working on multiple projects.
+Ability to research, organize and analyze technical information with particular attention to accuracy and detail.
+High degree of sensitivity regarding confidential information.
+
+Physical Abilities
+
+
+Sufficient fine motor skills for the use of computers, calculators with an ability to withstand repetitive keyboarding for extended periods of time.
+Visual and communications ability adequate to perform the essential functions of the job.
+Ability to sit and work at a computer workstation for extended periods.
+Ability to reach below shoulder height with regular frequency (desk position) and at or above shoulder height on occasion.
+Ability to travel by vehicle or aircraft, and ability to safely operate a motor vehicle.
+
+Minimum Qualifications
+
+Bachelor's Degree in Computer Science, Information Systems, Engineering, or a related field and 8 or more years of relevant experience; or an equivalent combination of education, certifications, training, and experience.
+Must pass pre-employment background and drug screening.
+Must have identification compliant with the Real ID Act at time of hire.
+Must be able to obtain Department of Energy PIV badge.
+
+Preferred Qualifications
+
+Experience with Microsoft Azure and Azure DevOps and/or GitHub Enterprise.
+Relevant certifications such as AZ-104, AZ-204, AZ-400, AZ-500, or equivalent industry certifications.
+Experience implementing application security programs, including SAST, SCA, DAST, SBOM, secrets scanning, and supply chain security.
+Experience with Terraform, Ansible, PowerShell, Bicep/ARM, or similar automation technologies.
+Experience with Docker, Kubernetes, and container-based application delivery.
+Experience supporting regulated, government, critical infrastructure, energy, utility, defense, or high-compliance environments.
+Knowledge of identity and access management, observability, monitoring, vulnerability management, and compliance frameworks.
+
+Pay Rate: $109,102.00 to $168,971.00
+
+
+Benefits: OSC Technical Solutions offers excellent benefits for eligible employees. Benefits include paid holidays, paid time off, 401k with employer match, dental, vision, health insurance plans through the Federal Employee Health Benefits (FEHB) program, as well as life and disability benefits.
+
+
+OSC Technical Solutions does not discriminate, and the company provides equal employment opportunity for all employees and applicants without regard to race, religion, color, sex, gender, sexual orientation, national origin, citizenship status, age, marital status, pregnancy or parenthood, handicap or disability, genetics, veteran status or any other legally protected characteristic. OSC Technical Solutions adheres to all federal, state and local laws regarding equal employment opportunity and will not discriminate against you in violation of these laws. OSC Technical Solutions reserves the right to apply CIRI Shareholder preference to qualified Shareholders in employment and advancement opportunities.
+
+
+OSC Technical Solutions participates in E-Verify. We will provide the Social Security Administration (SSA) and, if necessary, the Department of Homeland Security (DHS), with information from each new employee's Form I-9 to confirm work authorization.
+
+
+Reasonable Accommodation:
+
+OSC Technical Solutions will provide reasonable accommodations, according to applicable state and federal laws, to all qualified individuals with physical or mental disabilities. In compliance with the ADA Amendments Act (ADAAA), if you have a disability and would like to request an accommodation in order to apply for a position with OSC Global, LLC or any of its subsidiaries, please email recruiting@ciri.com.
+
+
+Important Employment Notice: Federal Contract & RCW 49.44.240:
+
+Due to our status as a federal contractor operating within the State of Washington, all applicants and employees must adhere to federal law, which classifies cannabis as a Schedule I controlled substance.
+
+While Washington State’s RCW 49.44.240 (which generally prohibits employers from discriminating against an applicant based on their lawful use of cannabis off-site and during working hours) is state law, it does not supersede federal requirements.
+
+
+Zero-Tolerance Policy and Disqualification
+
+Prohibition: The use, possession, or distribution of cannabis is strictly prohibited for all employees, regardless of state law.
+Testing: Applicants will be subject to pre-employment drug screening that includes testing for cannabis.
+Disqualification: A positive test result for cannabis will result in immediate disqualification from consideration for employment, as mandated by our federal contract obligations.
+
+All applicants must be able to comply with all federal regulations, including those concerning controlled substances, as a condition of employment.
+
+
+In compliance with Homeland Security Presidential Directive 12 (HSPD-12) and Department of Energy (DOE) Hanford Field Office (HFO) direction, employees issued initial badges on or after September 1st, 2025, are required to obtain and maintain a HSPD-12 Personal Identity Verification (PIV) Credential. To obtain this credential, new employees must successfully complete and pass a federal background check investigation. This investigation encompasses multiple areas of eligibility and includes a declaration of illegal drug activities, including use, supply, possession, or manufacture within the last year. This includes marijuana and cannabis derivatives, which are still considered illegal under federal law, regardless of state laws.----------------------------------------------
+Here is basic information you should use.
+Name: Matthew Billups
+Email: mbillups982@gmail.com
+Phone: +17377101427
+Address: Phoenix, AZ
+University: Fort Lewis College - Bachelor of Computer Science and Information Systems
+
+----------------------------------------------
+Here is the Job Description.
+
+Software Engineer IV – DevSecOps
+OSC Global
+•
+Remote
+•
+$109,102 - $168,971 a year
+Apply with Indeed
+
+
+
+Job details
+$109,102 - $168,971 a year
+Health insurance, 401(k) matching, Paid time off, Vision insurance, Dental insurance, Opportunities for advancement
+Full-time
+Remote
+Full job description
+Position Overview
+
+
+The position is responsible for implementing and supporting enterprise DevSecOps capabilities across on-premises and Microsoft Azure environments. This role partners closely with Solutions Architecture, Cyber Security, Infrastructure, and Application Engineering teams to deliver secure, scalable, automated, and maintainable solutions. This position is responsible for the implementation, support and continuous improvement of DevSecOps platforms, automation frameworks, application security capabilities, cloud technologies, and engineering best practices that enable secure software delivery and operational excellence."
+
+
+In addition to hands-on engineering responsibilities, this position provides technical leadership, mentorship, and guidance to software and DevSecOps engineers while driving continuous improvement across the software development lifecycle.
+
+
+Major Activities (Typical Duties/Responsibilities)
+
+
+Collaborate in the design, implementation, support, and continuous improvement of enterprise DevSecOps platforms and services.
+Implement and maintain self-service platform capabilities, developer enablement tooling, and reusable deployment patterns that improve developer productivity and operational consistency.
+Collaborate with Cyber Security teams to integrate security controls, policy enforcement, risk management, and compliance requirements into automated development and deployment workflows.
+Provide technical guidance and architectural recommendations for cloud modernization, application delivery, infrastructure automation, and secure platform design initiatives.
+Partner with development, infrastructure, and platform teams to design, implement, and maintain CI/CD pipelines supporting application and infrastructure deployments in hybrid and Azure cloud environments.
+Contribute to the implementation and enhancement of application security capabilities, including SAST, SCA, DAST, vulnerability management, secrets management, and software supply chain security.
+Work with engineering teams to develop and maintain Infrastructure as Code (IaC), Configuration as Code (CaC), and automation solutions using tools such as Terraform, Ansible, Bicep/ARM, and PowerShell.
+Support the deployment and operation of containerized and cloud-native applications through collaboration with application and infrastructure teams.
+Participate in the development and adoption of engineering standards, reusable deployment patterns, and secure software development practices.
+Collaborate closely with architecture, security, infrastructure, and development teams to implement technical solutions aligned with organizational standards and objectives.
+Partner with cross-functional teams to troubleshoot and resolve complex technical issues spanning applications, infrastructure, networking, identity, security, and cloud services.
+Contribute to the evaluation of emerging technologies and recommend opportunities to improve developer experience, security, reliability, and operational efficiency.
+Share technical knowledge through mentoring, documentation, training, and collaboration across engineering teams.
+Perform other duties as appropriate and as assigned.
+
+Knowledge/Skills/Abilities
+
+
+Significant experience implementing, supporting and leading enterprise DevSecOps, cloud engineering, platform engineering, software delivery, or infrastructure automation initiatives.
+Experience leading complex technical initiatives involving multiple systems, technologies, and stakeholders.
+Demonstrated experience leading enterprise-scale technical initiatives involving cross-functional teams, complex system integrations, and competing business priorities.
+Strong knowledge of software development practices, secure software development lifecycle (SSDLC) principles, CI/CD, automation, cloud technologies, and application security.
+Strong analytical, troubleshooting, communication, documentation, and mentoring skills.
+Good interpersonal skills: ability to work effectively and cooperatively with all levels of management and staff, affiliated-company employees as well as outside business associates; exhibits a professional manner in dealing with others.
+Work well under pressure and independently prioritize workload, while working on multiple projects.
+Ability to research, organize and analyze technical information with particular attention to accuracy and detail.
+High degree of sensitivity regarding confidential information.
+
+Physical Abilities
+
+
+Sufficient fine motor skills for the use of computers, calculators with an ability to withstand repetitive keyboarding for extended periods of time.
+Visual and communications ability adequate to perform the essential functions of the job.
+Ability to sit and work at a computer workstation for extended periods.
+Ability to reach below shoulder height with regular frequency (desk position) and at or above shoulder height on occasion.
+Ability to travel by vehicle or aircraft, and ability to safely operate a motor vehicle.
+
+Minimum Qualifications
+
+Bachelor's Degree in Computer Science, Information Systems, Engineering, or a related field and 8 or more years of relevant experience; or an equivalent combination of education, certifications, training, and experience.
+Must pass pre-employment background and drug screening.
+Must have identification compliant with the Real ID Act at time of hire.
+Must be able to obtain Department of Energy PIV badge.
+
+Preferred Qualifications
+
+Experience with Microsoft Azure and Azure DevOps and/or GitHub Enterprise.
+Relevant certifications such as AZ-104, AZ-204, AZ-400, AZ-500, or equivalent industry certifications.
+Experience implementing application security programs, including SAST, SCA, DAST, SBOM, secrets scanning, and supply chain security.
+Experience with Terraform, Ansible, PowerShell, Bicep/ARM, or similar automation technologies.
+Experience with Docker, Kubernetes, and container-based application delivery.
+Experience supporting regulated, government, critical infrastructure, energy, utility, defense, or high-compliance environments.
+Knowledge of identity and access management, observability, monitoring, vulnerability management, and compliance frameworks.
+
+Pay Rate: $109,102.00 to $168,971.00
+
+
+Benefits: OSC Technical Solutions offers excellent benefits for eligible employees. Benefits include paid holidays, paid time off, 401k with employer match, dental, vision, health insurance plans through the Federal Employee Health Benefits (FEHB) program, as well as life and disability benefits.
+
+
+OSC Technical Solutions does not discriminate, and the company provides equal employment opportunity for all employees and applicants without regard to race, religion, color, sex, gender, sexual orientation, national origin, citizenship status, age, marital status, pregnancy or parenthood, handicap or disability, genetics, veteran status or any other legally protected characteristic. OSC Technical Solutions adheres to all federal, state and local laws regarding equal employment opportunity and will not discriminate against you in violation of these laws. OSC Technical Solutions reserves the right to apply CIRI Shareholder preference to qualified Shareholders in employment and advancement opportunities.
+
+
+OSC Technical Solutions participates in E-Verify. We will provide the Social Security Administration (SSA) and, if necessary, the Department of Homeland Security (DHS), with information from each new employee's Form I-9 to confirm work authorization.
+
+
+Reasonable Accommodation:
+
+OSC Technical Solutions will provide reasonable accommodations, according to applicable state and federal laws, to all qualified individuals with physical or mental disabilities. In compliance with the ADA Amendments Act (ADAAA), if you have a disability and would like to request an accommodation in order to apply for a position with OSC Global, LLC or any of its subsidiaries, please email recruiting@ciri.com.
+
+
+Important Employment Notice: Federal Contract & RCW 49.44.240:
+
+Due to our status as a federal contractor operating within the State of Washington, all applicants and employees must adhere to federal law, which classifies cannabis as a Schedule I controlled substance.
+
+While Washington State’s RCW 49.44.240 (which generally prohibits employers from discriminating against an applicant based on their lawful use of cannabis off-site and during working hours) is state law, it does not supersede federal requirements.
+
+
+Zero-Tolerance Policy and Disqualification
+
+Prohibition: The use, possession, or distribution of cannabis is strictly prohibited for all employees, regardless of state law.
+Testing: Applicants will be subject to pre-employment drug screening that includes testing for cannabis.
+Disqualification: A positive test result for cannabis will result in immediate disqualification from consideration for employment, as mandated by our federal contract obligations.
+
+All applicants must be able to comply with all federal regulations, including those concerning controlled substances, as a condition of employment.
+
+
+In compliance with Homeland Security Presidential Directive 12 (HSPD-12) and Department of Energy (DOE) Hanford Field Office (HFO) direction, employees issued initial badges on or after September 1st, 2025, are required to obtain and maintain a HSPD-12 Personal Identity Verification (PIV) Credential. To obtain this credential, new employees must successfully complete and pass a federal background check investigation. This investigation encompasses multiple areas of eligibility and includes a declaration of illegal drug activities, including use, supply, possession, or manufacture within the last year. This includes marijuana and cannabis derivatives, which are still considered illegal under federal law, regardless of state laws.
+
+----------------------------------------------
+Here is my professional experience.
+
+I worked at LaborFirst from 2025-06-01 to 2026-10-01.
+I worked at LCG, INC from 2022-06-01 to 2025-05-01.
+I worked at INHERENT TECHNOLOGIES from 2019-09-01 to 2022-05-01.
+I worked at SILVERADO TECHNOLOGIES from 2015-05-01 to 2019-06-01.
+I worked at MYTEK NETWORK SOLUTIONS from 2012-04-01 to 2015-03-01.
+
+Convert the generated resume above into this Format. Don't change any contents of the above generated resume.
+Technical contents in each experience sentence should be adapted to company duration.
+
+    HTML Strings using <p>, <strong>.
+    <Summary> -
+        No contact information. only summary sentences.
+    <Skills> - 
+        In the Skills section, please include a broader range of relevant skills. Use only technical skills and industry-standard keywords, prefer commonly recognized abbreviations (e.g., CI/CD, ETL, API, SQL, AWS, Azure), and avoid descriptive phrases, soft skills, or explanatory text. Each sentence should has a style - {Broder Name}: {Skills...}.
+    <gen_company> - 
+        Elaborate on my experience, incorporating as many of the extracted keywords as possible.
+    <Job Titles> -
+        Show only one role for the job title for each company. I dont want two closely related roles combined into one job title.
+    <Challenge/Strategy> - 
+        create one <li> challenges/strategy tag for each of all my companies, use <strong> tags
+        
+Output Format.
+    <div id="resume_9226">
+        <div id="gen_summary">
+            one <p> tag
+        </div>
+        <ul id="gen_skill">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="laborfirst">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="lcg, inc">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="inherent technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="silverado technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="mytek network solutions">
+            <li>, <strong> only
+        </ul>
+        <ul id="gen_job_titles_9226">
+            <li class="gen_job_titles" data-id="laborfirst">laborfirst Job Title</li>
+            <li class="gen_job_titles" data-id="lcg, inc">lcg, inc Job Title</li>
+            <li class="gen_job_titles" data-id="inherent technologies">inherent technologies Job Title</li>
+            <li class="gen_job_titles" data-id="silverado technologies">silverado technologies Job Title</li>
+            <li class="gen_job_titles" data-id="mytek network solutions">mytek network solutions Job Title</li>
+        </ul>
+        <ul id="gen_challenge_strategy_9226">
+            <li class="gen_challenge_strategy" data-id="laborfirst"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="lcg, inc"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="inherent technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="silverado technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="mytek network solutions"><strong>Challenge/Strategy: </strong>...</li>
+        </ul>
+    <div>
+
+Dont use ** string. If you did, use <strong> instead. Make it easy to copy.
+

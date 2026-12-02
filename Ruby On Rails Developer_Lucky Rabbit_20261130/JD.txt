@@ -1,0 +1,306 @@
+Ruby On Rails Developer
+Lucky Rabbit
+•
+Washington, DC 20001 • Remote
+•
+$110,000 - $135,000 a year
+Apply with Indeed
+
+
+
+Job details
+$110,000 - $135,000 a year
+Paid time off, Dental insurance
+Full-time
+Remote in Washington, DC 20001
+Full job description
+Ruby on Rails Engineer – Partner Integration Experience
+Company: Lucky Rabbit LLC
+Client: Login.gov
+Citizenship Requirement: U.S. Citizenship Required
+
+About the Opportunity
+Lucky Rabbit is seeking a talented and motivated Ruby on Rails Engineer to support Login.gov, a federal government initiative that provides secure, seamless access to government services through a trusted digital identity platform.
+
+As a member of the Partner Integration Experience team, you will play a critical role in improving how government agencies onboard, integrate with, and leverage the Login.gov platform. You will develop innovative features, enhance integration capabilities, and build scalable solutions that simplify the partner experience while maintaining the highest standards of security, accessibility, and reliability.
+
+The ideal candidate is a technically proficient full-stack engineer with strong Ruby on Rails experience, modern front-end development skills, and a passion for developing intuitive, secure, and maintainable software. You should enjoy solving complex technical challenges and collaborating with cross-functional teams to deliver meaningful improvements to a mission-critical federal platform.
+
+Key Responsibilities
+Design, develop, test, and maintain secure, scalable applications and services using Ruby on Rails.
+Develop new features, tools, and capabilities that improve the onboarding and integration experience for government agency partners.
+Enhance partner-facing applications, dashboards, configuration tools, and self-service integration capabilities.
+Design, develop, and maintain RESTful APIs and integrations that facilitate secure communication between Login.gov and partner agency systems.
+Develop responsive, accessible, and intuitive user interfaces using modern JavaScript frameworks and front-end technologies.
+Support the integration of authentication and identity management capabilities using SAML, OAuth 2.0, and OpenID Connect (OIDC).
+Collaborate with product managers, UX designers, engineers, security specialists, and agency stakeholders to translate partner requirements into effective technical solutions.
+Identify opportunities to streamline partner onboarding, reduce integration complexity, and improve the overall developer and partner experience.
+Troubleshoot complex integration issues, application defects, and performance bottlenecks across front-end and back-end systems.
+Develop and maintain automated unit, integration, and end-to-end tests to ensure software quality and reliability.
+Participate in architectural discussions, peer code reviews, technical planning, and continuous improvement initiatives.
+Contribute to technical documentation, integration guides, and developer resources that enable partners to successfully integrate with Login.gov.
+Support continuous integration and continuous deployment (CI/CD) processes and cloud-based application environments.
+Ensure applications adhere to established security, privacy, accessibility, and federal compliance standards.
+Participate in Agile development activities, including sprint planning, backlog refinement, demonstrations, and retrospectives.
+
+Requirements
+Ruby on Rails Engineer – Partner Integration Experience
+Company: Lucky Rabbit LLC
+Citizenship Requirement: U.S. Citizenship Required
+
+About the Opportunity
+Lucky Rabbit is seeking a talented and motivated Ruby on Rails Engineer to support an initiative that provides secure, seamless access to government services through a trusted digital identity platform.
+
+As a member of the Partner Integration Experience team, you will play a critical role in improving how government agencies onboard, integrate with, and leverage the Login.gov platform. You will develop innovative features, enhance integration capabilities, and build scalable solutions that simplify the partner experience while maintaining the highest standards of security, accessibility, and reliability.
+
+The ideal candidate is a technically proficient full-stack engineer with strong Ruby on Rails experience, modern front-end development skills, and a passion for developing intuitive, secure, and maintainable software. You should enjoy solving complex technical challenges and collaborating with cross-functional teams to deliver meaningful improvements to a mission-critical federal platform.
+
+Key Responsibilities
+Design, develop, test, and maintain secure, scalable applications and services using Ruby on Rails.
+Develop new features, tools, and capabilities that improve the onboarding and integration experience for government agency partners.
+Enhance partner-facing applications, dashboards, configuration tools, and self-service integration capabilities.
+Design, develop, and maintain RESTful APIs and integrations that facilitate secure communication between Login.gov and partner agency systems.
+Develop responsive, accessible, and intuitive user interfaces using modern JavaScript frameworks and front-end technologies.
+Support the integration of authentication and identity management capabilities using SAML, OAuth 2.0, and OpenID Connect (OIDC).
+Collaborate with product managers, UX designers, engineers, security specialists, and agency stakeholders to translate partner requirements into effective technical solutions.
+Identify opportunities to streamline partner onboarding, reduce integration complexity, and improve the overall developer and partner experience.
+Troubleshoot complex integration issues, application defects, and performance bottlenecks across front-end and back-end systems.
+Develop and maintain automated unit, integration, and end-to-end tests to ensure software quality and reliability.
+Participate in architectural discussions, peer code reviews, technical planning, and continuous improvement initiatives.
+Contribute to technical documentation, integration guides, and developer resources that enable partners to successfully integrate with Login.gov.
+Support continuous integration and continuous deployment (CI/CD) processes and cloud-based application environments.
+Ensure applications adhere to established security, privacy, accessibility, and federal compliance standards.
+Participate in Agile development activities, including sprint planning, backlog refinement, demonstrations, and retrospectives.
+Why Join Lucky Rabbit?
+At Lucky Rabbit, you will have the opportunity to apply your technical expertise to meaningful government initiatives that directly impact millions of Americans. You will work alongside experienced engineers, product professionals, and government stakeholders who are committed to improving the accessibility, security, and effectiveness of federal digital services.
+
+This is an exciting opportunity for a software engineer who wants to do more than write code. Your contributions will help government agencies integrate with a trusted digital identity platform, reduce technical barriers to adoption, and improve how Americans access essential government services.
+
+If you are passionate about Ruby on Rails, modern software engineering, secure integrations, and building technology that makes a meaningful difference, we encourage you to apply.
+
+Required Qualifications
+Must be a U.S. citizen.
+Strong professional software engineering experience with demonstrated expertise in Ruby and Ruby on Rails.
+Experience developing, maintaining, and deploying production-grade web applications.
+Strong understanding of object-oriented programming, software design patterns, and MVC architecture.
+Proficiency in modern JavaScript, HTML5, CSS3, and front-end application development.
+Experience designing, developing, and integrating RESTful APIs and third-party services.
+Experience working with relational databases, preferably PostgreSQL, including data modeling and query optimization.
+Experience with automated testing frameworks such as RSpec, Minitest, or equivalent technologies.
+Experience with Git, GitHub, collaborative development workflows, and peer code reviews.
+Familiarity with CI/CD pipelines and modern software deployment practices.
+Understanding of secure software development practices, authentication, authorization, and data protection.
+Strong analytical, troubleshooting, and problem-solving skills.
+Excellent written and verbal communication skills, including the ability to communicate technical concepts to nontechnical stakeholders.
+Ability to work independently and collaboratively within a multidisciplinary Agile development team.
+Preferred Qualifications
+Experience with Ember.js and modern JavaScript application architecture.
+Experience with Vite and modern front-end build tools, including integration with Ruby on Rails applications.
+Experience with Lit, Web Components, TypeScript, and reusable component libraries.
+Experience developing partner-facing platforms, developer portals, onboarding workflows, or self-service integration tools.
+Experience implementing or integrating identity and access management solutions.
+Knowledge of SAML 2.0, OAuth 2.0, OpenID Connect, single sign-on (SSO), and federated identity management.
+Experience with Amazon Web Services (AWS), Docker, and cloud-native application development.
+Experience with GitHub Actions and automated deployment pipelines.
+Familiarity with Storybook, Vitest, Jest, Cypress, or other modern front-end testing tools.
+Knowledge of WCAG accessibility standards, Section 508 compliance, and accessible application development.
+Experience modernizing legacy applications and migrating front-end frameworks or build systems.
+Experience contributing to open-source software projects.
+Previous experience supporting federal government agencies or developing software within security-sensitive environments.
+
+Benefits
+Health Insurance
+Paid Time Off
+Dental Insurance
+401k----------------------------------------------
+Here is basic information you should use.
+Name: Matthew Billups
+Email: mbillups982@gmail.com
+Phone: +17377101427
+Address: Phoenix, AZ
+University: Fort Lewis College - Bachelor of Computer Science and Information Systems
+
+----------------------------------------------
+Here is the Job Description.
+
+Ruby On Rails Developer
+Lucky Rabbit
+•
+Washington, DC 20001 • Remote
+•
+$110,000 - $135,000 a year
+Apply with Indeed
+
+
+
+Job details
+$110,000 - $135,000 a year
+Paid time off, Dental insurance
+Full-time
+Remote in Washington, DC 20001
+Full job description
+Ruby on Rails Engineer – Partner Integration Experience
+Company: Lucky Rabbit LLC
+Client: Login.gov
+Citizenship Requirement: U.S. Citizenship Required
+
+About the Opportunity
+Lucky Rabbit is seeking a talented and motivated Ruby on Rails Engineer to support Login.gov, a federal government initiative that provides secure, seamless access to government services through a trusted digital identity platform.
+
+As a member of the Partner Integration Experience team, you will play a critical role in improving how government agencies onboard, integrate with, and leverage the Login.gov platform. You will develop innovative features, enhance integration capabilities, and build scalable solutions that simplify the partner experience while maintaining the highest standards of security, accessibility, and reliability.
+
+The ideal candidate is a technically proficient full-stack engineer with strong Ruby on Rails experience, modern front-end development skills, and a passion for developing intuitive, secure, and maintainable software. You should enjoy solving complex technical challenges and collaborating with cross-functional teams to deliver meaningful improvements to a mission-critical federal platform.
+
+Key Responsibilities
+Design, develop, test, and maintain secure, scalable applications and services using Ruby on Rails.
+Develop new features, tools, and capabilities that improve the onboarding and integration experience for government agency partners.
+Enhance partner-facing applications, dashboards, configuration tools, and self-service integration capabilities.
+Design, develop, and maintain RESTful APIs and integrations that facilitate secure communication between Login.gov and partner agency systems.
+Develop responsive, accessible, and intuitive user interfaces using modern JavaScript frameworks and front-end technologies.
+Support the integration of authentication and identity management capabilities using SAML, OAuth 2.0, and OpenID Connect (OIDC).
+Collaborate with product managers, UX designers, engineers, security specialists, and agency stakeholders to translate partner requirements into effective technical solutions.
+Identify opportunities to streamline partner onboarding, reduce integration complexity, and improve the overall developer and partner experience.
+Troubleshoot complex integration issues, application defects, and performance bottlenecks across front-end and back-end systems.
+Develop and maintain automated unit, integration, and end-to-end tests to ensure software quality and reliability.
+Participate in architectural discussions, peer code reviews, technical planning, and continuous improvement initiatives.
+Contribute to technical documentation, integration guides, and developer resources that enable partners to successfully integrate with Login.gov.
+Support continuous integration and continuous deployment (CI/CD) processes and cloud-based application environments.
+Ensure applications adhere to established security, privacy, accessibility, and federal compliance standards.
+Participate in Agile development activities, including sprint planning, backlog refinement, demonstrations, and retrospectives.
+
+Requirements
+Ruby on Rails Engineer – Partner Integration Experience
+Company: Lucky Rabbit LLC
+Citizenship Requirement: U.S. Citizenship Required
+
+About the Opportunity
+Lucky Rabbit is seeking a talented and motivated Ruby on Rails Engineer to support an initiative that provides secure, seamless access to government services through a trusted digital identity platform.
+
+As a member of the Partner Integration Experience team, you will play a critical role in improving how government agencies onboard, integrate with, and leverage the Login.gov platform. You will develop innovative features, enhance integration capabilities, and build scalable solutions that simplify the partner experience while maintaining the highest standards of security, accessibility, and reliability.
+
+The ideal candidate is a technically proficient full-stack engineer with strong Ruby on Rails experience, modern front-end development skills, and a passion for developing intuitive, secure, and maintainable software. You should enjoy solving complex technical challenges and collaborating with cross-functional teams to deliver meaningful improvements to a mission-critical federal platform.
+
+Key Responsibilities
+Design, develop, test, and maintain secure, scalable applications and services using Ruby on Rails.
+Develop new features, tools, and capabilities that improve the onboarding and integration experience for government agency partners.
+Enhance partner-facing applications, dashboards, configuration tools, and self-service integration capabilities.
+Design, develop, and maintain RESTful APIs and integrations that facilitate secure communication between Login.gov and partner agency systems.
+Develop responsive, accessible, and intuitive user interfaces using modern JavaScript frameworks and front-end technologies.
+Support the integration of authentication and identity management capabilities using SAML, OAuth 2.0, and OpenID Connect (OIDC).
+Collaborate with product managers, UX designers, engineers, security specialists, and agency stakeholders to translate partner requirements into effective technical solutions.
+Identify opportunities to streamline partner onboarding, reduce integration complexity, and improve the overall developer and partner experience.
+Troubleshoot complex integration issues, application defects, and performance bottlenecks across front-end and back-end systems.
+Develop and maintain automated unit, integration, and end-to-end tests to ensure software quality and reliability.
+Participate in architectural discussions, peer code reviews, technical planning, and continuous improvement initiatives.
+Contribute to technical documentation, integration guides, and developer resources that enable partners to successfully integrate with Login.gov.
+Support continuous integration and continuous deployment (CI/CD) processes and cloud-based application environments.
+Ensure applications adhere to established security, privacy, accessibility, and federal compliance standards.
+Participate in Agile development activities, including sprint planning, backlog refinement, demonstrations, and retrospectives.
+Why Join Lucky Rabbit?
+At Lucky Rabbit, you will have the opportunity to apply your technical expertise to meaningful government initiatives that directly impact millions of Americans. You will work alongside experienced engineers, product professionals, and government stakeholders who are committed to improving the accessibility, security, and effectiveness of federal digital services.
+
+This is an exciting opportunity for a software engineer who wants to do more than write code. Your contributions will help government agencies integrate with a trusted digital identity platform, reduce technical barriers to adoption, and improve how Americans access essential government services.
+
+If you are passionate about Ruby on Rails, modern software engineering, secure integrations, and building technology that makes a meaningful difference, we encourage you to apply.
+
+Required Qualifications
+Must be a U.S. citizen.
+Strong professional software engineering experience with demonstrated expertise in Ruby and Ruby on Rails.
+Experience developing, maintaining, and deploying production-grade web applications.
+Strong understanding of object-oriented programming, software design patterns, and MVC architecture.
+Proficiency in modern JavaScript, HTML5, CSS3, and front-end application development.
+Experience designing, developing, and integrating RESTful APIs and third-party services.
+Experience working with relational databases, preferably PostgreSQL, including data modeling and query optimization.
+Experience with automated testing frameworks such as RSpec, Minitest, or equivalent technologies.
+Experience with Git, GitHub, collaborative development workflows, and peer code reviews.
+Familiarity with CI/CD pipelines and modern software deployment practices.
+Understanding of secure software development practices, authentication, authorization, and data protection.
+Strong analytical, troubleshooting, and problem-solving skills.
+Excellent written and verbal communication skills, including the ability to communicate technical concepts to nontechnical stakeholders.
+Ability to work independently and collaboratively within a multidisciplinary Agile development team.
+Preferred Qualifications
+Experience with Ember.js and modern JavaScript application architecture.
+Experience with Vite and modern front-end build tools, including integration with Ruby on Rails applications.
+Experience with Lit, Web Components, TypeScript, and reusable component libraries.
+Experience developing partner-facing platforms, developer portals, onboarding workflows, or self-service integration tools.
+Experience implementing or integrating identity and access management solutions.
+Knowledge of SAML 2.0, OAuth 2.0, OpenID Connect, single sign-on (SSO), and federated identity management.
+Experience with Amazon Web Services (AWS), Docker, and cloud-native application development.
+Experience with GitHub Actions and automated deployment pipelines.
+Familiarity with Storybook, Vitest, Jest, Cypress, or other modern front-end testing tools.
+Knowledge of WCAG accessibility standards, Section 508 compliance, and accessible application development.
+Experience modernizing legacy applications and migrating front-end frameworks or build systems.
+Experience contributing to open-source software projects.
+Previous experience supporting federal government agencies or developing software within security-sensitive environments.
+
+Benefits
+Health Insurance
+Paid Time Off
+Dental Insurance
+401k
+
+----------------------------------------------
+Here is my professional experience.
+
+I worked at LaborFirst from 2025-06-01 to 2026-10-01.
+I worked at LCG, INC from 2022-06-01 to 2025-05-01.
+I worked at INHERENT TECHNOLOGIES from 2019-09-01 to 2022-05-01.
+I worked at SILVERADO TECHNOLOGIES from 2015-05-01 to 2019-06-01.
+I worked at MYTEK NETWORK SOLUTIONS from 2012-04-01 to 2015-03-01.
+
+Convert the generated resume above into this Format. Don't change any contents of the above generated resume.
+Technical contents in each experience sentence should be adapted to company duration.
+
+    HTML Strings using <p>, <strong>.
+    <Summary> -
+        No contact information. only summary sentences.
+    <Skills> - 
+        In the Skills section, please include a broader range of relevant skills. Use only technical skills and industry-standard keywords, prefer commonly recognized abbreviations (e.g., CI/CD, ETL, API, SQL, AWS, Azure), and avoid descriptive phrases, soft skills, or explanatory text. Each sentence should has a style - {Broder Name}: {Skills...}.
+    <gen_company> - 
+        Elaborate on my experience, incorporating as many of the extracted keywords as possible.
+    <Job Titles> -
+        Show only one role for the job title for each company. I dont want two closely related roles combined into one job title.
+    <Challenge/Strategy> - 
+        create one <li> challenges/strategy tag for each of all my companies, use <strong> tags
+        
+Output Format.
+    <div id="resume_9226">
+        <div id="gen_summary">
+            one <p> tag
+        </div>
+        <ul id="gen_skill">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="laborfirst">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="lcg, inc">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="inherent technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="silverado technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="mytek network solutions">
+            <li>, <strong> only
+        </ul>
+        <ul id="gen_job_titles_9226">
+            <li class="gen_job_titles" data-id="laborfirst">laborfirst Job Title</li>
+            <li class="gen_job_titles" data-id="lcg, inc">lcg, inc Job Title</li>
+            <li class="gen_job_titles" data-id="inherent technologies">inherent technologies Job Title</li>
+            <li class="gen_job_titles" data-id="silverado technologies">silverado technologies Job Title</li>
+            <li class="gen_job_titles" data-id="mytek network solutions">mytek network solutions Job Title</li>
+        </ul>
+        <ul id="gen_challenge_strategy_9226">
+            <li class="gen_challenge_strategy" data-id="laborfirst"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="lcg, inc"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="inherent technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="silverado technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="mytek network solutions"><strong>Challenge/Strategy: </strong>...</li>
+        </ul>
+    <div>
+
+Dont use ** string. If you did, use <strong> instead. Make it easy to copy.
+

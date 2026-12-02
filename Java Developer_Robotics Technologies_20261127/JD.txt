@@ -1,0 +1,84 @@
+Java Developer
+Robotics Technologies
+•
+Dallas, TX • Remote
+•
+$78 an hour
+Apply on company site
+
+
+
+Job details
+$78 an hour
+Remote in Dallas, TX
+Full job description
+Job ID:
+
+J56793
+
+Job Title:
+
+Java Developer
+
+Location:
+
+Dallas, TX
+
+Duration:
+
+24 Months + Extension
+
+Domain Exposure:
+
+Pharmaceuticals
+
+Client:
+
+To Be Discussed Later
+
+Employment Type:
+
+W-2, 1099, C2C
+
+Work Authorization:
+
+US Citizen, Green Card, H-1B, OPT-EAD, CPT, Other
+
+
+Job Title: Java Developer
+Location: Dallas, TX(Remote)
+Duration: 24 Months + Extension
+Bill Rate: $78/hour (C2C)
+Job Type: W-2, 1099, C2C
+Client: To Be Discussed Later
+Work Authorization: US Citizen, Green Card, OPT-EAD, CPT, H-1B, H4-EAD, Other
+
+Job Description:
+
+Build POCs for MCP gateways, MCP servers, AI agents, and enterprise tool integrations.
+Design orchestration layers for models, agents, tools, workflows, approvals, retries, and failures.
+Develop secure authentication, authorization, identity propagation, and least-privilege patterns.
+Implement caching, telemetry, tracing, metrics, logging, and AI workflow observability.
+Build reusable APIs, reference implementations, documentation, and standards.
+Partner with architecture, security, product, and engineering teams to move POCs into production.
+Must Have:
+
+5+ years of software engineering experience with distributed systems/platforms.
+Hands-on experience with LLM applications, AI Agents, RAG, or tool-calling.
+Strong skills in Java, Python, TypeScript, or Go.
+Experience with APIs, asynchronous processing, cloud, Kubernetes, and distributed systems.
+Knowledge of authentication, authorization, secrets management, and secure services.
+Experience with observability, logging, metrics, and tracing.
+Nice to Have:
+
+MCP / MCP Gateway / MCP Servers
+Redis / distributed caching
+OpenTelemetry / AI observability
+OAuth 2.0 / OIDC / workload identity / OPA
+Financial services / banking / payments
+Vector databases, embeddings, RAG, and responsible AI
+CI/CD, IaC, automated and performance testing
+
+Equal Opportunity Employer
+
+We are an equal opportunity employer. All aspects of employment including the decision to hire, promote, discipline, or discharge, will be based on merit, competence, performance, and business needs. We do not discriminate on the basis of race, color, religion, marital status, age, national origin, ancestry, physical or mental disability, medical condition, pregnancy, genetic information, gender, sexual orientation, gender identity or expression, national origin, citizenship/ immigration status, veteran status, or any other status protected under federal, state, or local law.

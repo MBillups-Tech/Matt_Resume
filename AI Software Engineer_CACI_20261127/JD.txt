@@ -1,0 +1,246 @@
+AI Software Engineer
+CACI
+•
+Remote
+•
+$82,100 - $172,400 a year
+Apply on company site
+
+
+
+Job details
+$82,100 - $172,400 a year
+Health insurance
+Part-time
+Remote
+Full job description
+Job Title: AI Software Engineer
+Job Category: Information Technology
+Time Type: Part time
+Minimum Clearance Required to Start: Top Secret
+Employee Type: Regular
+Percentage of Travel Required: Up to 10%
+Type of Travel: Local
+* * *
+Join CACI as an AI Engineer driving the rapid modernization of an existing software system through AI-powered development. You'll leverage cutting-edge AI coding tools, spec-driven development practices, and modern software engineering techniques to accelerate application design, development, testing, and deployment. You may also integrate Generative AI and agentic capabilities into the modernized product to deliver intelligent, scalable, and high-impact solutions. If you are passionate about using AI to transform how software is built and what software can do, you want to be part of this team.
+
+
+
+Responsibilities:
+
+AI-Powered Application Development: Leverage AI-assisted development tools such as Claude Code, GitHub Copilot, and other AI coding agents to rapidly design, build, refactor, test, and deploy production-ready applications. Apply spec-driven development approaches to translate business requirements into structured specifications, implementation plans, and AI-generated code.
+Rapid Product Modernization: Modernize an existing commercial software product by accelerating the transformation of legacy components, improving application architecture, enhancing user experiences, and introducing modern technologies. Use AI-powered development practices to reduce delivery timelines while maintaining code quality, security, and maintainability.
+Agentic Software Engineering: Apply agentic coding workflows to automate and accelerate software development activities, including requirements analysis, code generation, refactoring, test creation, debugging, documentation, and code reviews. Establish repeatable development patterns that combine AI-driven execution with human oversight and validation.
+GenAI Implementation: Design, develop, and integrate AI capabilities into the modernized product, including RAG pipelines, conversational AI, intelligent automation, and agentic workflows. Implement solutions using LLM APIs, vector databases, orchestration frameworks, and managed AI services.
+Integration & Operationalization: Integrate LLM APIs, AI services, and modern application components into existing product workflows. Implement responsible AI guardrails, observability, security controls, cost tracking, monitoring, and alerting while troubleshooting complex integration issues.
+Modern Development Practices: Apply spec-driven development, automated testing, CI/CD, and agile engineering practices to accelerate delivery. Use AI to generate and validate code, develop unit and integration tests, maintain technical documentation, and improve development efficiency without compromising engineering standards.
+Reusable Engineering Patterns: Develop reusable specifications, AI coding instructions, application templates, components, and implementation patterns to streamline development. Continuously refine AI-assisted engineering workflows based on practical experience and emerging capabilities.
+Quality & Operational Validation: Ensure AI-generated and human-developed code meets established functional, performance, security, and reliability requirements. Conduct code reviews, validate generated outputs, and establish repeatable quality assurance practices to support production readiness.
+Continuous Learning: Stay current with advancements in AI-powered software development, coding agents, agentic engineering frameworks, and GenAI technologies. Experiment with emerging tools and methodologies, assess their applicability to product modernization, and share learnings through demonstrations, documentation, and technical discussions.
+
+Qualifications:
+
+Required:
+
+Bachelor’s Degree. Will consider experience in lieu of education
+5-7 years of professional software development experience
+2 or more years of demonstrated JavaScript/Angular proficiency; demonstrated ability to build, modernize, and maintain production applications using modern development practices
+Experience using version control (Git), and collaborative engineering workflows.
+1 or more years of professional experience utilizing Claude code and LLM models
+Willing and able to obtain a DoD Security clearance
+Desired:
+
+Experience with advanced Claude Code capabilities
+Experience building and operating agentic AI systems using frameworks such as Agno, LangGraph, CrewAI, or OpenAI Agents SDK, with hands-on use of LLM observability platforms (LangFuse, LangSmith, Weights & Biases), vector database technologies (Chroma, Weaviate, pgvector, Pinecone), guardrails implementation, and structured output patterns.
+AWS experience, particularly with AWS Bedrock and GovCloud environments; Azure experience with Azure OpenAI Service
+JavaScript/TypeScript/Python proficiency across frontend and backend development
+Experience leveraging AI to generate automated tests, perform code analysis, identify vulnerabilities, and validate application functionality.
+-
+
+What You Can Expect:
+
+A culture of integrity.
+
+At CACI, we place character and innovation at the center of everything we do. As a valued team member, you’ll be part of a high-performing group dedicated to our customer’s missions and driven by a higher purpose – to ensure the safety of our nation.
+
+An environment of trust.
+
+CACI values the unique contributions that every employee brings to our company and our customers - every day. You’ll have the autonomy to take the time you need through a unique flexible time off benefit and have access to robust learning resources to make your ambitions a reality.
+
+A focus on continuous growth.
+
+Together, we will advance our nation's most critical missions, build on our lengthy track record of business success, and find opportunities to break new ground — in your career and in our legacy.
+
+
+
+Pay Range :
+
+There are a host of factors that can influence final salary including, but not limited to, geographic location, Federal Government contract labor categories and contract wage rates, relevant prior work experience, specific skills and competencies, education, and certifications. Our employees value the flexibility at CACI that allows them to balance quality work and their personal lives. We offer competitive compensation, benefits and learning and development opportunities. Our broad and competitive mix of benefits options is designed to support and protect employees and their families. At CACI, you will receive comprehensive benefits such as; healthcare, wellness, financial, retirement, family support, continuing education, and time off benefits.
+
+Since this position can be worked in more than one location, the range shown is the national average for the position.
+
+The proposed salary range for this position is:
+
+$82,100-$172,400
+CACI is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, pregnancy, sexual orientation, age, national origin, disability, status as a protected veteran, or any other protected characteristic.----------------------------------------------
+Here is basic information you should use.
+Name: Matthew Billups
+Email: mbillups982@gmail.com
+Phone: +17377101427
+Address: Phoenix, AZ
+University: Fort Lewis College - Bachelor of Computer Science and Information Systems
+
+----------------------------------------------
+Here is the Job Description.
+
+AI Software Engineer
+CACI
+•
+Remote
+•
+$82,100 - $172,400 a year
+Apply on company site
+
+
+
+Job details
+$82,100 - $172,400 a year
+Health insurance
+Part-time
+Remote
+Full job description
+Job Title: AI Software Engineer
+Job Category: Information Technology
+Time Type: Part time
+Minimum Clearance Required to Start: Top Secret
+Employee Type: Regular
+Percentage of Travel Required: Up to 10%
+Type of Travel: Local
+* * *
+Join CACI as an AI Engineer driving the rapid modernization of an existing software system through AI-powered development. You'll leverage cutting-edge AI coding tools, spec-driven development practices, and modern software engineering techniques to accelerate application design, development, testing, and deployment. You may also integrate Generative AI and agentic capabilities into the modernized product to deliver intelligent, scalable, and high-impact solutions. If you are passionate about using AI to transform how software is built and what software can do, you want to be part of this team.
+
+
+
+Responsibilities:
+
+AI-Powered Application Development: Leverage AI-assisted development tools such as Claude Code, GitHub Copilot, and other AI coding agents to rapidly design, build, refactor, test, and deploy production-ready applications. Apply spec-driven development approaches to translate business requirements into structured specifications, implementation plans, and AI-generated code.
+Rapid Product Modernization: Modernize an existing commercial software product by accelerating the transformation of legacy components, improving application architecture, enhancing user experiences, and introducing modern technologies. Use AI-powered development practices to reduce delivery timelines while maintaining code quality, security, and maintainability.
+Agentic Software Engineering: Apply agentic coding workflows to automate and accelerate software development activities, including requirements analysis, code generation, refactoring, test creation, debugging, documentation, and code reviews. Establish repeatable development patterns that combine AI-driven execution with human oversight and validation.
+GenAI Implementation: Design, develop, and integrate AI capabilities into the modernized product, including RAG pipelines, conversational AI, intelligent automation, and agentic workflows. Implement solutions using LLM APIs, vector databases, orchestration frameworks, and managed AI services.
+Integration & Operationalization: Integrate LLM APIs, AI services, and modern application components into existing product workflows. Implement responsible AI guardrails, observability, security controls, cost tracking, monitoring, and alerting while troubleshooting complex integration issues.
+Modern Development Practices: Apply spec-driven development, automated testing, CI/CD, and agile engineering practices to accelerate delivery. Use AI to generate and validate code, develop unit and integration tests, maintain technical documentation, and improve development efficiency without compromising engineering standards.
+Reusable Engineering Patterns: Develop reusable specifications, AI coding instructions, application templates, components, and implementation patterns to streamline development. Continuously refine AI-assisted engineering workflows based on practical experience and emerging capabilities.
+Quality & Operational Validation: Ensure AI-generated and human-developed code meets established functional, performance, security, and reliability requirements. Conduct code reviews, validate generated outputs, and establish repeatable quality assurance practices to support production readiness.
+Continuous Learning: Stay current with advancements in AI-powered software development, coding agents, agentic engineering frameworks, and GenAI technologies. Experiment with emerging tools and methodologies, assess their applicability to product modernization, and share learnings through demonstrations, documentation, and technical discussions.
+
+Qualifications:
+
+Required:
+
+Bachelor’s Degree. Will consider experience in lieu of education
+5-7 years of professional software development experience
+2 or more years of demonstrated JavaScript/Angular proficiency; demonstrated ability to build, modernize, and maintain production applications using modern development practices
+Experience using version control (Git), and collaborative engineering workflows.
+1 or more years of professional experience utilizing Claude code and LLM models
+Willing and able to obtain a DoD Security clearance
+Desired:
+
+Experience with advanced Claude Code capabilities
+Experience building and operating agentic AI systems using frameworks such as Agno, LangGraph, CrewAI, or OpenAI Agents SDK, with hands-on use of LLM observability platforms (LangFuse, LangSmith, Weights & Biases), vector database technologies (Chroma, Weaviate, pgvector, Pinecone), guardrails implementation, and structured output patterns.
+AWS experience, particularly with AWS Bedrock and GovCloud environments; Azure experience with Azure OpenAI Service
+JavaScript/TypeScript/Python proficiency across frontend and backend development
+Experience leveraging AI to generate automated tests, perform code analysis, identify vulnerabilities, and validate application functionality.
+-
+
+What You Can Expect:
+
+A culture of integrity.
+
+At CACI, we place character and innovation at the center of everything we do. As a valued team member, you’ll be part of a high-performing group dedicated to our customer’s missions and driven by a higher purpose – to ensure the safety of our nation.
+
+An environment of trust.
+
+CACI values the unique contributions that every employee brings to our company and our customers - every day. You’ll have the autonomy to take the time you need through a unique flexible time off benefit and have access to robust learning resources to make your ambitions a reality.
+
+A focus on continuous growth.
+
+Together, we will advance our nation's most critical missions, build on our lengthy track record of business success, and find opportunities to break new ground — in your career and in our legacy.
+
+
+
+Pay Range :
+
+There are a host of factors that can influence final salary including, but not limited to, geographic location, Federal Government contract labor categories and contract wage rates, relevant prior work experience, specific skills and competencies, education, and certifications. Our employees value the flexibility at CACI that allows them to balance quality work and their personal lives. We offer competitive compensation, benefits and learning and development opportunities. Our broad and competitive mix of benefits options is designed to support and protect employees and their families. At CACI, you will receive comprehensive benefits such as; healthcare, wellness, financial, retirement, family support, continuing education, and time off benefits.
+
+Since this position can be worked in more than one location, the range shown is the national average for the position.
+
+The proposed salary range for this position is:
+
+$82,100-$172,400
+CACI is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, pregnancy, sexual orientation, age, national origin, disability, status as a protected veteran, or any other protected characteristic.
+
+----------------------------------------------
+Here is my professional experience.
+
+I worked at LaborFirst from 2025-06-01 to 2026-10-01.
+I worked at LCG, INC from 2022-06-01 to 2025-05-01.
+I worked at INHERENT TECHNOLOGIES from 2019-09-01 to 2022-05-01.
+I worked at SILVERADO TECHNOLOGIES from 2015-05-01 to 2019-06-01.
+I worked at MYTEK NETWORK SOLUTIONS from 2012-04-01 to 2015-03-01.
+
+Convert the generated resume above into this Format. Don't change any contents of the above generated resume.
+Technical contents in each experience sentence should be adapted to company duration.
+
+    HTML Strings using <p>, <strong>.
+    <Summary> -
+        No contact information. only summary sentences.
+    <Skills> - 
+        In the Skills section, please include a broader range of relevant skills. Use only technical skills and industry-standard keywords, prefer commonly recognized abbreviations (e.g., CI/CD, ETL, API, SQL, AWS, Azure), and avoid descriptive phrases, soft skills, or explanatory text. Each sentence should has a style - {Broder Name}: {Skills...}.
+    <gen_company> - 
+        Elaborate on my experience, incorporating as many of the extracted keywords as possible.
+    <Job Titles> -
+        Show only one role for the job title for each company. I dont want two closely related roles combined into one job title.
+    <Challenge/Strategy> - 
+        create one <li> challenges/strategy tag for each of all my companies, use <strong> tags
+        
+Output Format.
+    <div id="resume_9226">
+        <div id="gen_summary">
+            one <p> tag
+        </div>
+        <ul id="gen_skill">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="laborfirst">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="lcg, inc">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="inherent technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="silverado technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="mytek network solutions">
+            <li>, <strong> only
+        </ul>
+        <ul id="gen_job_titles_9226">
+            <li class="gen_job_titles" data-id="laborfirst">laborfirst Job Title</li>
+            <li class="gen_job_titles" data-id="lcg, inc">lcg, inc Job Title</li>
+            <li class="gen_job_titles" data-id="inherent technologies">inherent technologies Job Title</li>
+            <li class="gen_job_titles" data-id="silverado technologies">silverado technologies Job Title</li>
+            <li class="gen_job_titles" data-id="mytek network solutions">mytek network solutions Job Title</li>
+        </ul>
+        <ul id="gen_challenge_strategy_9226">
+            <li class="gen_challenge_strategy" data-id="laborfirst"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="lcg, inc"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="inherent technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="silverado technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="mytek network solutions"><strong>Challenge/Strategy: </strong>...</li>
+        </ul>
+    <div>
+
+Dont use ** string. If you did, use <strong> instead. Make it easy to copy.
+

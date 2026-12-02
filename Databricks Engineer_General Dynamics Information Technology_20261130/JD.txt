@@ -1,0 +1,164 @@
+Databricks Engineer
+General Dynamics Information Technology
+•
+Remote
+•
+$129,813 - $172,500 a year
+Apply on company site
+
+
+
+Job details
+$129,813 - $172,500 a year
+401(k) matching, Paid time off, Internal mobility program
+Remote
+Full job description
+Clearance Level
+None
+Category
+IT Infrastructure and Operations
+Location
+Remote, Working from the USA
+Key Skills For Success
+Databricks Administration
+
+Databricks SQL
+
+Databricks Unified Data Analytics Platform
+
+Databricks Unity Catalog
+
+Data Engineering
+
+REQ#: RQ232161
+Public Trust: NACI (T1)
+Requisition Type: Regular
+Your Impact
+Own your opportunity to be on the frontlines of health innovation. Deliver for America’s health agency missions and enhance lives for hundreds of millions every day.
+
+Job Description
+GDIT is seeking an experienced Databricks Engineer to design, implement, and support our Databricks-based data platform. The ideal candidate will have a strong background in data engineering, cloud-based infrastructures, and distributed computing, and will collaborate closely with data scientists, analysts, and business stakeholders to deliver reliable, scalable data solutions.
+
+
+
+
+HOW A DATABRICKS ENGINEER WILL MAKE AN IMPACT:
+
+
+
+
+
+Design, implement, and support the Databricks platform, encompassing technical and functional aspects including high availability, performance, scalability, and manageability.
+Build and maintain robust Extract, Transform, Load (ETL) processes for data integration and transformation from multiple source systems.
+Develop and operate data pipelines, proactively monitoring performance, identifying issues, and implementing solutions to ensure reliable data processing.
+Implement data transformation algorithms and techniques to support various use cases, including analytics, reporting, and machine learning workloads.
+Collaborate with data scientists, analysts, and business users to understand requirements and deliver high-quality, fit-for-purpose data solutions.
+Define and enforce data engineering standards and best practices for Databricks, Spark, and ETL development.
+Optimize Databricks jobs and Spark queries for performance and cost efficiency.
+Ensure the Databricks platform is operated in a secure manner: apply security patches, manage access controls, and address identified vulnerabilities promptly.
+Participate in solution design reviews and contribute to overall data architecture, including data lakes, warehouses, and streaming solutions.
+Create and maintain technical documentation, including data pipeline designs, runbooks, and operational procedures.
+Support production operations, including troubleshooting, root-cause analysis, and continuous improvement of reliability and observability.
+
+
+WHAT YOU'LL NEED TO SUCCEED:
+
+
+
+
+Bachelor’s degree in Computer Science, Information Systems, Engineering, or related field; or equivalent practical experience.
+Strong hands-on experience with Databricks, including workspace management, clusters, notebooks, jobs, integration with cloud storage and services, and Python and R development and package management.
+Some hands-on experience designing, administering, and optimizing Snowflake preferred, including performance tuning, security models, cost governance, data sharing, and SnowSQL.
+Demonstrated ability to architect and support data pipelines and advanced analytics solutions leveraging Databricks in cloud environments; experience with Parquet and Iceberg preferred.
+Solid experience in data engineering, including the design and implementation of ETL/ELT pipelines.
+Proficiency with Apache Spark for large-scale data processing and transformation.
+Strong SQL skills for data querying, modeling, and performance tuning.
+Experience with either PySpark or Scala for building data pipelines and transformations.
+Familiarity with at least one major cloud provider (Azure, AWS, or GCP) and related data services (e.g., ADLS/S3, Synapse/Redshift/BigQuery).
+Experience with version control systems (e.g., Git) and CI/CD practices for data engineering and analytics solutions.
+Demonstrated ability to diagnose and resolve performance, reliability, and scalability issues in data processing environments.
+Strong presentation and communication skills, with ability to articulate complex technical concepts to both senior leadership/customers and engineering teams.
+
+
+
+DESIRED SKILLS AND ABILITIES:
+
+
+
+
+
+At least 5 years of experience with Databricks various middleware technologies such as application servers, message queues, and CI/CD pipelines.
+Strong knowledge of Databricks architecture, tools, governance, and best practices.
+Experience with data analytics, data warehousing, data engineering, and orchestration of ETL/ELT jobs.
+Exposure to cloud-based infrastructure, including networking, security, and identity/access management concepts.
+Proficiency in using Apache Spark for batch and streaming workloads.
+Experience with SQL and/or PySpark for data querying and transformation in production environments.
+Exposure to Linux administration, including scripting and basic system troubleshooting.
+Strong analytical and problem-solving skills with keen attention to detail.
+Solid understanding of Agile development methodologies and principles (Scrum, Kanban, etc.).
+Strong interpersonal and communication skills, with the ability to collaborate across cross-functional teams and present technical concepts to non-technical stakeholders.
+Experience with data cataloging, lineage, and governance tools is a plus.
+Familiarity with ML pipelines on Databricks (MLflow, feature stores) is a plus.
+Demonstrated ability to architect and support data pipelines and advanced analytics solutions leveraging Snowflake in cloud environments preferred.
+
+
+Preferred Databricks Certifications, including but not limited to:
+
+
+
+
+Databricks Solutions Architect Champion
+Databricks Certified Data Engineer Professional
+Databricks Certified Machine Learning Professional
+Databricks Associate Developer for Apache Spark
+Databricks Lakehouse Fundamentals
+Databricks Generative AI Fundamentals
+
+Preferred Snowflake Certifications
+
+
+
+
+Snowflake SnowPro Core Certification
+Snowflake SnowPro Advanced: Architect
+Snowflake SnowPro Advanced: Data Engineer
+Snowflake SnowPro Advanced: Administrator
+
+
+GDIT IS YOUR PLACE:
+
+
+
+
+At GDIT, the mission is our purpose, and our people are at the center of everything we do.
+Growth: AI-powered career tool that identifies career steps and learning opportunities
+Support: An internal mobility team focused on helping you achieve your career goals
+Rewards: Comprehensive benefits and wellness packages, 401K with company match, and competitive pay and paid time off
+Flexibility: Full-flex work week to own your priorities at work and at home
+Community: Award-winning culture of innovation and a military-friendly workplace
+
+
+OWN YOUR OPPORTUNITY
+Explore a career in data science and engineering at GDIT and you’ll find endless opportunities to grow alongside colleagues who share your determination for solving complex data challenges.
+
+Work Requirements
+Years of Experience
+10 + years of related experience
+
+may vary based on technical training, certification(s), or degree
+Certification
+Travel Required
+Less than 10%
+
+Salary and Benefit Information
+The likely salary range for this position is $129,813 - $172,500. This is not, however, a guarantee of compensation or salary. Rather, salary will be set based on experience, geographic location and possibly contractual requirements and could fall outside of this range.
+
+Our Identity Verification Process
+As part of the hiring process, we will ask you to complete an identity verification process that leverages advanced biometrics and artificial intelligence to ensure authenticity and protect against identity fraud. You are expected to be on camera during virtual interviews. We reserve the right to take your picture to verify your identity and prevent fraud. By proceeding, you authorize the collection, processing, and use of your biometric data for identity verification and security purposes.
+
+About Our Work
+We are GDIT. A global technology and professional services company that delivers technology solutions and mission services to every major agency across the U.S. government, defense and intelligence community. Our 26,000 experts extract the power of technology to create immediate value and deliver solutions at the edge of innovation. We operate across 50+ countries worldwide, offering leading mission-ready capabilities in AI and super intelligence, cloud, cyber and software development.
+
+Join our Talent Community to stay up to date on our career opportunities and events at gdit.com/tc.
+
+Equal Opportunity Employer / Individuals with Disabilities / Protected Veterans

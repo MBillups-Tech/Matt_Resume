@@ -1,0 +1,266 @@
+Tech Lead/Software Engineer III - PDC
+Kapitus
+•
+Arlington, VA • Remote
+•
+$117,800 - $189,000 a year
+Apply with Indeed
+
+
+
+Job details
+$117,800 - $189,000 a year
+Tuition reimbursement, Paid parental leave, 401(k), Health insurance, Employee discount, Vision insurance, Dental insurance, Flexible spending account
+
+Show 3 more
+Remote in Arlington, VA
+Full job description
+Attention: Kapitus is aware that individuals posing as recruiters may be communicating with job seekers about supposed positions with Kapitus. Kapitus has received reports that the content and method of communication can vary, but messages may contain requests for payment (e.g., fees for equipment or training) and/or for sensitive financial information.
+
+Kapitus will never ask a candidate for employment for payment or financial information during the initial application or interview process. All open positions are posted in location specific employment portals available at www.kapitus.com/careers All legitimate Kapitus job postings on employment sites will direct candidates to complete an application through these portals before completion of the hiring process.
+
+Candidates with additional questions or concerns regarding any recruiting communications or Kapitus' recruiting process in general should email recruiting@kapitus.com
+
+
+As a Tech Lead/Software Engineer III at Kapitus, you will be responsible for leading a dynamic service development team with the design, development, and implementation of scalable and efficient cloud native services in alignment with Kapitus business goals. Your contributions will empower Kapitus to continue helping small business owners find lending options so they can make payroll during tough times, scale to meet market demands, and make large purchases to scale their operations.
+
+The ideal candidate would have deep expertise in PHP, CakePHP and legacy application architecture, and experience maintaining, troubleshooting, and modernizing older PHP applications (PHP 5.6), & leading major framework and PHP version upgrades. This individual must demonstrate strong technical ownership, architectural expertise, and independent problem solving skills, serving as the primary technical owner of a mission-critical enterprise platform while providing reliable support during US business hours and driving its long-term stability, performance, and modernization.
+
+What you will do:
+
+Lead Service Development:
+
+Take ownership of the end-to-end service development lifecycle, from conceptualization to deployment, ensuring high-quality deliverables within specified timelines.
+Architectural Design:
+
+Collaborate with product and business stakeholders to design scalable and resilient service architectures that meet business requirements while adhering to best practices and industry standards.
+Technical Leadership:
+
+Provide guidance and mentorship to a team of developers, fostering a culture of innovation, collaboration, and continuous improvement.
+Code Review and Quality Assurance:
+
+Conduct thorough code reviews to ensure adherence to coding standards, performance optimization, and maintainability. Implement robust testing strategies to uphold product quality.
+AWS Expertise:
+
+Utilize your extensive experience with AWS services to architect, deploy, and maintain cloud-based solutions, leveraging services such as ECS, S3, Lambda, and others as appropriate.
+Financial Industry Integration:
+
+Apply your understanding of financial industry requirements to tailor solutions that address integration needs and comply with regulatory standards.
+Build a deep understanding of our current infrastructure and identify improvements to keep Kapitus on the forefront of FinTech
+Agile Methodologies:
+
+Drive agile development practices within the team, including sprint planning, daily stand-ups, backlog grooming, and retrospectives, to ensure efficient delivery and continuous improvement.
+Collaboration and Communication:
+
+Work closely with cross-functional teams, including product management, QA, and operations, to ensure alignment of development efforts with overall business objectives.
+What we're looking for:
+Bachelor or Master's degree in computer science.
+Minimum of 6+ years of experience in software development as tech lead or senior/staff developer, with a focus on backend service development.
+Strong proficiency in AWS cloud services development and infrastructure management.
+Experience with relational databases (MSSQL and MySQL) and NoSQL DB.
+Proven experience in designing and architecting scalable, high-performance systems.
+Experience in the financial industry is highly preferred.
+Experience with PHP is highly preferred.
+In-depth understanding of agile methodologies and experience leading agile teams.
+Excellent communication and interpersonal skills, with the ability to collaborate effectively with diverse teams.
+Strong problem-solving skills and attention to detail.
+Ability to thrive in a fast-paced, dynamic environment and adapt to changing priorities.
+Kapitus Total Rewards Package Includes:
+
+Competitive Base Salary Range of $117,800-$189,000. Kapitus is providing this as a good faith salary range to comply with applicable law. The applicant's final salary will depend on a number of factors including the applicant's geographic location, skills, and experience.
+Annual Incentive Compensation Eligibility – Up to 10% annually
+Health Insurance: Comprehensive medical, dental, and employer-paid vision plans through UnitedHealthcare (UHC), with various coverage levels available to meet the needs of our employees and their families. Additional perks through UHC include: Sweat Equity, free subscription to the Calm App, UHC rewards, Real Appeal, and Quit For Life.
+Flexible Spending Account: Set aside pre-tax dollars from your paycheck to pay for qualified out-of-pocket medical, dental, vision, pharmacy or dependent care expenses.
+Lifestyle Spending Account: Employer sponsored post-tax benefits that allow reimbursement for expenses related to physical, mental and financial well-being.
+100% Company Paid Insurances: Kapitus fully covers the cost of basic short-term and long-term disability insurance, as well as vision insurance, ensuring our employees have comprehensive protection without any personal expense.
+Voluntary Insurance: Supplemental life insurance as well as enhanced short- and long-term disability coverage are available through Mutual of Omaha, providing additional security for our employees. Additionally, Colonial Accident and Hospitalization insurances are also available, offering further protection against unforeseen events.
+Paid Maternity and Parental Leave: Beyond state-mandated leave policies, Kapitus provides company-paid maternity and parental leave, supporting our employees during important family milestones.
+Commuter Benefits: We offer pre-tax benefits on parking and commuter expenses to cover travel to and from work.
+LifeBalance Program: Enhance your lifestyle with our LifeBalance membership, which offers discounts on outdoor activities, the arts, health, and fitness. Additional benefits include:
+Pet and car insurance discounts.
+Financial services such as LegalShield.
+Relaxation and stress management tools.
+Plum Benefits Discount Program: Access exclusive discounts on shows, travel, car rentals, and more, enriching your personal and family life.
+Tuition Reimbursement: Pursue further education with up to $5,000 annually in tuition reimbursement, plus opportunities to attend relevant conferences and career development events. Managed through our LSA plan, Kapitus Academy.
+Travel Reimbursement: We also offer travel reimbursement for all work-related travel, supporting your involvement in career and personal development activities.
+Paid Time Off and Sick Time.
+Retirement Benefits: Our 401K plan is managed through Fidelity. To support your long-term financial goals, the company provides a 25% match on your contributions, up to 6% of your annual salary.
+
+About Kapitus:
+
+Kapitus is one of the most reliable and respected names in small business financing. As both a direct lender and a marketplace built with a trusted network of lending partners, we can provide small businesses with the financing they need when, and how it is needed. We have spent our entire existence building a culture that makes us excited to come to work in the morning. Our company is fast paced, teammates need to be self-directed and have an internal motivation to do the right thing, even when the right thing takes a lot of hard work. We show our teammates our appreciation by offering great benefits, competitive pay and solid opportunity for growth.
+
+Company Mission: At Kapitus, our mission is to help small business owners grow their organizations by providing tailored, transparent, and ethical financing solutions. We invest in every business owner's story and we are dedicated to building lasting relationships to champion their goals. We promise to keep the best interests of our clients at the center of the financing process by operating with transparency, fairness, and integrity.
+
+Consideration will be given to qualified remote candidates residing in states where Kapitus and/or one of its subsidiaries has an established physical presence.----------------------------------------------
+Here is basic information you should use.
+Name: Matthew Billups
+Email: mbillups982@gmail.com
+Phone: +17377101427
+Address: Phoenix, AZ
+University: Fort Lewis College - Bachelor of Computer Science and Information Systems
+
+----------------------------------------------
+Here is the Job Description.
+
+Tech Lead/Software Engineer III - PDC
+Kapitus
+•
+Arlington, VA • Remote
+•
+$117,800 - $189,000 a year
+Apply with Indeed
+
+
+
+Job details
+$117,800 - $189,000 a year
+Tuition reimbursement, Paid parental leave, 401(k), Health insurance, Employee discount, Vision insurance, Dental insurance, Flexible spending account
+
+Show 3 more
+Remote in Arlington, VA
+Full job description
+Attention: Kapitus is aware that individuals posing as recruiters may be communicating with job seekers about supposed positions with Kapitus. Kapitus has received reports that the content and method of communication can vary, but messages may contain requests for payment (e.g., fees for equipment or training) and/or for sensitive financial information.
+
+Kapitus will never ask a candidate for employment for payment or financial information during the initial application or interview process. All open positions are posted in location specific employment portals available at www.kapitus.com/careers All legitimate Kapitus job postings on employment sites will direct candidates to complete an application through these portals before completion of the hiring process.
+
+Candidates with additional questions or concerns regarding any recruiting communications or Kapitus' recruiting process in general should email recruiting@kapitus.com
+
+
+As a Tech Lead/Software Engineer III at Kapitus, you will be responsible for leading a dynamic service development team with the design, development, and implementation of scalable and efficient cloud native services in alignment with Kapitus business goals. Your contributions will empower Kapitus to continue helping small business owners find lending options so they can make payroll during tough times, scale to meet market demands, and make large purchases to scale their operations.
+
+The ideal candidate would have deep expertise in PHP, CakePHP and legacy application architecture, and experience maintaining, troubleshooting, and modernizing older PHP applications (PHP 5.6), & leading major framework and PHP version upgrades. This individual must demonstrate strong technical ownership, architectural expertise, and independent problem solving skills, serving as the primary technical owner of a mission-critical enterprise platform while providing reliable support during US business hours and driving its long-term stability, performance, and modernization.
+
+What you will do:
+
+Lead Service Development:
+
+Take ownership of the end-to-end service development lifecycle, from conceptualization to deployment, ensuring high-quality deliverables within specified timelines.
+Architectural Design:
+
+Collaborate with product and business stakeholders to design scalable and resilient service architectures that meet business requirements while adhering to best practices and industry standards.
+Technical Leadership:
+
+Provide guidance and mentorship to a team of developers, fostering a culture of innovation, collaboration, and continuous improvement.
+Code Review and Quality Assurance:
+
+Conduct thorough code reviews to ensure adherence to coding standards, performance optimization, and maintainability. Implement robust testing strategies to uphold product quality.
+AWS Expertise:
+
+Utilize your extensive experience with AWS services to architect, deploy, and maintain cloud-based solutions, leveraging services such as ECS, S3, Lambda, and others as appropriate.
+Financial Industry Integration:
+
+Apply your understanding of financial industry requirements to tailor solutions that address integration needs and comply with regulatory standards.
+Build a deep understanding of our current infrastructure and identify improvements to keep Kapitus on the forefront of FinTech
+Agile Methodologies:
+
+Drive agile development practices within the team, including sprint planning, daily stand-ups, backlog grooming, and retrospectives, to ensure efficient delivery and continuous improvement.
+Collaboration and Communication:
+
+Work closely with cross-functional teams, including product management, QA, and operations, to ensure alignment of development efforts with overall business objectives.
+What we're looking for:
+Bachelor or Master's degree in computer science.
+Minimum of 6+ years of experience in software development as tech lead or senior/staff developer, with a focus on backend service development.
+Strong proficiency in AWS cloud services development and infrastructure management.
+Experience with relational databases (MSSQL and MySQL) and NoSQL DB.
+Proven experience in designing and architecting scalable, high-performance systems.
+Experience in the financial industry is highly preferred.
+Experience with PHP is highly preferred.
+In-depth understanding of agile methodologies and experience leading agile teams.
+Excellent communication and interpersonal skills, with the ability to collaborate effectively with diverse teams.
+Strong problem-solving skills and attention to detail.
+Ability to thrive in a fast-paced, dynamic environment and adapt to changing priorities.
+Kapitus Total Rewards Package Includes:
+
+Competitive Base Salary Range of $117,800-$189,000. Kapitus is providing this as a good faith salary range to comply with applicable law. The applicant's final salary will depend on a number of factors including the applicant's geographic location, skills, and experience.
+Annual Incentive Compensation Eligibility – Up to 10% annually
+Health Insurance: Comprehensive medical, dental, and employer-paid vision plans through UnitedHealthcare (UHC), with various coverage levels available to meet the needs of our employees and their families. Additional perks through UHC include: Sweat Equity, free subscription to the Calm App, UHC rewards, Real Appeal, and Quit For Life.
+Flexible Spending Account: Set aside pre-tax dollars from your paycheck to pay for qualified out-of-pocket medical, dental, vision, pharmacy or dependent care expenses.
+Lifestyle Spending Account: Employer sponsored post-tax benefits that allow reimbursement for expenses related to physical, mental and financial well-being.
+100% Company Paid Insurances: Kapitus fully covers the cost of basic short-term and long-term disability insurance, as well as vision insurance, ensuring our employees have comprehensive protection without any personal expense.
+Voluntary Insurance: Supplemental life insurance as well as enhanced short- and long-term disability coverage are available through Mutual of Omaha, providing additional security for our employees. Additionally, Colonial Accident and Hospitalization insurances are also available, offering further protection against unforeseen events.
+Paid Maternity and Parental Leave: Beyond state-mandated leave policies, Kapitus provides company-paid maternity and parental leave, supporting our employees during important family milestones.
+Commuter Benefits: We offer pre-tax benefits on parking and commuter expenses to cover travel to and from work.
+LifeBalance Program: Enhance your lifestyle with our LifeBalance membership, which offers discounts on outdoor activities, the arts, health, and fitness. Additional benefits include:
+Pet and car insurance discounts.
+Financial services such as LegalShield.
+Relaxation and stress management tools.
+Plum Benefits Discount Program: Access exclusive discounts on shows, travel, car rentals, and more, enriching your personal and family life.
+Tuition Reimbursement: Pursue further education with up to $5,000 annually in tuition reimbursement, plus opportunities to attend relevant conferences and career development events. Managed through our LSA plan, Kapitus Academy.
+Travel Reimbursement: We also offer travel reimbursement for all work-related travel, supporting your involvement in career and personal development activities.
+Paid Time Off and Sick Time.
+Retirement Benefits: Our 401K plan is managed through Fidelity. To support your long-term financial goals, the company provides a 25% match on your contributions, up to 6% of your annual salary.
+
+About Kapitus:
+
+Kapitus is one of the most reliable and respected names in small business financing. As both a direct lender and a marketplace built with a trusted network of lending partners, we can provide small businesses with the financing they need when, and how it is needed. We have spent our entire existence building a culture that makes us excited to come to work in the morning. Our company is fast paced, teammates need to be self-directed and have an internal motivation to do the right thing, even when the right thing takes a lot of hard work. We show our teammates our appreciation by offering great benefits, competitive pay and solid opportunity for growth.
+
+Company Mission: At Kapitus, our mission is to help small business owners grow their organizations by providing tailored, transparent, and ethical financing solutions. We invest in every business owner's story and we are dedicated to building lasting relationships to champion their goals. We promise to keep the best interests of our clients at the center of the financing process by operating with transparency, fairness, and integrity.
+
+Consideration will be given to qualified remote candidates residing in states where Kapitus and/or one of its subsidiaries has an established physical presence.
+
+----------------------------------------------
+Here is my professional experience.
+
+I worked at LaborFirst from 2025-06-01 to 2026-10-01.
+I worked at LCG, INC from 2022-06-01 to 2025-05-01.
+I worked at INHERENT TECHNOLOGIES from 2019-09-01 to 2022-05-01.
+I worked at SILVERADO TECHNOLOGIES from 2015-05-01 to 2019-06-01.
+I worked at MYTEK NETWORK SOLUTIONS from 2012-04-01 to 2015-03-01.
+
+Convert the generated resume above into this Format. Don't change any contents of the above generated resume.
+Technical contents in each experience sentence should be adapted to company duration.
+
+    HTML Strings using <p>, <strong>.
+    <Summary> -
+        No contact information. only summary sentences.
+    <Skills> - 
+        In the Skills section, please include a broader range of relevant skills. Use only technical skills and industry-standard keywords, prefer commonly recognized abbreviations (e.g., CI/CD, ETL, API, SQL, AWS, Azure), and avoid descriptive phrases, soft skills, or explanatory text. Each sentence should has a style - {Broder Name}: {Skills...}.
+    <gen_company> - 
+        Elaborate on my experience, incorporating as many of the extracted keywords as possible.
+    <Job Titles> -
+        Show only one role for the job title for each company. I dont want two closely related roles combined into one job title.
+    <Challenge/Strategy> - 
+        create one <li> challenges/strategy tag for each of all my companies, use <strong> tags
+        
+Output Format.
+    <div id="resume_9226">
+        <div id="gen_summary">
+            one <p> tag
+        </div>
+        <ul id="gen_skill">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="laborfirst">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="lcg, inc">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="inherent technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="silverado technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="mytek network solutions">
+            <li>, <strong> only
+        </ul>
+        <ul id="gen_job_titles_9226">
+            <li class="gen_job_titles" data-id="laborfirst">laborfirst Job Title</li>
+            <li class="gen_job_titles" data-id="lcg, inc">lcg, inc Job Title</li>
+            <li class="gen_job_titles" data-id="inherent technologies">inherent technologies Job Title</li>
+            <li class="gen_job_titles" data-id="silverado technologies">silverado technologies Job Title</li>
+            <li class="gen_job_titles" data-id="mytek network solutions">mytek network solutions Job Title</li>
+        </ul>
+        <ul id="gen_challenge_strategy_9226">
+            <li class="gen_challenge_strategy" data-id="laborfirst"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="lcg, inc"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="inherent technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="silverado technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="mytek network solutions"><strong>Challenge/Strategy: </strong>...</li>
+        </ul>
+    <div>
+
+Dont use ** string. If you did, use <strong> instead. Make it easy to copy.
+

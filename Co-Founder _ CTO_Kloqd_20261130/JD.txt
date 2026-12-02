@@ -1,0 +1,41 @@
+Co-Founder / CTO
+Kloqd
+•
+Remote
+Apply with Indeed
+
+
+
+Job details
+Pay information not provided
+Part-time
+Remote
+Full job description
+Fully remote, worldwide | Equity only, no cash salary | English required
+
+An hour before an event, someone drops out. The staffing agency scrambles to see who’s available, who’s confirmed, and where the gaps are. That’s the problem Kloqd is tackling.
+
+I’m looking for a technical co-founder to build the MVP with me and get it into the hands of hospitality and event staffing agencies. You’ll own the technical direction and the core build, from posting a shift to confirming who’s working. You’ll also talk directly with the people who rely on it and help decide what we build next.
+
+If you’re early in your career or about to graduate, can show something you’ve built, and want to prove what you can do, this is a chance to take ownership of a product and help shape the business from day one.
+
+What you’ll own
+
+Build and ship the MVP. Work hands on in our existing Next.js and Prisma codebase. Build the workflows agencies need to post shifts, track availability, confirm workers, and see where they still need coverage.
+Set the technical direction. Make the calls on architecture, data models, and how we deploy. Keep the product simple enough to change quickly and dependable enough for agencies to use when an event is on the line.
+Work directly with agency operators. See how they fill shifts today, watch where they get stuck in the product, and use what you learn to decide what goes into the next release.
+Help shape the business. Work with me to decide which agency problems we solve first, what’s ready for customers, and what we need to learn before expanding the product.
+What we’re looking for
+
+You can build and ship a web app across the frontend, backend, and database. You’re comfortable with JavaScript or TypeScript, React, APIs, and relational data. Experience with Next.js and Prisma is helpful.
+You can show us something you built and explain what you owned, which decisions you made, and what you’d improve. A side project, university project, open source contribution, or work project all count.
+You’re comfortable making practical decisions when requirements change, and you can explain your thinking clearly in English. We welcome current students, recent graduates, and self-taught developers who can show us what they can build.
+Compensation and commitment
+
+This is an equity only co-founder role with no cash salary. We’ll discuss the equity terms, expected weekly commitment, and what each of us will own early in the process so you can decide if it makes sense for you.
+
+How to apply
+
+Send a link to something you built. A GitHub repo, live demo, or short walkthrough works. In a few sentences, tell me what you owned and one decision you made that you’d be happy to talk through.
+
+Work Location: Remote

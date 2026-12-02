@@ -1,0 +1,258 @@
+Sr Oracle Developer
+GE Aerospace
+•
+Remote
+•
+$95,000 - $145,000 a year
+Apply on company site
+
+
+
+Job details
+$95,000 - $145,000 a year
+Tuition reimbursement, Paid parental leave, Prescription drug insurance, Health insurance, 401(k) matching, Vision insurance, Dental insurance, Adoption assistance
+
+Show 3 more
+Full-time
+Remote
+Full job description
+Job Description Summary
+In this role you will join ERP team where you will develop and support the full GE Aerospace Aviation ERP footprint on Oracle E-Business Suite for Defense & Systems division, together with its integrated third-party applications. You will work directly with Product Owners to design and deliver new services and integrations, keep business-critical customizations running smoothly, and take ownership of small and medium-sized enhancements from analysis to production.
+You will work independently and influence your own team and teams across the business. You will contribute to design discussions, analyze the impact of technology choices, and mentor team members along the way.
+Job Description
+Responsibility:
+Build & deliver Design, develop, test and deliver small and medium-sized application enhancements and integrations on Oracle E-Business Suite, working with Product Owners inside a Scrum team.
+
+Design input Contribute to design and architecture discussions, analyze the impact of technology choices, and recommend the right approach for performance, maintainability and cost.
+
+Problem solving Break down technical problems, document clear problem statements, and estimate effort accurately so the team can plan with confidence.
+
+Support & maintain Provide support and maintenance for existing customizations and application functionality, resolving issues quickly and permanently.
+
+Oracle Supply Chain focus Deliver solutions across Supply Chain modules in Oracle E-Business Suite for Defense & Systems.
+
+Explore & improve Take the initiative to explore alternative technologies and approaches, and bring forward ideas that simplify the landscape and reduce technical debts.
+
+Mentor & share Mentor and help team members, and share information proactively with the right audience, at the right level of detail and at the right time.
+
+Collaborate Work across the immediate team, other DT teams and business stakeholders to deliver outcomes, not just code.
+
+
+Minimum Requirements:
+Bachelor’s degree from accredited university or college with minimum of 2 years of professional experience OR Associates degree with minimum of 5 years of professional experience OR High School Diploma with minimum of 7 years of professional experience
+Note: Military experience is equivalent to professional experience
+
+Eligibility Requirement:
+
+Legal authorization to work in the U.S. is required. We will not sponsor individuals for employment visas, now or in the future, for this job.
+
+Preferred Experience:
+Bachelor's degree in Information Systems, Information Technology, Computer Science or Engineering
+6–11 years of experience in Oracle application development or support
+6–11 years of experience implementing and/or supporting Oracle E-Business Suite
+Functional understanding of the Oracle Supply Chain E-Business Suite modules
+Strong verbal and written communication and presentation skills, including explaining technical topics to non-technical users
+Ability to work independently, with strong problem-solving and interpersonal skills
+Ability to build positive, professional relationships with internal and external clients
+
+Your Technical Toolkit:
+Database & code Oracle 10g/11g databases, PL/SQL, SQL
+Oracle EBS development Forms 10g/11g, Reports 10g/11g, Oracle Application Framework (OAF) and OAF page personalization/extension, Workflow Builder, general eBiz development
+Reporting BI / XML Publisher
+Other Java, Linux/Unix shell scripting
+
+What Will Set You Apart:
+Proven track record of problem definition and decomposition on complex business issues
+Experience in design, architecture and end-to-end delivery of ERP solutions
+Comfortable working through ambiguity and prioritizing conflicting requests
+Ability to collaborate with different stakeholders, influence decisions and take a strategic view
+Experience working in Agile/Scrum teams
+Experience with integrations between Oracle EBS and third-party applications
+Experience in aerospace, manufacturing or another regulated industry
+
+Notes:
+The base pay range for this position is $95,000 to $145,000 annually. The specific pay offered may be influenced by a variety of factors, including the candidate’s experience, education, and skill set. This position is also eligible for an annual discretionary bonus based on a percentage of your base salary/ commission based on the plan. This posting is expected to close on December 4th, 2026.
+
+
+GE Aerospace offers comprehensive benefits and programs to support your health and, along with programs like HealthAhead, your physical, emotional, financial and social wellbeing. Healthcare benefits include medical, dental, vision, and prescription drug coverage; access to a Health Coach from GE Aerospace; and the Employee Assistance Program, which provides 24/7 confidential assessment, counseling and referral services. Retirement benefits include the GE Aerospace Retirement Savings Plan, a 401(k) savings plan with company matching contributions and company retirement contributions, as well as access to Fidelity resources and planning consultants. Other benefits include tuition assistance, adoption assistance, paid parental leave, disability insurance, life insurance, and paid time-off for vacation or illness.
+
+
+GE Aerospace (General Electric Company or the Company) and its affiliates each sponsor certain employee benefit plans or programs (i.e., is a “Sponsor”). Each Sponsor reserves the right to terminate, amend, suspend, replace or modify its benefit plans and programs at any time and for any reason, in its sole discretion. No individual has a vested right to any benefit under a Sponsor’s welfare benefit plan or program. This document does not create a contract of employment with any individual.
+
+
+Additional Information
+GE Aerospace offers a great work environment, professional development, challenging careers, and competitive compensation. GE Aerospace is an Equal Opportunity Employer. Employment decisions are made without regard to race, color, religion, national or ethnic origin, sex, sexual orientation, gender identity or expression, age, disability, protected veteran status or other characteristics protected by law.
+
+GE Aerospace will only employ those who are legally authorized to work in the United States for this opening. Any offer of employment is conditioned upon the successful completion of a drug screen (as applicable). Employees may also be subject to random and reasonable-suspicion drug and alcohol testing.
+
+
+Relocation Assistance Provided: No
+
+#LI-Remote - This is a remote position----------------------------------------------
+Here is basic information you should use.
+Name: Matthew Billups
+Email: mbillups982@gmail.com
+Phone: +17377101427
+Address: Phoenix, AZ
+University: Fort Lewis College - Bachelor of Computer Science and Information Systems
+
+----------------------------------------------
+Here is the Job Description.
+
+Sr Oracle Developer
+GE Aerospace
+•
+Remote
+•
+$95,000 - $145,000 a year
+Apply on company site
+
+
+
+Job details
+$95,000 - $145,000 a year
+Tuition reimbursement, Paid parental leave, Prescription drug insurance, Health insurance, 401(k) matching, Vision insurance, Dental insurance, Adoption assistance
+
+Show 3 more
+Full-time
+Remote
+Full job description
+Job Description Summary
+In this role you will join ERP team where you will develop and support the full GE Aerospace Aviation ERP footprint on Oracle E-Business Suite for Defense & Systems division, together with its integrated third-party applications. You will work directly with Product Owners to design and deliver new services and integrations, keep business-critical customizations running smoothly, and take ownership of small and medium-sized enhancements from analysis to production.
+You will work independently and influence your own team and teams across the business. You will contribute to design discussions, analyze the impact of technology choices, and mentor team members along the way.
+Job Description
+Responsibility:
+Build & deliver Design, develop, test and deliver small and medium-sized application enhancements and integrations on Oracle E-Business Suite, working with Product Owners inside a Scrum team.
+
+Design input Contribute to design and architecture discussions, analyze the impact of technology choices, and recommend the right approach for performance, maintainability and cost.
+
+Problem solving Break down technical problems, document clear problem statements, and estimate effort accurately so the team can plan with confidence.
+
+Support & maintain Provide support and maintenance for existing customizations and application functionality, resolving issues quickly and permanently.
+
+Oracle Supply Chain focus Deliver solutions across Supply Chain modules in Oracle E-Business Suite for Defense & Systems.
+
+Explore & improve Take the initiative to explore alternative technologies and approaches, and bring forward ideas that simplify the landscape and reduce technical debts.
+
+Mentor & share Mentor and help team members, and share information proactively with the right audience, at the right level of detail and at the right time.
+
+Collaborate Work across the immediate team, other DT teams and business stakeholders to deliver outcomes, not just code.
+
+
+Minimum Requirements:
+Bachelor’s degree from accredited university or college with minimum of 2 years of professional experience OR Associates degree with minimum of 5 years of professional experience OR High School Diploma with minimum of 7 years of professional experience
+Note: Military experience is equivalent to professional experience
+
+Eligibility Requirement:
+
+Legal authorization to work in the U.S. is required. We will not sponsor individuals for employment visas, now or in the future, for this job.
+
+Preferred Experience:
+Bachelor's degree in Information Systems, Information Technology, Computer Science or Engineering
+6–11 years of experience in Oracle application development or support
+6–11 years of experience implementing and/or supporting Oracle E-Business Suite
+Functional understanding of the Oracle Supply Chain E-Business Suite modules
+Strong verbal and written communication and presentation skills, including explaining technical topics to non-technical users
+Ability to work independently, with strong problem-solving and interpersonal skills
+Ability to build positive, professional relationships with internal and external clients
+
+Your Technical Toolkit:
+Database & code Oracle 10g/11g databases, PL/SQL, SQL
+Oracle EBS development Forms 10g/11g, Reports 10g/11g, Oracle Application Framework (OAF) and OAF page personalization/extension, Workflow Builder, general eBiz development
+Reporting BI / XML Publisher
+Other Java, Linux/Unix shell scripting
+
+What Will Set You Apart:
+Proven track record of problem definition and decomposition on complex business issues
+Experience in design, architecture and end-to-end delivery of ERP solutions
+Comfortable working through ambiguity and prioritizing conflicting requests
+Ability to collaborate with different stakeholders, influence decisions and take a strategic view
+Experience working in Agile/Scrum teams
+Experience with integrations between Oracle EBS and third-party applications
+Experience in aerospace, manufacturing or another regulated industry
+
+Notes:
+The base pay range for this position is $95,000 to $145,000 annually. The specific pay offered may be influenced by a variety of factors, including the candidate’s experience, education, and skill set. This position is also eligible for an annual discretionary bonus based on a percentage of your base salary/ commission based on the plan. This posting is expected to close on December 4th, 2026.
+
+
+GE Aerospace offers comprehensive benefits and programs to support your health and, along with programs like HealthAhead, your physical, emotional, financial and social wellbeing. Healthcare benefits include medical, dental, vision, and prescription drug coverage; access to a Health Coach from GE Aerospace; and the Employee Assistance Program, which provides 24/7 confidential assessment, counseling and referral services. Retirement benefits include the GE Aerospace Retirement Savings Plan, a 401(k) savings plan with company matching contributions and company retirement contributions, as well as access to Fidelity resources and planning consultants. Other benefits include tuition assistance, adoption assistance, paid parental leave, disability insurance, life insurance, and paid time-off for vacation or illness.
+
+
+GE Aerospace (General Electric Company or the Company) and its affiliates each sponsor certain employee benefit plans or programs (i.e., is a “Sponsor”). Each Sponsor reserves the right to terminate, amend, suspend, replace or modify its benefit plans and programs at any time and for any reason, in its sole discretion. No individual has a vested right to any benefit under a Sponsor’s welfare benefit plan or program. This document does not create a contract of employment with any individual.
+
+
+Additional Information
+GE Aerospace offers a great work environment, professional development, challenging careers, and competitive compensation. GE Aerospace is an Equal Opportunity Employer. Employment decisions are made without regard to race, color, religion, national or ethnic origin, sex, sexual orientation, gender identity or expression, age, disability, protected veteran status or other characteristics protected by law.
+
+GE Aerospace will only employ those who are legally authorized to work in the United States for this opening. Any offer of employment is conditioned upon the successful completion of a drug screen (as applicable). Employees may also be subject to random and reasonable-suspicion drug and alcohol testing.
+
+
+Relocation Assistance Provided: No
+
+#LI-Remote - This is a remote position
+
+----------------------------------------------
+Here is my professional experience.
+
+I worked at LaborFirst from 2025-06-01 to 2026-10-01.
+I worked at LCG, INC from 2022-06-01 to 2025-05-01.
+I worked at INHERENT TECHNOLOGIES from 2019-09-01 to 2022-05-01.
+I worked at SILVERADO TECHNOLOGIES from 2015-05-01 to 2019-06-01.
+I worked at MYTEK NETWORK SOLUTIONS from 2012-04-01 to 2015-03-01.
+
+Convert the generated resume above into this Format. Don't change any contents of the above generated resume.
+Technical contents in each experience sentence should be adapted to company duration.
+
+    HTML Strings using <p>, <strong>.
+    <Summary> -
+        No contact information. only summary sentences.
+    <Skills> - 
+        In the Skills section, please include a broader range of relevant skills. Use only technical skills and industry-standard keywords, prefer commonly recognized abbreviations (e.g., CI/CD, ETL, API, SQL, AWS, Azure), and avoid descriptive phrases, soft skills, or explanatory text. Each sentence should has a style - {Broder Name}: {Skills...}.
+    <gen_company> - 
+        Elaborate on my experience, incorporating as many of the extracted keywords as possible.
+    <Job Titles> -
+        Show only one role for the job title for each company. I dont want two closely related roles combined into one job title.
+    <Challenge/Strategy> - 
+        create one <li> challenges/strategy tag for each of all my companies, use <strong> tags
+        
+Output Format.
+    <div id="resume_9226">
+        <div id="gen_summary">
+            one <p> tag
+        </div>
+        <ul id="gen_skill">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="laborfirst">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="lcg, inc">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="inherent technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="silverado technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="mytek network solutions">
+            <li>, <strong> only
+        </ul>
+        <ul id="gen_job_titles_9226">
+            <li class="gen_job_titles" data-id="laborfirst">laborfirst Job Title</li>
+            <li class="gen_job_titles" data-id="lcg, inc">lcg, inc Job Title</li>
+            <li class="gen_job_titles" data-id="inherent technologies">inherent technologies Job Title</li>
+            <li class="gen_job_titles" data-id="silverado technologies">silverado technologies Job Title</li>
+            <li class="gen_job_titles" data-id="mytek network solutions">mytek network solutions Job Title</li>
+        </ul>
+        <ul id="gen_challenge_strategy_9226">
+            <li class="gen_challenge_strategy" data-id="laborfirst"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="lcg, inc"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="inherent technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="silverado technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="mytek network solutions"><strong>Challenge/Strategy: </strong>...</li>
+        </ul>
+    <div>
+
+Dont use ** string. If you did, use <strong> instead. Make it easy to copy.
+

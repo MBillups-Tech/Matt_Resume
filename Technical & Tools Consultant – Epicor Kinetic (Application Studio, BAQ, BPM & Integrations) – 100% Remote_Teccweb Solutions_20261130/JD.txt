@@ -1,0 +1,65 @@
+Technical & Tools Consultant – Epicor Kinetic (Application Studio, BAQ, BPM & Integrations) – 100% Remote
+Teccweb Solutions
+•
+Pittsburgh, PA • Remote
+Apply with Indeed
+
+
+
+Job details
+Pay information not provided
+Health insurance, Dental insurance, Life insurance, Disability insurance
+Remote in Pittsburgh, PA
+Full job description
+About Teccweb
+
+Teccweb is an Epicor Service Partner specializing in the implementation, modernization, and technical optimization of Epicor Kinetic for mid-market manufacturers worldwide. Our team excels in Kinetic extensibility, C# business logic, database query optimization, custom reporting, and enterprise integrations.
+
+We are expanding our North East technical team (supporting clients across Quebec, Atlantic Canada, New England, and the Mid-Atlantic) and seeking a strong Epicor Developer or Technical ERP Administrator who thrives on writing clean code, building complex dashboards, and architecting upgrade-safe Kinetic solutions.
+
+
+Role and Responsibilities
+
+As an Epicor Kinetic Technical & Tools Consultant, you will develop, customize, and maintain the technical architecture of our clients' Kinetic environments:
+
+Kinetic UI & Extensibility Development: Develop custom screen layers, events, and modern browser user experiences using Application Studio while enforcing upgrade-safe best practices.
+
+Custom Business Logic & Automation: Write and deploy Business Process Management (BPM) directives (Method & Data Directives) using C#, along with Epicor Functions to automate complex validations and workflows.
+
+Advanced Queries, Dashboards & Reporting: Architect high-performance Business Activity Queries (BAQs), multi-layer updatable dashboards, and custom transactional forms/reports using SSRS and SQL (plus Crystal Reports conversions).
+
+Integrations & API Engineering: Develop and maintain external integrations (EDI, eCommerce, CAD/PLM, MES) leveraging Epicor REST APIs and Epicor Functions.
+
+Data Migration & Database Operations: Execute complex data migrations, cutover loads, and structural updates using the Data Management Tool (DMT) and SQL scripts.
+
+Performance Tuning & Technical Troubleshooting: Debug custom C# code, optimize slow BAQs/SQL queries, and advise client technical administrators on system architecture and security.
+
+
+What We're Looking For
+
+Location & Territory: Must reside in Eastern Canada (QC, NB, NS, PE, NL) or the US North East / Mid-Atlantic (ME, NH, VT, MA, RI, CT, NY, NJ, PA, DE, MD, DC, VA) to collaborate seamlessly in Eastern Time.
+
+Required – Epicor Kinetic / E10 Development Experience: 2+ years of hands-on technical development or technical administration in Epicor Kinetic (and/or Epicor 10).
+
+Required – Core Developer & Toolset Stack: Proven coding and configuration proficiency with C#, SQL, BPMs, Application Studio, BAQs / Updatable Dashboards, SSRS, and DMT.
+
+API & Integration Proficiency: Practical experience building or supporting Epicor REST APIs and Epicor Functions.
+
+Engineering Rigor: Ability to interpret functional specifications and deliver clean, well-documented, upgrade-safe technical solutions.
+
+Asset: Bachelor's degree in Computer Science, Software Engineering, or equivalent hands-on Epicor development background.
+
+Asset: Epicor Technical / Developer certifications.
+
+Travel: Minimal travel (less than 5%), with virtually all delivery executed remotely.
+
+
+What We Offer
+
+100% Remote Position within our North East territory (no relocation required).
+
+Competitive Salary commensurate with Epicor development and technical stack expertise.
+
+Comprehensive Benefits Package including health, dental, disability, and life insurance.
+
+Sandbox & Certification Access: Full access to Kinetic sandboxes, sponsored Epicor technical certifications, and collaborative peer code/architecture reviews.

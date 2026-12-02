@@ -1,0 +1,182 @@
+ACF2 Administrator - Mainframe Systems Programmer
+DELVIX EDGE
+•
+Remote
+•
+$70 - $80 an hour
+Apply with Indeed
+
+
+
+Job details
+$70 - $80 an hour
+Contract
+Remote
+Full job description
+Senior Mainframe Systems Programmer – IBM z/OS / ACF2
+Specialization: IBM z/OS / ACF2 Security Administration
+Experience: 7+ Years
+Education: Bachelor's Degree in IT, Engineering, or a related field
+
+Job Summary
+
+We are seeking a highly experienced Senior Mainframe Systems Programmer to support, maintain, and enhance enterprise IBM z/OS environments. The ideal candidate will have extensive hands-on experience in z/OS systems programming, CA ACF2 security administration, CICS/IMS support, and mainframe infrastructure management.
+
+Experience Required
+
+This classification must have a minimum of seven (7) years of experience in Z/OS Systems programming, with at least four (4) years of that experience in a lead role.
+5+ years of experience within the last 7 years in a mainframe ACF2 support and troubleshooting role.
+5+ years of experience within the last 7 years with IBM mainframe programming, maintenance, and support utilizing the following languages: COBOL, REXX, CLIST, IMS, CICS, ASSEMBLER, and JCL.
+3+ years of experience within the last 5 years supporting ACF2 Assembler Language Exits and updating the Exits as needed.
+2+ years of experience within the last 5 years at a senior-level IBM Mainframe ACF2 Administrator supporting IMS, CICS command and transaction controls, UNIX System Services facility security, OMVS profile definitions, SAF definitions, ACF2 Global Systems Options (GSO) records, ACF2 product verification, configuration, testing, and rule administration.
+3+ years of experience within the last 5 years installing, maintaining, and upgrading ACF2 system components, mainframe SSL/TLS security, and Digital Certificate Implementation and support.
+Required Technical Skills
+
+Operating Systems: IBM z/OS, MVS
+Security Administration: CA ACF2, GSO Records, SAF Definitions, OMVS Profiles, ACF2 Rules
+Mainframe Programming: COBOL, REXX, CLIST, Assembler, JCL
+Transaction Processing: CICS, IMS, IMS DB/DC
+Database Systems: DB2, ADABAS
+System Utilities: SMP/E, ISPF
+Networking: VTAM, TCP/IP, NETVIEW
+Security Technologies: Mainframe SSL/TLS, Digital Certificates, SFTP
+Monitoring & Reporting: SMF Records Analysis, ACF2 Reporting
+Preferred Skills
+
+CONTROL-M, NATURAL/SUPERNAT, ENTIREX, CA SPOOL, BMC IMS/DB2 Tools, HMC, HOD, IODF, and VTS.
+
+Pay: $70.00 - $80.00 per hour
+
+Application Question(s):
+
+What employment type do you prefer - W2, C2C, or 1099?
+Work Location: Remote----------------------------------------------
+Here is basic information you should use.
+Name: Matthew Billups
+Email: mbillups982@gmail.com
+Phone: +17377101427
+Address: Phoenix, AZ
+University: Fort Lewis College - Bachelor of Computer Science and Information Systems
+
+----------------------------------------------
+Here is the Job Description.
+
+ACF2 Administrator - Mainframe Systems Programmer
+DELVIX EDGE
+•
+Remote
+•
+$70 - $80 an hour
+Apply with Indeed
+
+
+
+Job details
+$70 - $80 an hour
+Contract
+Remote
+Full job description
+Senior Mainframe Systems Programmer – IBM z/OS / ACF2
+Specialization: IBM z/OS / ACF2 Security Administration
+Experience: 7+ Years
+Education: Bachelor's Degree in IT, Engineering, or a related field
+
+Job Summary
+
+We are seeking a highly experienced Senior Mainframe Systems Programmer to support, maintain, and enhance enterprise IBM z/OS environments. The ideal candidate will have extensive hands-on experience in z/OS systems programming, CA ACF2 security administration, CICS/IMS support, and mainframe infrastructure management.
+
+Experience Required
+
+This classification must have a minimum of seven (7) years of experience in Z/OS Systems programming, with at least four (4) years of that experience in a lead role.
+5+ years of experience within the last 7 years in a mainframe ACF2 support and troubleshooting role.
+5+ years of experience within the last 7 years with IBM mainframe programming, maintenance, and support utilizing the following languages: COBOL, REXX, CLIST, IMS, CICS, ASSEMBLER, and JCL.
+3+ years of experience within the last 5 years supporting ACF2 Assembler Language Exits and updating the Exits as needed.
+2+ years of experience within the last 5 years at a senior-level IBM Mainframe ACF2 Administrator supporting IMS, CICS command and transaction controls, UNIX System Services facility security, OMVS profile definitions, SAF definitions, ACF2 Global Systems Options (GSO) records, ACF2 product verification, configuration, testing, and rule administration.
+3+ years of experience within the last 5 years installing, maintaining, and upgrading ACF2 system components, mainframe SSL/TLS security, and Digital Certificate Implementation and support.
+Required Technical Skills
+
+Operating Systems: IBM z/OS, MVS
+Security Administration: CA ACF2, GSO Records, SAF Definitions, OMVS Profiles, ACF2 Rules
+Mainframe Programming: COBOL, REXX, CLIST, Assembler, JCL
+Transaction Processing: CICS, IMS, IMS DB/DC
+Database Systems: DB2, ADABAS
+System Utilities: SMP/E, ISPF
+Networking: VTAM, TCP/IP, NETVIEW
+Security Technologies: Mainframe SSL/TLS, Digital Certificates, SFTP
+Monitoring & Reporting: SMF Records Analysis, ACF2 Reporting
+Preferred Skills
+
+CONTROL-M, NATURAL/SUPERNAT, ENTIREX, CA SPOOL, BMC IMS/DB2 Tools, HMC, HOD, IODF, and VTS.
+
+Pay: $70.00 - $80.00 per hour
+
+Application Question(s):
+
+What employment type do you prefer - W2, C2C, or 1099?
+Work Location: Remote
+
+----------------------------------------------
+Here is my professional experience.
+
+I worked at LaborFirst from 2025-06-01 to 2026-10-01.
+I worked at LCG, INC from 2022-06-01 to 2025-05-01.
+I worked at INHERENT TECHNOLOGIES from 2019-09-01 to 2022-05-01.
+I worked at SILVERADO TECHNOLOGIES from 2015-05-01 to 2019-06-01.
+I worked at MYTEK NETWORK SOLUTIONS from 2012-04-01 to 2015-03-01.
+
+Convert the generated resume above into this Format. Don't change any contents of the above generated resume.
+Technical contents in each experience sentence should be adapted to company duration.
+
+    HTML Strings using <p>, <strong>.
+    <Summary> -
+        No contact information. only summary sentences.
+    <Skills> - 
+        In the Skills section, please include a broader range of relevant skills. Use only technical skills and industry-standard keywords, prefer commonly recognized abbreviations (e.g., CI/CD, ETL, API, SQL, AWS, Azure), and avoid descriptive phrases, soft skills, or explanatory text. Each sentence should has a style - {Broder Name}: {Skills...}.
+    <gen_company> - 
+        Elaborate on my experience, incorporating as many of the extracted keywords as possible.
+    <Job Titles> -
+        Show only one role for the job title for each company. I dont want two closely related roles combined into one job title.
+    <Challenge/Strategy> - 
+        create one <li> challenges/strategy tag for each of all my companies, use <strong> tags
+        
+Output Format.
+    <div id="resume_9226">
+        <div id="gen_summary">
+            one <p> tag
+        </div>
+        <ul id="gen_skill">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="laborfirst">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="lcg, inc">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="inherent technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="silverado technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="mytek network solutions">
+            <li>, <strong> only
+        </ul>
+        <ul id="gen_job_titles_9226">
+            <li class="gen_job_titles" data-id="laborfirst">laborfirst Job Title</li>
+            <li class="gen_job_titles" data-id="lcg, inc">lcg, inc Job Title</li>
+            <li class="gen_job_titles" data-id="inherent technologies">inherent technologies Job Title</li>
+            <li class="gen_job_titles" data-id="silverado technologies">silverado technologies Job Title</li>
+            <li class="gen_job_titles" data-id="mytek network solutions">mytek network solutions Job Title</li>
+        </ul>
+        <ul id="gen_challenge_strategy_9226">
+            <li class="gen_challenge_strategy" data-id="laborfirst"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="lcg, inc"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="inherent technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="silverado technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="mytek network solutions"><strong>Challenge/Strategy: </strong>...</li>
+        </ul>
+    <div>
+
+Dont use ** string. If you did, use <strong> instead. Make it easy to copy.
+

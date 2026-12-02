@@ -1,0 +1,138 @@
+Zuzick & Associates
+Sales Team Leader (Remote)
+
+Remote
+Full Time
+Paid
+Responsibilities
+Sales Team Leader (Remote) – Globe Life American Income Division | Zuzick Organization
+
+Are you a motivated sales professional ready to step into leadership? Globe Life American Income Division: Zuzick Organization is seeking a driven Sales Team Leader to help grow and mentor a high-performing remote sales team while making a meaningful impact in the lives of working families.
+
+For over 70 years, we have partnered with more than 34,000 unions and associations—including teachers, firefighters, veterans, and nurses—to provide supplemental life insurance benefits that help protect their families. As we continue expanding nationwide, we are looking for leaders who are passionate about sales, mentorship, and career growth.
+
+What You’ll Do:
+
+Lead, mentor, and motivate a remote team of sales representatives Work with warm leads from union members requesting information about their benefits Conduct virtual client meetings via Zoom to present insurance options Support your team in closing sales and delivering excellent client service Track performance metrics and help drive team success Assist with applications and underwriting requirements
+
+What We Offer:
+
+100% Remote / Work-from-Home Environment Weekly Pay + Performance Bonuses Residual Income Opportunities Leadership Training & Rapid Advancement Comprehensive Training Program Benefits available after 90 days based on production Annual all-expenses-paid company trips
+
+What We’re Looking For:
+
+Sales experience required; leadership or management experience preferred Willingness to obtain a state life insurance license within 30 days Strong communication and leadership skills Self-motivated, organized, and goal-oriented Reliable computer with camera, internet access, and cell phone If you’re looking for a career with unlimited growth potential, leadership opportunities, and the ability to work from anywhere, we’d love to hear from you.
+
+At this time, we cannot accept applicants from CA, NY, MN
+
+Apply today and submit your resume. Be sure to highlight any leadership or management experience.
+
+Industry
+Insurance----------------------------------------------
+Here is basic information you should use.
+Name: Matthew Billups
+Email: mbillups982@gmail.com
+Phone: +17377101427
+Address: Phoenix, AZ
+University: Fort Lewis College - Bachelor of Computer Science and Information Systems
+
+----------------------------------------------
+Here is the Job Description.
+
+Zuzick & Associates
+Sales Team Leader (Remote)
+
+Remote
+Full Time
+Paid
+Responsibilities
+Sales Team Leader (Remote) – Globe Life American Income Division | Zuzick Organization
+
+Are you a motivated sales professional ready to step into leadership? Globe Life American Income Division: Zuzick Organization is seeking a driven Sales Team Leader to help grow and mentor a high-performing remote sales team while making a meaningful impact in the lives of working families.
+
+For over 70 years, we have partnered with more than 34,000 unions and associations—including teachers, firefighters, veterans, and nurses—to provide supplemental life insurance benefits that help protect their families. As we continue expanding nationwide, we are looking for leaders who are passionate about sales, mentorship, and career growth.
+
+What You’ll Do:
+
+Lead, mentor, and motivate a remote team of sales representatives Work with warm leads from union members requesting information about their benefits Conduct virtual client meetings via Zoom to present insurance options Support your team in closing sales and delivering excellent client service Track performance metrics and help drive team success Assist with applications and underwriting requirements
+
+What We Offer:
+
+100% Remote / Work-from-Home Environment Weekly Pay + Performance Bonuses Residual Income Opportunities Leadership Training & Rapid Advancement Comprehensive Training Program Benefits available after 90 days based on production Annual all-expenses-paid company trips
+
+What We’re Looking For:
+
+Sales experience required; leadership or management experience preferred Willingness to obtain a state life insurance license within 30 days Strong communication and leadership skills Self-motivated, organized, and goal-oriented Reliable computer with camera, internet access, and cell phone If you’re looking for a career with unlimited growth potential, leadership opportunities, and the ability to work from anywhere, we’d love to hear from you.
+
+At this time, we cannot accept applicants from CA, NY, MN
+
+Apply today and submit your resume. Be sure to highlight any leadership or management experience.
+
+Industry
+Insurance
+
+----------------------------------------------
+Here is my professional experience.
+
+I worked at LaborFirst from 2025-06-01 to 2026-10-01.
+I worked at LCG, INC from 2022-06-01 to 2025-05-01.
+I worked at INHERENT TECHNOLOGIES from 2019-09-01 to 2022-05-01.
+I worked at SILVERADO TECHNOLOGIES from 2015-05-01 to 2019-06-01.
+I worked at MYTEK NETWORK SOLUTIONS from 2012-04-01 to 2015-03-01.
+
+Convert the generated resume above into this Format. Don't change any contents of the above generated resume.
+Technical contents in each experience sentence should be adapted to company duration.
+
+    HTML Strings using <p>, <strong>.
+    <Summary> -
+        No contact information. only summary sentences.
+    <Skills> - 
+        In the Skills section, please include a broader range of relevant skills. Use only technical skills and industry-standard keywords, prefer commonly recognized abbreviations (e.g., CI/CD, ETL, API, SQL, AWS, Azure), and avoid descriptive phrases, soft skills, or explanatory text. Each sentence should has a style - {Broder Name}: {Skills...}.
+    <gen_company> - 
+        Elaborate on my experience, incorporating as many of the extracted keywords as possible.
+    <Job Titles> -
+        Show only one role for the job title for each company. I dont want two closely related roles combined into one job title.
+    <Challenge/Strategy> - 
+        create one <li> challenges/strategy tag for each of all my companies, use <strong> tags
+        
+Output Format.
+    <div id="resume_9226">
+        <div id="gen_summary">
+            one <p> tag
+        </div>
+        <ul id="gen_skill">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="laborfirst">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="lcg, inc">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="inherent technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="silverado technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="mytek network solutions">
+            <li>, <strong> only
+        </ul>
+        <ul id="gen_job_titles_9226">
+            <li class="gen_job_titles" data-id="laborfirst">laborfirst Job Title</li>
+            <li class="gen_job_titles" data-id="lcg, inc">lcg, inc Job Title</li>
+            <li class="gen_job_titles" data-id="inherent technologies">inherent technologies Job Title</li>
+            <li class="gen_job_titles" data-id="silverado technologies">silverado technologies Job Title</li>
+            <li class="gen_job_titles" data-id="mytek network solutions">mytek network solutions Job Title</li>
+        </ul>
+        <ul id="gen_challenge_strategy_9226">
+            <li class="gen_challenge_strategy" data-id="laborfirst"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="lcg, inc"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="inherent technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="silverado technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="mytek network solutions"><strong>Challenge/Strategy: </strong>...</li>
+        </ul>
+    <div>
+
+Dont use ** string. If you did, use <strong> instead. Make it easy to copy.
+

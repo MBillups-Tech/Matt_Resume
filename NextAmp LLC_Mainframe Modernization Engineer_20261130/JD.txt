@@ -1,0 +1,206 @@
+Mainframe Modernization Engineer
+NextAmp LLC
+•
+Remote
+•
+$55 - $65 an hour
+Apply with Indeed
+
+
+
+Job details
+$55 - $65 an hour
+Contract
+Remote
+Full job description
+Job Description: Mainframe Modernization Engineer
+
+Company Overview: NextAmp is a digital modernization services company focused on transforming the insurance industry. We help insurance organizations redesign their workflows and build AI-powered, automated systems that improve efficiency and accuracy. Our solutions streamline key operational areas such as claims processing, underwriting, billing, and back-office operations.
+
+Position: Mainframe Modernization Engineer
+
+Location: Remote, USA
+
+Experience level: 5+ years
+
+Job Overview: In this role, You will help a P&C insurance carrier move core business logic off the mainframe. You'll use AWS Transform and AI coding tools to understand COBOL programs, then rebuild them as Java services that return exactly the same results. You'll be hands-on from the first source file to the final sign-off.
+
+Key Responsibilities:
+
+Read and trace COBOL programs, copybooks, JCL and CICS definitions to explain what each program does and why.
+Run AWS Transform analysis and compare its output with other AI-assisted extraction, noting where each is right or wrong.
+Turn extracted business rules into clear specifications that an AI-assisted, spec-driven build process can use.
+Build Java (Spring Boot) services that replace COBOL programs and read from a relational copy of mainframe data (SQL Server or similar).
+Map mainframe data (VSAM, Db2, packed decimal, EBCDIC) to relational tables and help set up data replication.
+Keep existing API contracts intact, including XML request and response formats.
+Prove equivalence: capture real inputs and outputs from the current system and test the new services against them automatically.
+Work with client experts efficiently: prepare focused questions, bring evidence, and ask for their time only when it counts.
+Required Skills
+
+5+ years working with COBOL on z/OS, including CICS online programs, copybooks and JCL.
+3+ years building production Java services with Spring Boot.
+Hands-on experience with AWS Transform for mainframe or AWS Blu Age.
+Daily use of AI coding tools such as GitHub Copilot, Claude Code or Kiro, including on legacy code.
+Working knowledge of XML and XSLT, including mapping mainframe record layouts to XML.
+Hands-on experience moving mainframe data to relational databases, including packed decimal and EBCDIC conversion.
+Experience proving that a rewritten or migrated system matches the original (regression, parallel run or output comparison).
+Strong SQL skills, and clear communication with both business and technical people.
+Nice to Have:
+
+Rocket or Micro Focus modernization experience.
+P&C insurance systems: policy, billing or rating.
+Mainframe integration gateways, for example CICS Transaction Gateway.
+Data replication or change data capture tools.
+AWS experience (S3, IAM, containers).
+Pay: $55.00 - $65.00 per hour
+
+Expected hours: 40.0 per week
+
+Application Question(s):
+
+What is your current work authorization status? Please specify (e.g., US Citizen, Green Card, H1B, EAD, TN Visa, etc.).
+What are your salary expectations?
+What is your current notice period?
+What is your current location?
+Work Location: Remote----------------------------------------------
+Here is basic information you should use.
+Name: Matthew Billups
+Email: mbillups982@gmail.com
+Phone: +17377101427
+Address: Phoenix, AZ
+University: Fort Lewis College - Bachelor of Computer Science and Information Systems
+
+----------------------------------------------
+Here is the Job Description.
+
+Mainframe Modernization Engineer
+NextAmp LLC
+•
+Remote
+•
+$55 - $65 an hour
+Apply with Indeed
+
+
+
+Job details
+$55 - $65 an hour
+Contract
+Remote
+Full job description
+Job Description: Mainframe Modernization Engineer
+
+Company Overview: NextAmp is a digital modernization services company focused on transforming the insurance industry. We help insurance organizations redesign their workflows and build AI-powered, automated systems that improve efficiency and accuracy. Our solutions streamline key operational areas such as claims processing, underwriting, billing, and back-office operations.
+
+Position: Mainframe Modernization Engineer
+
+Location: Remote, USA
+
+Experience level: 5+ years
+
+Job Overview: In this role, You will help a P&C insurance carrier move core business logic off the mainframe. You'll use AWS Transform and AI coding tools to understand COBOL programs, then rebuild them as Java services that return exactly the same results. You'll be hands-on from the first source file to the final sign-off.
+
+Key Responsibilities:
+
+Read and trace COBOL programs, copybooks, JCL and CICS definitions to explain what each program does and why.
+Run AWS Transform analysis and compare its output with other AI-assisted extraction, noting where each is right or wrong.
+Turn extracted business rules into clear specifications that an AI-assisted, spec-driven build process can use.
+Build Java (Spring Boot) services that replace COBOL programs and read from a relational copy of mainframe data (SQL Server or similar).
+Map mainframe data (VSAM, Db2, packed decimal, EBCDIC) to relational tables and help set up data replication.
+Keep existing API contracts intact, including XML request and response formats.
+Prove equivalence: capture real inputs and outputs from the current system and test the new services against them automatically.
+Work with client experts efficiently: prepare focused questions, bring evidence, and ask for their time only when it counts.
+Required Skills
+
+5+ years working with COBOL on z/OS, including CICS online programs, copybooks and JCL.
+3+ years building production Java services with Spring Boot.
+Hands-on experience with AWS Transform for mainframe or AWS Blu Age.
+Daily use of AI coding tools such as GitHub Copilot, Claude Code or Kiro, including on legacy code.
+Working knowledge of XML and XSLT, including mapping mainframe record layouts to XML.
+Hands-on experience moving mainframe data to relational databases, including packed decimal and EBCDIC conversion.
+Experience proving that a rewritten or migrated system matches the original (regression, parallel run or output comparison).
+Strong SQL skills, and clear communication with both business and technical people.
+Nice to Have:
+
+Rocket or Micro Focus modernization experience.
+P&C insurance systems: policy, billing or rating.
+Mainframe integration gateways, for example CICS Transaction Gateway.
+Data replication or change data capture tools.
+AWS experience (S3, IAM, containers).
+Pay: $55.00 - $65.00 per hour
+
+Expected hours: 40.0 per week
+
+Application Question(s):
+
+What is your current work authorization status? Please specify (e.g., US Citizen, Green Card, H1B, EAD, TN Visa, etc.).
+What are your salary expectations?
+What is your current notice period?
+What is your current location?
+Work Location: Remote
+
+----------------------------------------------
+Here is my professional experience.
+
+I worked at LaborFirst from 2025-06-01 to 2026-10-01.
+I worked at LCG, INC from 2022-06-01 to 2025-05-01.
+I worked at INHERENT TECHNOLOGIES from 2019-09-01 to 2022-05-01.
+I worked at SILVERADO TECHNOLOGIES from 2015-05-01 to 2019-06-01.
+I worked at MYTEK NETWORK SOLUTIONS from 2012-04-01 to 2015-03-01.
+
+Convert the generated resume above into this Format. Don't change any contents of the above generated resume.
+Technical contents in each experience sentence should be adapted to company duration.
+
+    HTML Strings using <p>, <strong>.
+    <Summary> -
+        No contact information. only summary sentences.
+    <Skills> - 
+        In the Skills section, please include a broader range of relevant skills. Use only technical skills and industry-standard keywords, prefer commonly recognized abbreviations (e.g., CI/CD, ETL, API, SQL, AWS, Azure), and avoid descriptive phrases, soft skills, or explanatory text. Each sentence should has a style - {Broder Name}: {Skills...}.
+    <gen_company> - 
+        Elaborate on my experience, incorporating as many of the extracted keywords as possible.
+    <Job Titles> -
+        Show only one role for the job title for each company. I dont want two closely related roles combined into one job title.
+    <Challenge/Strategy> - 
+        create one <li> challenges/strategy tag for each of all my companies, use <strong> tags
+        
+Output Format.
+    <div id="resume_9226">
+        <div id="gen_summary">
+            one <p> tag
+        </div>
+        <ul id="gen_skill">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="laborfirst">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="lcg, inc">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="inherent technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="silverado technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="mytek network solutions">
+            <li>, <strong> only
+        </ul>
+        <ul id="gen_job_titles_9226">
+            <li class="gen_job_titles" data-id="laborfirst">laborfirst Job Title</li>
+            <li class="gen_job_titles" data-id="lcg, inc">lcg, inc Job Title</li>
+            <li class="gen_job_titles" data-id="inherent technologies">inherent technologies Job Title</li>
+            <li class="gen_job_titles" data-id="silverado technologies">silverado technologies Job Title</li>
+            <li class="gen_job_titles" data-id="mytek network solutions">mytek network solutions Job Title</li>
+        </ul>
+        <ul id="gen_challenge_strategy_9226">
+            <li class="gen_challenge_strategy" data-id="laborfirst"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="lcg, inc"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="inherent technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="silverado technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="mytek network solutions"><strong>Challenge/Strategy: </strong>...</li>
+        </ul>
+    <div>
+
+Dont use ** string. If you did, use <strong> instead. Make it easy to copy.
+

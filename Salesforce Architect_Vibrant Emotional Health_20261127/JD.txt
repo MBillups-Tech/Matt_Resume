@@ -1,0 +1,328 @@
+Salesforce Architect
+Vibrant Emotional Health
+•
+Remote
+•
+$80,000 - $131,000 a year
+Apply on company site
+
+
+
+Job details
+$80,000 - $131,000 a year
+401(k), Health insurance, Vision insurance, Dental insurance, Flexible spending account, Life insurance, Disability insurance
+Full-time
+Monday to Friday
+Remote
+Full job description
+Position Title: Salesforce Solution Architect
+
+Department: Vibrant Technology
+
+Reports to: CRM Director
+
+Location: Remote
+
+Schedule: M-F, 35 hours (Full-Time)
+
+Travel: >5%
+
+Salary: $80,000 - $131,000
+
+
+Formerly the Mental Health Association of New York City (MHA-NYC), Vibrant Emotional Health’s groundbreaking solutions have delivered high-quality services and support, when, where, and how people need it for over 50 years. Through our state-of-the-art technology-enabled services, community wellness programs, and advocacy and education work, we are building a society in which emotional wellness can be a reality for everyone.
+
+
+
+Position Overview:
+
+Vibrant is seeking an experienced Salesforce Solution Architect to provide solution architecture leadership across Vibrant’s Salesforce CRM platforms. Reporting directly to the CRM Director, this role translates business and product needs into secure, scalable, maintainable Salesforce solutions while protecting long-term platform health. The Solution Architect works closely with CRM engineers, CRM administrators, Product, Delivery, Data, Security, DevSecOps, QA, vendors, and systems integrators to guide solution design, identify dependencies and downstream impacts, and establish reusable architecture patterns and standards.
+
+
+
+This is a senior individual-contributor role and does not replace hands-on engineering leadership. The Solution Architect owns solution architecture and major technical design decisions, while CRM engineering leads remain accountable for engineering execution, code quality, mentoring, and implementation. Consistent with an agile delivery model, the architect enables teams to make sound decisions quickly and focuses formal review on changes with meaningful architectural, security, integration, data, or cross-platform impact.
+
+
+
+Duties/Responsibilities:
+
+Lead Salesforce solution architecture across CRM platforms, including application, data, integration, security, automation, and platform design.
+Translate prioritized business requirements and product outcomes into scalable technical solution options, documenting tradeoffs, constraints, assumptions, risks, and recommendations.
+Partner with CRM engineers during technical discovery and solutioning so engineering input is incorporated before work is committed to a sprint.
+Review proposed Salesforce solutions for scalability, maintainability, reuse, performance, security, data integrity, integration impact, and alignment with platform standards.
+Define and maintain reusable Salesforce architecture patterns, design standards, technical guardrails, and reference approaches.
+Perform impact and dependency analysis across Salesforce objects, fields, automation, Apex, Lightning Web Components, integrations, APIs, reporting, security, identity, and downstream systems.
+Architect integration solutions between Salesforce and SaaS, custom, cloud, or on-premises applications using REST APIs, event-driven patterns, middleware, custom connectors, and web services.
+Partner with Data, Security, Identity, DevSecOps, and other enterprise technology teams when solutions cross CRM boundaries or require specialized review.
+Provide architectural direction for new Salesforce capabilities, major platform changes, modernization initiatives, technical debt remediation, and new tools or vendor solutions affecting the CRM ecosystem.
+Evaluate when declarative configuration, custom development, integration, or another platform capability is the most appropriate solution; avoid unnecessary customization and duplication.
+Support architectural review of major data-model changes, security-sensitive designs, cross-platform integrations, enterprise shared components, and difficult-to-reverse technical decisions.
+Manage and collaborate with product vendors and systems integrators; review proposed designs and ensure external solutions align with Vibrant’s Salesforce architecture and engineering standards.
+Partner with CRM engineering leadership on DevSecOps, source control, CI/CD, testing, deployment, code-quality, and platform-reliability standards where architectural direction is required.
+Support root cause analysis for significant platform incidents and identify architectural or design changes needed to prevent recurrence.
+Maintain state-of-the-art awareness of Salesforce capabilities, releases, architecture guidance, security features, integration patterns, and emerging platform technologies.
+Identify opportunities to simplify the Salesforce landscape, retire redundant customization, increase reuse, reduce technical debt, and improve platform sustainability.
+Create and maintain solution architecture documentation, architecture decision records, integration diagrams, data-flow diagrams, design patterns, and technical artifacts for the CRM knowledge base.
+Contribute lessons learned and approved architectural patterns to the Salesforce Center of Excellence so teams can reuse knowledge and make future decisions faster.
+Support small, testable, iterative solution approaches and rapid feedback rather than over-designing solutions before teams have validated the need.
+
+Required Skills/Abilities:
+
+Ability to communicate complex technical concepts, architectural decisions, tradeoffs, and risks effectively with engineers, management, product teams, and non-technical stakeholders.
+Deep hands-on knowledge of Salesforce platform capabilities, configuration, custom development, security, data architecture, automation, and integration.
+Ability to design scalable Salesforce solutions spanning multiple applications, integrations, and business processes.
+Strong knowledge of Apex, Lightning Web Components, Flow, Salesforce security and sharing, data modeling, APIs, asynchronous processing, integration patterns, and platform limits.
+Ability to architect, review, and support integrations between Salesforce and SaaS, custom, cloud, or on-premises applications using REST APIs, event-driven patterns, middleware, custom connectors, and web services.
+Strong understanding of enterprise integration, identity/access, data governance, security, DevSecOps, CI/CD, source control, testing, and release-management concepts as they relate to Salesforce.
+Ability to identify downstream impacts and dependencies before implementation and recommend practical mitigation strategies.
+Ability to write clear technical specifications, solution designs, architecture decision records, diagrams, and standards.
+Ability to facilitate technical decision-making without becoming an unnecessary approval bottleneck.
+Strong analytical and creative problem-solving skills in an evolving, complex, and fast-paced environment.
+
+Decision Making:
+
+Makes Salesforce solution architecture decisions within established enterprise technology, security, data, and governance standards.
+Evaluates multiple solution approaches and recommends the option that best balances business value, delivery speed, maintainability, security, scalability, and long-term platform health.
+Determines when a solution can proceed within established Salesforce patterns and when broader enterprise architecture, security, data, or governance review is required.
+May reject or redirect proposed technical designs that create unacceptable architectural, security, data-integrity, integration, maintainability, or downstream risk.
+Escalates enterprise-wide technology decisions that extend beyond the Salesforce domain to the appropriate enterprise authority.
+Provides architectural guidance while preserving engineering teams’ ability to make routine implementation decisions within approved patterns.
+
+Scope of Responsibility/Accountability:
+
+Accountable for Salesforce solution architecture quality across assigned CRM platforms and major initiatives.
+Establishes architecture patterns and technical standards that can be reused across CRM teams and product pods.
+Provides architectural oversight for complex projects, integrations, modernization efforts, and significant platform changes.
+Partners with CRM engineering leadership to ensure approved designs are implemented consistently and technical risks are addressed.
+Maintains architecture artifacts and contributes platform knowledge to the Salesforce Center of Excellence.
+Monitors architectural risks, technical debt, and platform constraints and recommends corrective or modernization plans when needed.
+
+Managing/Directing Work:
+
+Provides technical direction and architectural guidance to CRM engineers, administrators, vendors, and systems integrators without serving as their day-to-day people manager.
+Facilitates architecture and design discussions, establishes decision boundaries, and helps teams reach technically sound decisions efficiently.
+Mentors engineers and technical leads in solution design, architecture patterns, impact analysis, and technical decision-making.
+Coordinates specialized technical input from Security, Data, DevSecOps, Identity, and other teams when required by the solution.
+Manages architecture work and priorities with minimal supervision and balances planned architecture activities with time-sensitive delivery needs.
+
+Required Qualifications:
+
+Bachelor’s degree and at least 8 years of experience in Salesforce/CRM engineering, solution architecture, software engineering, or a similar role; additional relevant experience may be substituted in lieu of a degree.
+At least 3 years of demonstrated experience designing complex Salesforce solutions or serving in a Salesforce technical/solution architecture capacity.
+Experience supporting large-scale Salesforce implementations, integrations, upgrades, and production environments.
+Hands-on Salesforce implementation, development, administration, maintenance, and optimization experience.
+Demonstrated experience with Salesforce integration architecture, security, data modeling, automation, and custom development.
+Salesforce Platform Developer I certification required.
+Salesforce Application Architect, System Architect, Integration Architect, Data Architect, Sharing and Visibility Architect, or comparable advanced Salesforce architecture certification strongly preferred.
+
+We determine base pay through a comprehensive review of skills, experience, education, certifications, geographic location, and other relevant factors. The range listed reflects the compensation parameters for the role and does not represent the full compensation package. A complete overview of compensation and benefits will be provided by the Talent Acquisition team during the hiring process.
+
+Full time employees will be eligible for excellent comprehensive benefits, including medical, dental, vision, supplemental income insurance, employer paid disability insurance, employer paid life insurance, pre-tax FSA for medical and dependent care, and 401K available.
+
+Studies have shown that women and people of color are less likely to apply for jobs unless they believe they are able to perform every task in the job description. We are most interested in finding the best candidate for the job, and that candidate may be one who comes from a less traditional background. Vibrant will consider any equivalent combination of knowledge, skills, education and experience to meet minimum qualifications. If you are interested in applying, we encourage you to think broadly about your background and skill set for the role.
+
+Vibrant Emotional Health is an equal opportunity employer. Applicants are considered for positions without regard to veteran status, uniformed service member status, race, creed, color, religion, gender, gender identity, sex, sexual orientation, citizenship status, national origin, marital status, age, physical or mental disability, genetic information, caregiver status or any other category protected by applicable federal, state or local laws.
+
+Please be aware that fictitious job openings, consulting engagements, solicitations, or employment offers may be circulated on the Internet in an attempt to obtain privileged information, or to induce you to pay a fee for services related to recruitment or training. Vibrant does NOT charge any application, processing, or training fee at any stage of the recruitment or hiring process. All genuine job openings will be posted on our careers page and all communications from the Vibrant recruiting team and/or hiring managers will be from an @vibrant.org email address.----------------------------------------------
+Here is basic information you should use.
+Name: Matthew Billups
+Email: mbillups982@gmail.com
+Phone: +17377101427
+Address: Phoenix, AZ
+University: Fort Lewis College - Bachelor of Computer Science and Information Systems
+
+----------------------------------------------
+Here is the Job Description.
+
+Salesforce Architect
+Vibrant Emotional Health
+•
+Remote
+•
+$80,000 - $131,000 a year
+Apply on company site
+
+
+
+Job details
+$80,000 - $131,000 a year
+401(k), Health insurance, Vision insurance, Dental insurance, Flexible spending account, Life insurance, Disability insurance
+Full-time
+Monday to Friday
+Remote
+Full job description
+Position Title: Salesforce Solution Architect
+
+Department: Vibrant Technology
+
+Reports to: CRM Director
+
+Location: Remote
+
+Schedule: M-F, 35 hours (Full-Time)
+
+Travel: >5%
+
+Salary: $80,000 - $131,000
+
+
+Formerly the Mental Health Association of New York City (MHA-NYC), Vibrant Emotional Health’s groundbreaking solutions have delivered high-quality services and support, when, where, and how people need it for over 50 years. Through our state-of-the-art technology-enabled services, community wellness programs, and advocacy and education work, we are building a society in which emotional wellness can be a reality for everyone.
+
+
+
+Position Overview:
+
+Vibrant is seeking an experienced Salesforce Solution Architect to provide solution architecture leadership across Vibrant’s Salesforce CRM platforms. Reporting directly to the CRM Director, this role translates business and product needs into secure, scalable, maintainable Salesforce solutions while protecting long-term platform health. The Solution Architect works closely with CRM engineers, CRM administrators, Product, Delivery, Data, Security, DevSecOps, QA, vendors, and systems integrators to guide solution design, identify dependencies and downstream impacts, and establish reusable architecture patterns and standards.
+
+
+
+This is a senior individual-contributor role and does not replace hands-on engineering leadership. The Solution Architect owns solution architecture and major technical design decisions, while CRM engineering leads remain accountable for engineering execution, code quality, mentoring, and implementation. Consistent with an agile delivery model, the architect enables teams to make sound decisions quickly and focuses formal review on changes with meaningful architectural, security, integration, data, or cross-platform impact.
+
+
+
+Duties/Responsibilities:
+
+Lead Salesforce solution architecture across CRM platforms, including application, data, integration, security, automation, and platform design.
+Translate prioritized business requirements and product outcomes into scalable technical solution options, documenting tradeoffs, constraints, assumptions, risks, and recommendations.
+Partner with CRM engineers during technical discovery and solutioning so engineering input is incorporated before work is committed to a sprint.
+Review proposed Salesforce solutions for scalability, maintainability, reuse, performance, security, data integrity, integration impact, and alignment with platform standards.
+Define and maintain reusable Salesforce architecture patterns, design standards, technical guardrails, and reference approaches.
+Perform impact and dependency analysis across Salesforce objects, fields, automation, Apex, Lightning Web Components, integrations, APIs, reporting, security, identity, and downstream systems.
+Architect integration solutions between Salesforce and SaaS, custom, cloud, or on-premises applications using REST APIs, event-driven patterns, middleware, custom connectors, and web services.
+Partner with Data, Security, Identity, DevSecOps, and other enterprise technology teams when solutions cross CRM boundaries or require specialized review.
+Provide architectural direction for new Salesforce capabilities, major platform changes, modernization initiatives, technical debt remediation, and new tools or vendor solutions affecting the CRM ecosystem.
+Evaluate when declarative configuration, custom development, integration, or another platform capability is the most appropriate solution; avoid unnecessary customization and duplication.
+Support architectural review of major data-model changes, security-sensitive designs, cross-platform integrations, enterprise shared components, and difficult-to-reverse technical decisions.
+Manage and collaborate with product vendors and systems integrators; review proposed designs and ensure external solutions align with Vibrant’s Salesforce architecture and engineering standards.
+Partner with CRM engineering leadership on DevSecOps, source control, CI/CD, testing, deployment, code-quality, and platform-reliability standards where architectural direction is required.
+Support root cause analysis for significant platform incidents and identify architectural or design changes needed to prevent recurrence.
+Maintain state-of-the-art awareness of Salesforce capabilities, releases, architecture guidance, security features, integration patterns, and emerging platform technologies.
+Identify opportunities to simplify the Salesforce landscape, retire redundant customization, increase reuse, reduce technical debt, and improve platform sustainability.
+Create and maintain solution architecture documentation, architecture decision records, integration diagrams, data-flow diagrams, design patterns, and technical artifacts for the CRM knowledge base.
+Contribute lessons learned and approved architectural patterns to the Salesforce Center of Excellence so teams can reuse knowledge and make future decisions faster.
+Support small, testable, iterative solution approaches and rapid feedback rather than over-designing solutions before teams have validated the need.
+
+Required Skills/Abilities:
+
+Ability to communicate complex technical concepts, architectural decisions, tradeoffs, and risks effectively with engineers, management, product teams, and non-technical stakeholders.
+Deep hands-on knowledge of Salesforce platform capabilities, configuration, custom development, security, data architecture, automation, and integration.
+Ability to design scalable Salesforce solutions spanning multiple applications, integrations, and business processes.
+Strong knowledge of Apex, Lightning Web Components, Flow, Salesforce security and sharing, data modeling, APIs, asynchronous processing, integration patterns, and platform limits.
+Ability to architect, review, and support integrations between Salesforce and SaaS, custom, cloud, or on-premises applications using REST APIs, event-driven patterns, middleware, custom connectors, and web services.
+Strong understanding of enterprise integration, identity/access, data governance, security, DevSecOps, CI/CD, source control, testing, and release-management concepts as they relate to Salesforce.
+Ability to identify downstream impacts and dependencies before implementation and recommend practical mitigation strategies.
+Ability to write clear technical specifications, solution designs, architecture decision records, diagrams, and standards.
+Ability to facilitate technical decision-making without becoming an unnecessary approval bottleneck.
+Strong analytical and creative problem-solving skills in an evolving, complex, and fast-paced environment.
+
+Decision Making:
+
+Makes Salesforce solution architecture decisions within established enterprise technology, security, data, and governance standards.
+Evaluates multiple solution approaches and recommends the option that best balances business value, delivery speed, maintainability, security, scalability, and long-term platform health.
+Determines when a solution can proceed within established Salesforce patterns and when broader enterprise architecture, security, data, or governance review is required.
+May reject or redirect proposed technical designs that create unacceptable architectural, security, data-integrity, integration, maintainability, or downstream risk.
+Escalates enterprise-wide technology decisions that extend beyond the Salesforce domain to the appropriate enterprise authority.
+Provides architectural guidance while preserving engineering teams’ ability to make routine implementation decisions within approved patterns.
+
+Scope of Responsibility/Accountability:
+
+Accountable for Salesforce solution architecture quality across assigned CRM platforms and major initiatives.
+Establishes architecture patterns and technical standards that can be reused across CRM teams and product pods.
+Provides architectural oversight for complex projects, integrations, modernization efforts, and significant platform changes.
+Partners with CRM engineering leadership to ensure approved designs are implemented consistently and technical risks are addressed.
+Maintains architecture artifacts and contributes platform knowledge to the Salesforce Center of Excellence.
+Monitors architectural risks, technical debt, and platform constraints and recommends corrective or modernization plans when needed.
+
+Managing/Directing Work:
+
+Provides technical direction and architectural guidance to CRM engineers, administrators, vendors, and systems integrators without serving as their day-to-day people manager.
+Facilitates architecture and design discussions, establishes decision boundaries, and helps teams reach technically sound decisions efficiently.
+Mentors engineers and technical leads in solution design, architecture patterns, impact analysis, and technical decision-making.
+Coordinates specialized technical input from Security, Data, DevSecOps, Identity, and other teams when required by the solution.
+Manages architecture work and priorities with minimal supervision and balances planned architecture activities with time-sensitive delivery needs.
+
+Required Qualifications:
+
+Bachelor’s degree and at least 8 years of experience in Salesforce/CRM engineering, solution architecture, software engineering, or a similar role; additional relevant experience may be substituted in lieu of a degree.
+At least 3 years of demonstrated experience designing complex Salesforce solutions or serving in a Salesforce technical/solution architecture capacity.
+Experience supporting large-scale Salesforce implementations, integrations, upgrades, and production environments.
+Hands-on Salesforce implementation, development, administration, maintenance, and optimization experience.
+Demonstrated experience with Salesforce integration architecture, security, data modeling, automation, and custom development.
+Salesforce Platform Developer I certification required.
+Salesforce Application Architect, System Architect, Integration Architect, Data Architect, Sharing and Visibility Architect, or comparable advanced Salesforce architecture certification strongly preferred.
+
+We determine base pay through a comprehensive review of skills, experience, education, certifications, geographic location, and other relevant factors. The range listed reflects the compensation parameters for the role and does not represent the full compensation package. A complete overview of compensation and benefits will be provided by the Talent Acquisition team during the hiring process.
+
+Full time employees will be eligible for excellent comprehensive benefits, including medical, dental, vision, supplemental income insurance, employer paid disability insurance, employer paid life insurance, pre-tax FSA for medical and dependent care, and 401K available.
+
+Studies have shown that women and people of color are less likely to apply for jobs unless they believe they are able to perform every task in the job description. We are most interested in finding the best candidate for the job, and that candidate may be one who comes from a less traditional background. Vibrant will consider any equivalent combination of knowledge, skills, education and experience to meet minimum qualifications. If you are interested in applying, we encourage you to think broadly about your background and skill set for the role.
+
+Vibrant Emotional Health is an equal opportunity employer. Applicants are considered for positions without regard to veteran status, uniformed service member status, race, creed, color, religion, gender, gender identity, sex, sexual orientation, citizenship status, national origin, marital status, age, physical or mental disability, genetic information, caregiver status or any other category protected by applicable federal, state or local laws.
+
+Please be aware that fictitious job openings, consulting engagements, solicitations, or employment offers may be circulated on the Internet in an attempt to obtain privileged information, or to induce you to pay a fee for services related to recruitment or training. Vibrant does NOT charge any application, processing, or training fee at any stage of the recruitment or hiring process. All genuine job openings will be posted on our careers page and all communications from the Vibrant recruiting team and/or hiring managers will be from an @vibrant.org email address.
+
+----------------------------------------------
+Here is my professional experience.
+
+I worked at LaborFirst from 2025-06-01 to 2026-10-01.
+I worked at LCG, INC from 2022-06-01 to 2025-05-01.
+I worked at INHERENT TECHNOLOGIES from 2019-09-01 to 2022-05-01.
+I worked at SILVERADO TECHNOLOGIES from 2015-05-01 to 2019-06-01.
+I worked at MYTEK NETWORK SOLUTIONS from 2012-04-01 to 2015-03-01.
+
+Convert the generated resume above into this Format. Don't change any contents of the above generated resume.
+Technical contents in each experience sentence should be adapted to company duration.
+
+    HTML Strings using <p>, <strong>.
+    <Summary> -
+        No contact information. only summary sentences.
+    <Skills> - 
+        In the Skills section, please include a broader range of relevant skills. Use only technical skills and industry-standard keywords, prefer commonly recognized abbreviations (e.g., CI/CD, ETL, API, SQL, AWS, Azure), and avoid descriptive phrases, soft skills, or explanatory text. Each sentence should has a style - {Broder Name}: {Skills...}.
+    <gen_company> - 
+        Elaborate on my experience, incorporating as many of the extracted keywords as possible.
+    <Job Titles> -
+        Show only one role for the job title for each company. I dont want two closely related roles combined into one job title.
+    <Challenge/Strategy> - 
+        create one <li> challenges/strategy tag for each of all my companies, use <strong> tags
+        
+Output Format.
+    <div id="resume_9226">
+        <div id="gen_summary">
+            one <p> tag
+        </div>
+        <ul id="gen_skill">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="laborfirst">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="lcg, inc">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="inherent technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="silverado technologies">
+            <li>, <strong> only
+        </ul>
+        <ul class="gen_company" data-id="mytek network solutions">
+            <li>, <strong> only
+        </ul>
+        <ul id="gen_job_titles_9226">
+            <li class="gen_job_titles" data-id="laborfirst">laborfirst Job Title</li>
+            <li class="gen_job_titles" data-id="lcg, inc">lcg, inc Job Title</li>
+            <li class="gen_job_titles" data-id="inherent technologies">inherent technologies Job Title</li>
+            <li class="gen_job_titles" data-id="silverado technologies">silverado technologies Job Title</li>
+            <li class="gen_job_titles" data-id="mytek network solutions">mytek network solutions Job Title</li>
+        </ul>
+        <ul id="gen_challenge_strategy_9226">
+            <li class="gen_challenge_strategy" data-id="laborfirst"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="lcg, inc"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="inherent technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="silverado technologies"><strong>Challenge/Strategy: </strong>...</li>
+            <li class="gen_challenge_strategy" data-id="mytek network solutions"><strong>Challenge/Strategy: </strong>...</li>
+        </ul>
+    <div>
+
+Dont use ** string. If you did, use <strong> instead. Make it easy to copy.
+
